@@ -1,0 +1,51 @@
+# Nur Controllertasten: Englisch, freies Spiel im Stahlskelett (Level 14): jedes neue Werkzeug einmal, danach Lastansicht
+60 tippe START
+320 tippe HOCH
+344 tippe A
+380 erwarte pruef_zustand == 2
+380 erwarte pruef_sprache == 0
+384 tippe A
+400 erwarte pruef_sprache == 1
+400 bild optionen_englisch
+404 tippe B
+430 erwarte pruef_zustand == 1
+440 tippe HOCH
+470 bild menue_englisch
+480 tippe A
+520 erwarte pruef_zustand == 3
+560 bild frei_wahl
+565 tippe LINKS
+580 tippe LINKS
+595 tippe LINKS
+610 tippe LINKS
+700 bild sf_wahl
+710 tippe A
+980 erwarte pruef_zustand == 5
+980 erwarte pruef_haus == 13
+980 erwarte pruef_frei == 1
+985 tippe B
+997 tippe B
+1009 tippe B
+1050 bild sf_brenner
+1055 halte R
+1090 bild sf_last
+1100 halte nichts
+1110 tippe B
+1150 bild sf_seil
+1155 tippe A
+1180 halte A
+1260 bild sf_zieht
+1265 halte nichts
+1270 tippe Z
+1290 tippe B
+1330 bild sf_stuetze
+1340 tippe B
+1390 bild sf_birne
+1395 halte A
+1460 bild sf_schwingt
+1580 halte nichts
+1640 bild sf_flug
+1720 bild sf_nach
+1720 lies pruef_liegt pruef_kosten pruef_zustand
+1720 erwarte pruef_zustand == 5
+1730 ende

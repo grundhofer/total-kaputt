@@ -1,0 +1,39 @@
+# Level 3, Loesung A, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+560 halte A
+564 halte nichts
+640 halte A
+644 halte nichts
+743 halte B
+747 halte nichts
+759 stick -50 0
+792 stick 0 0
+797 stick 0 -50
+819 stick 0 0
+831 halte A
+839 halte nichts
+857 bild l3A_vorher
+865 halte Z
+900 halte nichts
+967 bild l3A_100
+1067 bild l3A_200
+1127 bild l3A_260
+1187 bild l3A_320
+1267 bild l3A_400
+1347 bild l3A_480
+1467 bild l3A_600
+1836 erwarte pruef_haus == 2
+1836 erwarte pruef_zustand == 7
+1836 erwarte pruef_urteil == 1
+1836 erwarte pruef_sterne == 7
+1836 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+1836 bild l3A_ergebnis
+1837 ende

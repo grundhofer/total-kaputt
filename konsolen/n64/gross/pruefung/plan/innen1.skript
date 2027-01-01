@@ -1,0 +1,58 @@
+1 setze pruef_schreiben 1
+2 setze pruef_pilot 1
+3 setze zf_plan+0 10290260
+3 setze zf_plan+4 20090109
+3 setze zf_plan+8 41400016
+3 setze zf_plan+12 20090109
+3 setze zf_plan+16 40120001
+3 setze zf_plan+20 10315285
+3 setze zf_plan+24 10315360
+3 setze zf_plan+28 10320365
+4 setze zf_plan+32 60180095
+4 setze zf_plan+36 40800004
+4 setze zf_plan+40 50003000
+4 setze zf_plan+44 0
+60 tippe START
+330 tippe RUNTER
+370 tippe A
+560 tippe A
+900 messen stehen start
+1900 messen stehen end
+1950 bild innen1_01950
+1990 bild innen1_01990
+2030 bild innen1_02030
+2070 bild innen1_02070
+2110 bild innen1_02110
+2150 bild innen1_02150
+2190 bild innen1_02190
+2230 bild innen1_02230
+2270 bild innen1_02270
+2310 bild innen1_02310
+2350 bild innen1_02350
+2390 bild innen1_02390
+2430 bild innen1_02430
+2470 bild innen1_02470
+2500 messen sturz start
+2510 bild innen1_02510
+2550 bild innen1_02550
+2590 bild innen1_02590
+2630 bild innen1_02630
+2670 bild innen1_02670
+2710 bild innen1_02710
+2750 bild innen1_02750
+2790 bild innen1_02790
+2830 bild innen1_02830
+2870 bild innen1_02870
+2910 bild innen1_02910
+2950 bild innen1_02950
+2990 bild innen1_02990
+3030 bild innen1_03030
+3060 messen sturz end
+3070 bild innen1_03070
+3110 bild innen1_03110
+3150 bild innen1_03150
+3190 bild innen1_03190
+3230 bild innen1_03230
+3270 bild innen1_03270
+3299 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+3300 ende

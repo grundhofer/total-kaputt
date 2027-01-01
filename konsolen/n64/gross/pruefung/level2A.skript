@@ -1,0 +1,71 @@
+# Level 2, Loesung A, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+560 halte A
+564 halte nichts
+640 halte A
+644 halte nichts
+764 halte A
+790 halte nichts
+820 stick 50 0
+846 stick 0 0
+850 stick 0 35
+862 stick 0 0
+870 stick -35 0
+871 stick 0 0
+884 halte A
+910 halte nichts
+940 stick 35 0
+955 stick 0 0
+960 stick 0 35
+964 stick 0 0
+970 stick 0 35
+971 stick 0 0
+976 stick 0 -35
+977 stick 0 0
+990 halte A
+1016 halte nichts
+1022 halte B
+1026 halte nichts
+1234 halte C-RECHTS
+1296 halte nichts
+1302 stick -50 0
+1334 stick 0 0
+1338 stick 35 0
+1339 stick 0 0
+1344 stick 0 35
+1347 stick 0 0
+1360 halte A
+1368 halte nichts
+1400 halte C-LINKS
+1462 halte nichts
+1468 stick -100 0
+1494 stick 0 0
+1498 stick 0 -50
+1512 stick 0 0
+1516 stick 0 -35
+1517 stick 0 0
+1530 halte A
+1538 halte nichts
+1556 bild l2A_vorher
+1564 halte Z
+1603 halte nichts
+1666 bild l2A_100
+1766 bild l2A_200
+1826 bild l2A_260
+1886 bild l2A_320
+1966 bild l2A_400
+2046 bild l2A_480
+2166 bild l2A_600
+2955 erwarte pruef_haus == 1
+2955 erwarte pruef_zustand == 7
+2955 erwarte pruef_urteil == 1
+2955 erwarte pruef_sterne == 7
+2955 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+2955 bild l2A_ergebnis
+2956 ende

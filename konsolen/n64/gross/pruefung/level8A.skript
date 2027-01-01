@@ -1,0 +1,95 @@
+# Level 8, Loesung A, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+448 halte RECHTS
+452 halte nichts
+460 halte RECHTS
+464 halte nichts
+472 halte RECHTS
+476 halte nichts
+484 halte RECHTS
+488 halte nichts
+560 halte A
+564 halte nichts
+640 halte A
+644 halte nichts
+744 halte B
+748 halte nichts
+760 stick -100 0
+787 stick 0 0
+792 stick 35 0
+794 stick 0 0
+798 stick 0 -100
+816 stick 0 0
+828 halte A
+854 halte nichts
+884 stick -35 0
+892 stick 0 0
+896 stick 35 0
+899 stick 0 0
+904 stick -35 0
+909 stick 0 0
+914 stick 35 0
+916 stick 0 0
+920 stick 0 35
+928 stick 0 0
+934 stick 0 -35
+935 stick 0 0
+948 halte A
+974 halte nichts
+1000 halte B
+1004 halte nichts
+1008 stick 100 0
+1023 stick 0 0
+1028 stick 0 -35
+1036 stick 0 0
+1040 stick -35 0
+1041 stick 0 0
+1046 stick 0 -35
+1047 stick 0 0
+1060 halte A
+1068 halte nichts
+1098 stick 100 0
+1120 stick 0 0
+1124 stick -35 0
+1126 stick 0 0
+1130 stick 0 50
+1146 stick 0 0
+1158 halte A
+1166 halte nichts
+1214 halte C-RECHTS
+1288 halte nichts
+1294 stick -100 0
+1310 stick 0 0
+1314 stick -35 0
+1315 stick 0 0
+1320 stick 0 35
+1335 stick 0 0
+1348 halte A
+1356 halte nichts
+1374 bild l8A_vorher
+1382 halte Z
+1420 halte nichts
+1484 bild l8A_100
+1584 bild l8A_200
+1644 bild l8A_260
+1704 bild l8A_320
+1784 bild l8A_400
+1864 bild l8A_480
+1984 bild l8A_600
+2811 erwarte pruef_haus == 7
+2811 erwarte pruef_zustand == 7
+2811 erwarte pruef_urteil == 1
+2811 erwarte pruef_sterne == 7
+2811 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+2811 bild l8A_ergebnis
+2812 ende

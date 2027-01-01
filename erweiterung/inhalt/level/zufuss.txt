@@ -1,0 +1,9 @@
+# Begehen: Start, Deckung (Bloecke ab Hausecke, duerfen ausserhalb des Rasters liegen), Zuendschnur in Sekunden. Regeln: laufen.mjs
+@21 PS1 start=7/-9 deckung=-2/-8 lunte=10
+@22 PS1 start=-5/1 deckung=4/-9 lunte=10
+@23 PS1 start=13/-4 deckung=5/-9 lunte=11
+@21 N64 start=11/-9 deckung=2/-9 lunte=14
+@22 N64 start=9.5/-7 deckung=17/-5 lunte=16
+@23 N64 start=-6/2 deckung=4/-6 lunte=12
+@24 N64 start=9/-7 deckung=-3/-5 lunte=12
+@25 N64 start=12/-4 deckung=6/-4 lunte=14

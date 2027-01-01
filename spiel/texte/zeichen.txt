@@ -1,0 +1,15 @@
+Zeichen fuer alle Texte in texte.tsv (Deutsch und Englisch). UTF-8.
+Feld 8x8, nur Grossbuchstaben. Kein scharfes S: Texte so waehlen, dass keins noetig ist.
+
+ZEICHEN (51, dazu das Leerzeichen):
+ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜ!%'()+,-./0123456789:?
+
+BILDZEICHEN (je 16x8, zaehlen 2 Zeichen breit):
+{TUN} {ZUEND} {WERKZEUG} {STUFE} {LAST} {DREHEN} {ZURUECK} {START}   Taste der jeweiligen Konsole
+{STERN}   voller oder leerer Stern
+
+PLATZHALTER:
+{N}   Zahl. Breite 3; Punkte und Bestwert 4; Zuendstufe 1
+
+BREITE: hoechstens 30 Zeichen = 240 Pixel in einer Zeile, bei 256 Pixeln je 8 Pixel Rand.
+Die Spalte "hoechstens" ist die Grenze fuer die Stelle im Bild. Geprueft fuer alle 97 Texte, laengster: 30.

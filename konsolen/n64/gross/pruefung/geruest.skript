@@ -1,0 +1,45 @@
+# Nur Controllertasten: Menue, Optionen, Levelwahl, zu zweit mit einem Pad
+60 tippe START
+300 bild menue
+306 tippe HOCH
+316 tippe HOCH
+326 tippe HOCH
+334 bild menue_zuzweit
+344 tippe RUNTER
+355 tippe RUNTER
+366 tippe A
+400 bild optionen
+410 tippe HOCH
+422 tippe HOCH
+440 bild optionen_stand
+450 tippe B
+480 erwarte pruef_zustand == 1
+490 tippe RUNTER
+502 tippe A
+560 erwarte pruef_zustand == 3
+640 bild wahl_auftrag
+650 tippe RECHTS
+662 tippe RECHTS
+674 tippe RECHTS
+760 bild wahl_auftrag4
+770 tippe B
+780 tippe HOCH
+791 tippe HOCH
+802 tippe HOCH
+812 tippe A
+900 bild wahl_zuzweit
+910 tippe A
+1100 erwarte pruef_zustand == 5
+1100 bild zz_regeln
+1110 tippe A
+1140 bild zz_zug1
+1150 tippe A
+1160 bild zz_schlag
+1200 bild zz_wirkt
+1300 lies pruef_zz_phase pruef_zz_dran pruef_zz_zug pruef_zz_karte pruef_tick
+1300 bild zz_danach
+1310 tippe A
+1340 tippe A
+1370 lies pruef_zz_phase pruef_zz_dran pruef_zz_zug pruef_zz_karte pruef_tick
+1370 bild zz_zug2
+1380 ende

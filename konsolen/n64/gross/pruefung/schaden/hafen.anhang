@@ -1,0 +1,100 @@
+# Hafen: Ladung im Turm und eine im Betonsockel, alles hin; dann dieselben Ladungen noch einmal, auf den Euro gleich; danach die Wiederholung
++-20 bild h1_plan
++0 halte Z
++26 halte nichts
++60 bild h2
++180 bild h2
++300 bild h2
++420 bild h2
++540 bild h2
++660 bild h2
++780 bild h2
++900 bild h2
++1020 bild h2
++1140 bild h2
++1260 bild h2
++1380 bild h2
++1500 bild h2
++1620 bild h2
++1740 bild h2
++1860 bild h2
++1980 bild h2
++2100 bild h2
++2220 bild h2
++2340 bild h2
++2460 bild h2
++2580 bild h2
++2700 bild h2
++2820 bild h2
++2940 bild h2
++3060 bild h2
++3180 bild h2
++3300 bild h2
++3420 bild h2
++3540 bild h2
++3660 bild h2
++3780 bild h2
++3900 bild h2
++4300 bild h3_rechnung
++4300 erwarte pruef_zustand == 7
++4300 erwarte pruef_sh_marken == 3
++4300 erwarte pruef_sh_geld == 14564
++4300 LIES
++4310 tippe A
++4450 erwarte pruef_nladung == 2
++4450 bild h4_wieder_da
++4460 halte Z
++4486 halte nichts
++4520 bild h5
++4640 bild h5
++4760 bild h5
++4880 bild h5
++5000 bild h5
++5120 bild h5
++5240 bild h5
++5360 bild h5
++5480 bild h5
++5600 bild h5
++5720 bild h5
++5840 bild h5
++5960 bild h5
++6080 bild h5
++6200 bild h5
++6320 bild h5
++6440 bild h5
++6560 bild h5
++6680 bild h5
++6800 bild h5
++6920 bild h5
++7040 bild h5
++7160 bild h5
++7280 bild h5
++7400 bild h5
++7520 bild h5
++7640 bild h5
++7760 bild h5
++7880 bild h5
++8000 bild h5
++8120 bild h5
++8240 bild h5
++8360 bild h5
++8760 bild h6_rechnung
++8760 erwarte pruef_zustand == 7
++8760 erwarte pruef_sh_geld == 14564
++8760 LIES
++8770 tippe Z
++8910 erwarte pruef_sh_film == 1
++8910 bild h7_film
++9000 bild h7
++9240 bild h7
++9480 bild h7
++9720 bild h7
++9960 bild h7
++10200 bild h7
++10440 bild h7
++10680 bild h7
++10920 bild h7
++11160 bild h7
++11400 bild h7
++11640 bild h7
++11880 bild h7

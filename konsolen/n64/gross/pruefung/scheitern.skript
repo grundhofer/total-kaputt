@@ -1,0 +1,84 @@
+# Nur Controllertasten: Haus 6 (eine Zuendung) zweimal verfehlen, Tipp in der Pause, Neustart mit Start,
+# anderes Haus waehlen, Schlag, Zug zurueck
+1 setze pruef_schreiben 1
+60 tippe START
+320 tippe A
+400 tippe RECHTS
+412 tippe RECHTS
+424 tippe RECHTS
+436 tippe RECHTS
+448 tippe RECHTS
+540 bild haus6_wahl
+560 tippe A
+800 bild haus6
+820 tippe A 4
+860 bild haus6_gelegt
+860 erwarte pruef_nladung == 1
+860 erwarte pruef_kosten == 0
+870 halte Z
+900 halte nichts
+1500 bild steht_noch
+1500 erwarte pruef_zustand == 7
+1500 erwarte pruef_urteil == 2
+1500 erwarte pruef_sterne == 0
+1500 erwarte pruef_fehlversuche == 1
+# nochmal mit A: sofort wieder im Spiel, ohne Auftakt, Haus heil
+1510 tippe A
+1575 erwarte pruef_zustand == 5
+1575 erwarte pruef_kosten == 0
+1575 erwarte pruef_liegt == 0
+1575 erwarte pruef_nladung == 0
+1575 erwarte pruef_neustart_vi <= 60
+1575 lies pruef_neustart_vi
+1580 bild nochmal
+# Ladung legen und mit A wieder abnehmen: kostet nichts, der Vorrat ist wieder voll
+1584 tippe A 4
+1604 erwarte pruef_nladung == 1
+1608 tippe A 4
+1628 erwarte pruef_nladung == 0
+1628 erwarte pruef_kosten == 0
+1628 bild ladung_abgenommen
+1632 tippe A 4
+1660 halte Z
+1690 halte nichts
+2200 erwarte pruef_zustand == 7
+2200 erwarte pruef_fehlversuche == 2
+2210 tippe A
+# Pause mit Tipp
+2300 tippe START
+2340 bild pause_tipp
+2340 erwarte pruef_zustand == 6
+2350 tippe B
+2400 erwarte pruef_zustand == 5
+# schlechter Zug, dann Start halten: neu ohne Pause
+2420 tippe A 4
+2450 erwarte pruef_nladung == 1
+2470 halte START
+2520 halte nichts
+2560 erwarte pruef_zustand == 5
+2560 erwarte pruef_nladung == 0
+2560 erwarte pruef_neustart_vi <= 60
+2560 lies pruef_neustart_vi
+# Pause, anderes Haus: Haus 1
+2580 tippe START
+2620 tippe RUNTER
+2640 tippe RUNTER
+2660 tippe A
+2720 erwarte pruef_zustand == 3
+2740 tippe LINKS
+2752 tippe LINKS
+2764 tippe LINKS
+2776 tippe LINKS
+2788 tippe LINKS
+2900 tippe A
+3100 erwarte pruef_zustand == 5
+3100 erwarte pruef_haus == 0
+# ein starker Schlag, dann den Zug zurueck
+3110 halte A
+3136 halte nichts
+3180 erwarte pruef_kosten == 2
+3180 bild schlag
+3190 tippe C-RUNTER
+3220 erwarte pruef_kosten == 0
+3220 bild zurueck
+3230 ende

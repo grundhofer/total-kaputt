@@ -1,0 +1,75 @@
+# Level 5, Loesung A, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+448 halte RECHTS
+452 halte nichts
+560 halte A
+564 halte nichts
+640 halte A
+644 halte nichts
+765 halte A
+791 halte nichts
+821 stick 50 0
+835 stick 0 0
+839 stick 0 35
+846 stick 0 0
+859 halte A
+885 halte nichts
+915 stick 100 0
+950 stick 0 0
+955 stick 0 50
+980 stick 0 0
+993 halte A
+1019 halte nichts
+1049 stick 35 0
+1064 stick 0 0
+1069 stick 0 35
+1073 stick 0 0
+1085 halte A
+1111 halte nichts
+1137 halte B
+1141 halte nichts
+1145 stick -100 0
+1194 stick 0 0
+1199 stick 35 0
+1202 stick 0 0
+1207 stick 0 -50
+1232 stick 0 0
+1245 halte A
+1253 halte nichts
+1283 halte C-RECHTS
+1345 halte nichts
+1351 stick 100 0
+1384 stick 0 0
+1389 stick 35 0
+1391 stick 0 0
+1395 stick 0 50
+1411 stick 0 0
+1423 halte A
+1431 halte nichts
+1449 bild l5A_vorher
+1457 halte Z
+1493 halte nichts
+1559 bild l5A_100
+1659 bild l5A_200
+1719 bild l5A_260
+1779 bild l5A_320
+1859 bild l5A_400
+1939 bild l5A_480
+2059 bild l5A_600
+2970 erwarte pruef_haus == 4
+2970 erwarte pruef_zustand == 7
+2970 erwarte pruef_urteil == 1
+2970 erwarte pruef_sterne == 7
+2970 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+2970 bild l5A_ergebnis
+2971 ende

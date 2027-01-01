@@ -1,0 +1,71 @@
+# Level 4, Loesung B, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+560 halte A
+564 halte nichts
+640 halte A
+644 halte nichts
+743 halte B
+747 halte nichts
+749 halte RUNTER
+768 halte nichts
+783 stick 50 0
+793 stick 0 0
+797 stick 0 50
+808 stick 0 0
+813 stick 0 -35
+814 stick 0 0
+827 halte A
+835 halte nichts
+885 halte C-RECHTS
+970 halte nichts
+977 stick -50 0
+994 stick 0 0
+999 stick 0 -50
+1014 stick 0 0
+1027 halte A
+1035 halte nichts
+1101 halte HOCH+C-LINKS
+1114 halte C-LINKS
+1129 halte nichts
+1135 stick 35 0
+1141 stick 0 0
+1145 stick 0 50
+1165 stick 0 0
+1177 halte A
+1185 halte nichts
+1227 halte RUNTER+C-LINKS
+1240 halte C-LINKS
+1267 halte nichts
+1273 stick 50 0
+1292 stick 0 0
+1297 stick 0 50
+1309 stick 0 0
+1321 halte A
+1329 halte nichts
+1347 bild l4B_vorher
+1355 halte Z
+1393 halte nichts
+1457 bild l4B_100
+1557 bild l4B_200
+1617 bild l4B_260
+1677 bild l4B_320
+1757 bild l4B_400
+1837 bild l4B_480
+1957 bild l4B_600
+2208 erwarte pruef_haus == 3
+2208 erwarte pruef_zustand == 7
+2208 erwarte pruef_urteil == 1
+2208 erwarte pruef_sterne == 7
+2208 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+2208 bild l4B_ergebnis
+2209 ende

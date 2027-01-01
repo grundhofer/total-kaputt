@@ -1,0 +1,49 @@
+PAD 62 32 0 0 1
+PAD 66 0 0 0 1
+PAD 304 64 0 0 1
+PAD 308 0 0 0 1
+PAD 316 64 0 0 1
+PAD 320 0 0 0 1
+PAD 328 64 0 0 1
+PAD 332 0 0 0 1
+PAD 340 64 0 0 1
+PAD 344 0 0 0 1
+PAD 352 1 0 0 1
+PAD 356 0 0 0 1
+PAD 562 1 0 0 1
+TAT 0 N 100 0
+LANG 275 t0 167: netz 17 licht 66 pflege 0 teil 1 anz 27
+PAD 566 0 0 0 1
+PAD 1020 4160 0 0 1
+PAD 1076 4096 0 0 1
+PAD 1105 0 0 0 1
+PAD 1120 0 85 0 1
+PAD 1136 0 0 0 1
+PAD 1140 0 -30 0 1
+PAD 1142 0 0 0 1
+PAD 1146 0 0 46 1
+PAD 1155 0 0 0 1
+PAD 1168 1 0 0 1
+PAD 1176 0 0 0 1
+TAT 0 L 3173 3 1
+PAD 1410 8320 0 0 1
+PAD 1472 128 0 0 1
+PAD 1473 0 0 0 1
+PAD 1480 0 -46 0 1
+PAD 1503 0 0 0 1
+PAD 1508 0 0 46 1
+PAD 1534 0 0 0 1
+PAD 1546 1 0 0 1
+PAD 1554 0 0 0 1
+TAT 0 L 3101 2 1
+PAD 1580 4 0 0 1
+TAT 0 Z
+LANG 789 t1 54: kern 17 netz 17 pflege 0 teil 3 anz 13 schmuck 1
+LANG 794 t4 33: kern 11 netz 15 pflege 0 teil 3 anz 0 schmuck 1
+PAD 1624 0 0 0 1
+LANG 851 t61 46: kern 26 netz 12 pflege 0 bau 9 teil 2 anz 0 schmuck 0
+LANG 891 t101 38: kern 16 netz 9 pflege 7 bau 2 teil 3 anz 1 schmuck 0
+LANG 892 t102 34: kern 16 netz 11 pflege 0 teil 3 anz 0 schmuck 0
+LANG 910 t120 37: kern 15 netz 14 pflege 0 teil 3 anz 0 schmuck 2
+LANG 1135 t345 53: kern 28 netz 16 pflege 0 bau 7 teil 2 anz 0 schmuck 0
+LANG 1147 t357 33: kern 16 netz 12 pflege 0 teil 2 anz 1 schmuck 0

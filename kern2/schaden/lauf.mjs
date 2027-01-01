@@ -1,0 +1,8 @@
+// node lauf.mjs [PS1,N64] [n=16]: alle Wege der Karte (Level 13) mit zufaelliger Zeit und Rechenbudget: Schaden in 1.000 Euro, was faellt, Explosionen, Dauer
+import fs from 'node:fs'; import {lies, ENTWURF, PROFIL} from '../level/plan.mjs'; import {baue, spiele} from '../level/spiele.mjs';
+export const NAMEN = p => { const t = fs.readFileSync(new URL('./schaden_karten.h', import.meta.url), 'utf8').split('PROFIL_' + p)[1].split('SH_MARKE')[0]; return [...t.matchAll(/"([^"]+)"\}/g)].map(m => m[1]); };
+export const q = (a, p) => [...a].sort((x, y) => x - y)[Math.min(a.length - 1, Math.floor(a.length * p))];
+if (process.argv[1].endsWith('lauf.mjs')) { const [,, ks = 'PS1,N64', n = 16] = process.argv;
+  for (const p of ks.split(',')) { const l = lies(fs.readFileSync(ENTWURF, 'utf8')).find(l => l.nr === 13 && l.p === p), x = baue(p), N = NAMEN(p); let e1;
+    for (const w of l.wege) { const E = await spiele(x.exe, p, Array.from({length: +n}, (_, i) => ({level: 13, weg: w.name, budget: Math.round(PROFIL[p].budget[i & 1] * (.67 + .66 * ((i * 7) % 16) / 15)), streu: [10, 30, 90][i % 3], saat: 50 + i * 13}))); if (!e1) { e1 = E[0]; console.log(`13 ${p}: ${l.zellen.size} Bloecke, Last heil ${Math.max(...E.map(e => e.heil))} % bei ${e1.wo}, ${E.every(e => e.blieb) ? 'steht' : 'STEHT NICHT'}`); }
+      const g = E.map(e => e.geld / 10); console.log(`  ${w.name}: ${q(g, 0)}/${q(g, .5)}/${q(g, 1)} Tsd.  Knall ${E.filter(e => e.knalle).length}/${n}  Ruhe nach ${(q(E.map(e => e.bewegt - e.letzt), .5) / 30).toFixed(0)} s${E.every(e => e.ruht) ? '' : ' UNRUHIG'}  ` + N.map((m, i) => { const v = E.map(e => e.dinge[i][1]); return `${m} ${q(v, 0)}/${q(v, .5)}/${q(v, 1)}`; }).join(', ')); } x.weg(); } }

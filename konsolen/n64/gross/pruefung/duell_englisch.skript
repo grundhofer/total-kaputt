@@ -1,0 +1,37 @@
+# Zu zweit auf Englisch, ein Pad: Regeln, Weitergeben, Schreiber; danach Haus 4 waehlen
+60 tippe START
+332 tippe HOCH
+344 tippe A
+384 tippe A
+404 tippe B
+440 tippe HOCH
+452 tippe HOCH
+470 bild menue
+480 tippe A
+600 bild wahl
+610 tippe RECHTS
+622 tippe RECHTS
+720 bild wahl_haus4
+720 erwarte pruef_haus == 3
+730 tippe LINKS
+742 tippe LINKS
+860 tippe A
+1040 erwarte pruef_zustand == 5
+1040 bild regeln
+1050 tippe A
+1090 halte A
+1116 halte nichts
+1150 bild wirkt
+1290 bild weitergeben
+1300 tippe A
+1340 erwarte pruef_zz_dran == 1
+1340 tippe B
+1350 tippe B
+1370 bild ladung
+1380 stick 0 -50
+1392 stick 0 0
+1400 halte A
+1410 halte nichts
+1440 bild knall
+1700 bild danach
+1710 ende

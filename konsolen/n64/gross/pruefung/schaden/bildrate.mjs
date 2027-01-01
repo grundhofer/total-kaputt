@@ -1,0 +1,6 @@
+// Bildrate aus build/lauf/<Name>/bilder.csv: node bildrate.mjs NAME VON BIS   (VI-Bilder). Kleinster und mittlerer Wert je Sekunde und je halbe Sekunde, laengste Pause
+import fs from 'node:fs'; import path from 'node:path'; const [name, von, bis] = process.argv.slice(2), H = path.dirname(new URL(import.meta.url).pathname);
+const z = fs.readFileSync(path.join(H, '../../build/lauf', name, 'bilder.csv'), 'utf8').trim().split('\n').slice(1).map(l => l.split(',').map(Number)).filter(q => q[0] >= +von && q[0] <= +bis);
+const neu = z.map((q, i) => i && q[1] !== z[i - 1][1] ? q[1] - z[i - 1][1] : 0), fenster = n => { let m = 1e9, wo = 0, s = 0; for (let i = 0; i < neu.length; i++) { s += neu[i]; if (i >= n) s -= neu[i - n]; if (i >= n - 1 && s < m) { m = s; wo = z[i - n + 1][0]; } } return [m * 60 / n, wo]; };
+let pause = 0, l = 0, wo = 0; const lang = {}; for (let i = 0; i < neu.length; i++) { if (neu[i]) { lang[l + 1] = (lang[l + 1] ?? 0) + 1; l = 0; } else if (++l > pause) { pause = l; wo = z[i][0]; } }
+const a = fenster(60), b = fenster(30), sum = neu.reduce((x, y) => x + y, 0); console.log(`${name} ${von}-${bis}: Mittel ${(sum * 60 / z.length).toFixed(1)}, schlechteste Sekunde ${a[0]} (ab ${a[1]}), schlechteste halbe ${b[0]} (ab ${b[1]}), laengste Pause ${pause + 1} VI (${wo}); VI je Bild: ${Object.entries(lang).map(([k, v]) => k + ':' + v).join(' ')}`);

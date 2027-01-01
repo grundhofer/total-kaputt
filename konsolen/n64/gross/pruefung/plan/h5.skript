@@ -1,0 +1,70 @@
+1 setze pruef_schreiben 1
+2 setze pruef_pilot 1
+3 setze zf_plan+0 10295225
+3 setze zf_plan+4 10290225
+3 setze zf_plan+8 10290260
+3 setze zf_plan+12 10285265
+3 setze zf_plan+16 10285290
+3 setze zf_plan+20 20070712
+3 setze zf_plan+24 41400016
+3 setze zf_plan+28 20070712
+4 setze zf_plan+32 40120001
+4 setze zf_plan+36 10285235
+4 setze zf_plan+40 10290230
+4 setze zf_plan+44 10295230
+4 setze zf_plan+48 10295200
+4 setze zf_plan+52 10340155
+4 setze zf_plan+56 10370150
+4 setze zf_plan+60 60023096
+5 setze zf_plan+64 80000000
+5 setze zf_plan+68 40800004
+5 setze zf_plan+72 70000000
+5 setze zf_plan+76 0
+60 tippe START
+330 tippe RUNTER
+370 tippe A
+440 tippe RECHTS
+450 tippe RECHTS
+460 tippe RECHTS
+470 tippe RECHTS
+560 tippe A
+900 bild h5_00900
+1020 bild h5_01020
+1140 bild h5_01140
+1260 bild h5_01260
+1380 bild h5_01380
+1500 bild h5_01500
+1620 bild h5_01620
+1740 bild h5_01740
+1860 bild h5_01860
+1980 bild h5_01980
+2100 bild h5_02100
+2220 bild h5_02220
+2340 bild h5_02340
+2460 bild h5_02460
+2580 bild h5_02580
+2700 bild h5_02700
+2820 bild h5_02820
+2940 bild h5_02940
+3060 bild h5_03060
+3180 bild h5_03180
+3300 bild h5_03300
+3420 bild h5_03420
+3540 bild h5_03540
+3660 bild h5_03660
+3780 bild h5_03780
+3900 bild h5_03900
+4020 bild h5_04020
+4140 bild h5_04140
+4260 bild h5_04260
+4380 bild h5_04380
+4500 bild h5_04500
+4620 bild h5_04620
+4740 bild h5_04740
+4860 bild h5_04860
+4980 bild h5_04980
+5100 bild h5_05100
+5220 bild h5_05220
+5340 bild h5_05340
+5399 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+5400 ende

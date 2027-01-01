@@ -1,0 +1,83 @@
+name: Kleines Haus
+text: passt in alle Profile, auch 8x8x8
+raster: 8 8 8
+
+lage 0
+........
+ZZ..ZZZZ
+Z......Z
+Z......Z
+Z......Z
+Z......Z
+ZZZZZZZZ
+........
+
+lage 1
+........
+ZZ..ZZZZ
+Z......Z
+Z......Z
+Z......Z
+Z......Z
+ZZZGGZZZ
+........
+
+lage 2
+........
+ZBBBBZZZ
+Z......Z
+Z......Z
+Z......Z
+Z......Z
+ZZBBBBZZ
+........
+
+lage 3
+........
+ZZZZZZZZ
+ZHHHHHHZ
+ZHHHHHHZ
+ZHHHHHHZ
+ZHHHHHHZ
+ZZZZZZZZ
+........
+
+lage 4
+........
+ZZZZZZZZ
+Z......Z
+Z......Z
+Z......Z
+Z......Z
+ZZZZZZZZ
+........
+
+lage 5
+........
+ZZZGGZZZ
+Z......Z
+Z......Z
+Z......Z
+Z......Z
+ZZZZZZZZ
+........
+
+lage 6
+........
+ZZBBBBZZ
+Z......Z
+Z......Z
+Z......Z
+Z......Z
+ZZZZZZZZ
+........
+
+lage 7
+........
+HHHHHHHH
+HHHHHHHH
+HHHHHHHH
+HHHHHHHH
+HHHHHHHH
+HHHHHHHH
+........

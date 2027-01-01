@@ -1,0 +1,11 @@
+-- Alles zur falschen Zeit: in jeder Spielart waehrend Laden, Auftakt, Drehen, Zuenden, Sturz, Wertung und Pause gedrueckt. Waechter meldet Haenger und Unmoegliches
+local s, r, p = ...; math.randomseed(tonumber(os.getenv("SAAT") or 1)); local m = tonumber(os.getenv("MENUE") or 0); local k = { "b", "b", "b", "a", "a", "y", "x", "l", "l", "r", "select", "start", "left", "right", "up", "down" }
+if os.getenv("MENUE") then s.start(m, tonumber(os.getenv("HAUS") or 1)); s.druck("b", 2, 5) else s.bis(function() return p.u16("fertig") == 4711 end, 600) end; for _ = 1, 60 do s.druck(k[math.random(#k)], math.random(6), math.random(6)) end; s.warte(300); r.bilder(tonumber(os.getenv("TAKT") or 240))
+local go, seit, max, wo = -1, 0, 0, 0
+emu.addEventCallback(function() local g = s.x("GO"); if g == go and p.u16("halt") == 0 then seit = seit + 1; if seit > max then max, wo = seit, p.bild() end if seit == 120 then p.gleich("Takt haengt ab Bild " .. p.bild(), seit, 0) end else seit = 0 end go = g end, emu.eventType.endFrame)
+local ende = tonumber(os.getenv("BILDER") or 9000); local erg, modi, e0 = {}, {}, 0
+while p.bild() < ende do local q = math.random(10)
+  if q < 4 then s.druck(k[math.random(#k)], math.random(4), math.random(4)) elseif q < 6 then local a, b = k[math.random(#k)], k[math.random(#k)]; local n = p.bild(); p.taste(n + 1, n + math.random(30), a); p.taste(n + 3, n + math.random(30) + 3, b); s.warte(math.random(25)) elseif q == 6 then s.druck("a", 30, 2) elseif q == 7 then s.druck(k[12 + math.random(4)], math.random(50), 1) elseif q == 8 then for _ = 1, 6 do s.druck("b", 2, 2) end elseif q == 9 then s.druck("l", 2, math.random(8)); s.druck("b", 2, 1) else s.warte(math.random(60)) end
+  local mo = s.x("MODUS"); modi[mo] = (modi[mo] or 0) + 1; if s.x("ERGEBNIS") ~= e0 then e0 = s.x("ERGEBNIS"); if e0 ~= 0 then erg[mo] = (erg[mo] or 0) + 1 end end
+  if s.x("GEFALLEN") > 100 or s.x("LAD_N") > 8 or (mo == 0 and (s.x("HAMMER") > 40 or s.x("KANONE") > 8 or s.x("LADUNG") > 6 or s.x("STUETZE") > 2 or s.x("SEIL") > 1)) then r.sag("FEHLER unmoeglich") end end
+local t = ""; for a = 0, 4 do t = t .. a .. ":" .. (modi[a] or 0) .. "/" .. (erg[a] or 0) .. " " end; r.sag("laengster Takt " .. max .. " bei " .. wo .. "; Handlungen/Ergebnisse je Modus " .. t)

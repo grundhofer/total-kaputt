@@ -1,0 +1,22 @@
+// Texte der Spielart "Zu Fuss": Schluessel, Deutsch, Englisch. Eingebunden von texte.mjs. Hier duerfen Umlaute stehen
+export const zufuss = [
+  ['menue.zufuss', 'ZU FUSS', 'ON FOOT'], ['zf.menue.satz', 'HINEIN, ZÜNDEN UND HERAUS', 'GO IN, LIGHT IT, GET OUT'], ['zf.kopf', 'ZU FUSS', 'ON FOOT'],
+  ['zf.h1.name', 'LAGERHAUS', 'WAREHOUSE'], ['zf.h1.satz', 'EINE LADUNG. NUR EINE STELLE TAUGT.', 'ONE CHARGE. ONLY ONE SPOT WILL DO.'],
+  ['zf.h2.name', 'WOHNHAUS', 'TOWN HOUSE'], ['zf.h2.satz', 'ZWEI PFEILER IN DER HALLE, VIER VORN.', 'TWO PILLARS INSIDE, FOUR IN FRONT.'],
+  ['zf.h3.name', 'ECKLADEN', 'CORNER SHOP'], ['zf.h3.satz', 'WAS DEN LADEN TRÄGT, STEHT IM KELLER.', 'WHAT HOLDS THE SHOP IS IN THE CELLAR.'],
+  ['zf.h4.name', 'HOTELFLUR', 'HOTEL HALLWAY'], ['zf.h4.satz', 'LANGER FLUR. WELCHER PFEILER TRÄGT?', 'LONG HALLWAY. WHICH PILLAR CARRIES?'],
+  ['zf.h5.name', 'KIRCHE', 'CHURCH'], ['zf.h5.satz', 'EINE LADUNG, OBEN AN DER EMPORE.', 'ONE CHARGE, UP ON THE GALLERY.'],
+  ['zf.h6.name', 'WASSERTURM', 'WATER TOWER'], ['zf.h6.satz', 'DIE LADUNG MUSS NACH OBEN.', 'THE CHARGE HAS TO GO UP.'],
+  ['zf.eingestuerzt', 'EINGESTÜRZT', 'BROUGHT DOWN'],
+  ['geh.auftrag', 'BRING ES ZUM EINSTURZ', 'BRING IT DOWN'], ['geh.auftrag2', 'UND KOMM LEBEND HERAUS', 'AND GET OUT ALIVE'],
+  ['zf.e.laufen', 'STICK: LAUFEN', 'STICK: WALK'], ['zf.e.sehen', 'C-KNÖPFE: UMSEHEN', 'C BUTTONS: LOOK AROUND'], ['zf.e.hinein', 'GEH INS HAUS', 'GO INSIDE'],
+  ['zf.e.last', '{LAST} HALTEN: WAS TRÄGT DIE LAST?', 'HOLD {LAST}: WHAT CARRIES THE LOAD?'], ['zf.e.werkzeug', '{WERKZEUG}: HAMMER ODER LADUNG', '{WERKZEUG}: HAMMER OR CHARGE'], ['zf.e.kleben', '{TUN}: LADUNG AN DEN ROTEN PFEILER', '{TUN}: CHARGE ON THE RED PILLAR'],
+  ['zf.e.zuenden', '{ZUEND} HALTEN: ZÜNDEN', 'HOLD {ZUEND}: IGNITE'], ['zf.lunte', 'DIE LUNTE BRENNT. RAUS!', 'THE FUSE IS LIT. GET OUT!'], ['zf.lunte.taste', '{ZUEND} HALTEN: LUNTE, # S', 'HOLD {ZUEND}: FUSE, # S'],
+  ['zf.aussen', 'KREUZ SEITLICH: VON AUSSEN', 'D-PAD SIDEWAYS: OUTSIDE'], ['zf.besuch', 'KREUZ SEITLICH: NOCH EINMAL HINEIN', 'D-PAD SIDEWAYS: BACK INSIDE'], ['zf.innen', 'KREUZ SEITLICH: EIGENE AUGEN', 'D-PAD SIDEWAYS: OWN EYES'],
+  ['geh.pfeiler', 'SUCHE, WAS DAS HAUS TRÄGT', 'FIND WHAT HOLDS IT UP'], ['geh.kleben', '{TUN} LADUNG ANKLEBEN', '{TUN} PLACE CHARGE'], ['geh.ab', '{TUN} WIEDER ABNEHMEN', '{TUN} TAKE IT BACK'],
+  ['geh.deckung', 'RAUS UND HINTER DIE SÄCKE', 'GET OUT, BEHIND THE SANDBAGS'], ['geh.zuenden', '{ZUEND} HALTEN: ZÜNDEN', 'HOLD {ZUEND}: IGNITE'], ['geh.nah', 'ZU NAH', 'TOO CLOSE'], ['geh.sicher', 'IN SICHERHEIT', 'SAFE'], ['geh.weit', 'ZU WEIT WEG', 'TOO FAR AWAY'],
+  ['geh.knarrt', 'DAS HAUS ARBEITET', 'THE HOUSE IS MOVING'], ['geh.raus', 'RAUS HIER!', 'GET OUT!'], ['geh.tot1', 'VERSCHÜTTET', 'BURIED'], ['geh.tot2', 'ZU NAH AM KNALL', 'TOO CLOSE TO THE BLAST'], ['geh.tot3', 'ABGESTÜRZT', 'FELL DOWN'], ['geh.verloren', 'DER VERSUCH IST VERLOREN', 'THIS ATTEMPT IS LOST'],
+  ['geh.ansehen', 'STICK ANSEHEN', 'STICK LOOK'], ['geh.stufe', 'KREUZ OBEN: ZÜNDSTUFE #', 'D-PAD UP: STAGE #'],
+  ['zf.t1', 'STICK', 'STICK'], ['zf.u1', 'LAUFEN', 'WALK'], ['zf.t2', 'C-KNÖPFE', 'C BUTTONS'], ['zf.u2', 'UMSEHEN', 'LOOK AROUND'], ['zf.t3', '{TUN}', '{TUN}'], ['zf.u3', 'SCHLAGEN, ANKLEBEN', 'HIT, PLACE'], ['zf.t4', 'TASTE L', 'BUTTON L'], ['zf.u4', 'SPRINGEN', 'JUMP'],
+  ['zf.t5', '{ZUEND} HALTEN', 'HOLD {ZUEND}'], ['zf.u5', 'ZÜNDEN', 'IGNITE'], ['zf.t6', '{LAST} HALTEN', 'HOLD {LAST}'], ['zf.u6', 'LAST ANSEHEN', 'SEE THE LOAD'], ['zf.t7', 'KREUZ AUF, AB', 'D-PAD UP, DOWN'], ['zf.u7', 'STUFE, ZURÜCK', 'STAGE, UNDO'],
+].map(([k, d, e]) => [k, '', '', d, e]);

@@ -1,0 +1,77 @@
+# Level 14, Loesung A, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+448 halte RECHTS
+452 halte nichts
+460 halte RECHTS
+464 halte nichts
+472 halte RECHTS
+476 halte nichts
+484 halte RECHTS
+488 halte nichts
+496 halte RECHTS
+500 halte nichts
+508 halte RECHTS
+512 halte nichts
+520 halte RECHTS
+524 halte nichts
+532 halte RECHTS
+536 halte nichts
+544 halte RECHTS
+548 halte nichts
+556 halte RECHTS
+560 halte nichts
+632 halte A
+636 halte nichts
+712 halte A
+716 halte nichts
+828 stick -50 0
+846 stick 0 0
+852 stick 0 -50
+871 stick 0 0
+884 halte A
+1001 halte nichts
+1034 halte C-RECHTS
+1039 halte nichts
+1051 stick -50 0
+1083 stick 0 0
+1092 stick 0 35
+1103 stick 0 0
+1119 halte A
+1237 halte nichts
+1263 halte B
+1267 halte nichts
+1273 halte C-LINKS
+1278 halte nichts
+1285 stick -50 0
+1313 stick 0 0
+1317 stick 0 100
+1344 stick 0 0
+1357 halte A
+1365 halte nichts
+1391 bild l14A_vorher
+1399 halte A
+1501 bild l14A_100
+1601 bild l14A_200
+1661 bild l14A_260
+1717 halte nichts
+1721 bild l14A_320
+1801 bild l14A_400
+1881 bild l14A_480
+2001 bild l14A_600
+2780 erwarte pruef_haus == 13
+2780 erwarte pruef_zustand == 7
+2780 erwarte pruef_urteil == 1
+2780 erwarte pruef_sterne == 7
+2780 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+2780 bild l14A_ergebnis
+2781 ende

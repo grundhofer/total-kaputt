@@ -1,0 +1,69 @@
+100 Space an
+104 Space aus
+200 Return an
+204 Return aus
+460 Space an
+464 Space aus
+700 Space an
+704 Space aus
+780 Space an
+784 Space aus
+910 bild 0.bmp
+912 Space an
+938 Space aus
+970 Left Shift an
+972 Right an
+979 Right aus
+981 Down an
+985 Down aus
+986 Up an
+992 Up aus
+993 Left Shift aus
+995 bild 1.bmp
+997 Space an
+1023 Space aus
+1055 Left Shift an
+1057 Right an
+1086 Right aus
+1087 Left Shift aus
+1092 Left Shift an
+1094 Up an
+1102 Up aus
+1103 Left Shift aus
+1108 bild 2.bmp
+1110 Space an
+1136 Space aus
+1168 Left Shift an
+1170 Right an
+1175 Right aus
+1177 Down an
+1181 Down aus
+1182 Up an
+1187 Up aus
+1188 Left Shift aus
+1190 bild 3.bmp
+1192 Space an
+1218 Space aus
+1250 Left Shift an
+1252 Left an
+1283 Left aus
+1284 Left Shift aus
+1289 Left Shift an
+1291 Down an
+1299 Down aus
+1300 Left Shift aus
+1305 bild 4.bmp
+1307 Space an
+1333 Space aus
+1365 Left Shift an
+1367 Right an
+1402 Right aus
+1403 Left Shift aus
+1408 Left Shift an
+1410 Up an
+1419 Up aus
+1420 Left Shift aus
+1427 Space an
+1453 Space aus
+3000 bild 5.bmp
+3001 ende

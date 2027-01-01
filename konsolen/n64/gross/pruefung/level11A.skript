@@ -1,0 +1,67 @@
+# Level 11, Loesung A, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+448 halte RECHTS
+452 halte nichts
+460 halte RECHTS
+464 halte nichts
+472 halte RECHTS
+476 halte nichts
+484 halte RECHTS
+488 halte nichts
+496 halte RECHTS
+500 halte nichts
+508 halte RECHTS
+512 halte nichts
+520 halte RECHTS
+524 halte nichts
+596 halte A
+600 halte nichts
+676 halte A
+680 halte nichts
+780 halte B
+784 halte nichts
+794 halte B
+798 halte nichts
+810 stick 50 0
+836 stick 0 0
+840 stick 0 35
+851 stick 0 0
+864 halte A
+872 halte nichts
+1106 halte C-LINKS
+1185 halte nichts
+1192 stick 100 0
+1206 stick 0 0
+1210 stick 35 0
+1212 stick 0 0
+1216 stick 0 -35
+1223 stick 0 0
+1236 halte A
+1244 halte nichts
+1262 bild l11A_vorher
+1270 halte Z
+1312 halte nichts
+1372 bild l11A_100
+1472 bild l11A_200
+1532 bild l11A_260
+1592 bild l11A_320
+1672 bild l11A_400
+1752 bild l11A_480
+1872 bild l11A_600
+3049 erwarte pruef_haus == 10
+3049 erwarte pruef_zustand == 7
+3049 erwarte pruef_urteil == 1
+3049 erwarte pruef_sterne == 7
+3049 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+3049 bild l11A_ergebnis
+3050 ende

@@ -1,0 +1,97 @@
+# Zu Fuss, Plan h1, nur Controllertasten. Erzeugt von zufuss.sh nach, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+330 halte RUNTER
+334 halte nichts
+370 halte A
+374 halte nichts
+400 bild h1_00400
+560 halte A
+564 halte nichts
+600 bild h1_00600
+762 halte C-LINKS
+762 stick 0 100
+766 halte nichts
+800 bild h1_00800
+832 halte C-RECHTS
+835 halte nichts
+872 halte C-LINKS
+875 halte nichts
+876 stick 0 50
+882 stick 0 0
+884 halte C-RUNTER+C-RECHTS
+891 halte C-RUNTER
+892 halte C-RUNTER+C-RECHTS
+895 halte C-RUNTER
+908 halte nichts
+910 halte R
+980 halte nichts
+998 halte A
+1000 bild h1_01000
+1004 halte nichts
+1020 halte C-LINKS
+1084 stick 0 100
+1102 halte C-RECHTS
+1104 stick 0 0
+1114 stick 0 50
+1122 halte C-LINKS
+1128 stick 0 0
+1130 stick 0 100
+1135 halte nichts
+1136 halte C-RECHTS
+1159 halte nichts
+1160 halte C-LINKS
+1175 halte nichts
+1176 halte C-RECHTS
+1183 halte nichts
+1184 halte C-RECHTS
+1188 halte nichts
+1200 bild h1_01200
+1208 halte C-LINKS
+1211 halte nichts
+1228 stick 0 50
+1234 halte C-RECHTS
+1236 stick 0 0
+1237 halte nichts
+1238 halte C-RECHTS
+1238 stick 0 100
+1254 stick 0 0
+1262 stick 0 100
+1270 stick 0 50
+1271 halte nichts
+1272 halte C-LINKS
+1274 stick 0 0
+1280 halte C-HOCH+C-LINKS
+1281 halte C-HOCH
+1282 halte C-HOCH+C-RECHTS
+1302 halte C-RECHTS
+1304 halte C-RUNTER+C-RECHTS
+1309 halte C-RECHTS
+1310 halte C-RUNTER+C-RECHTS
+1313 halte C-RECHTS
+1338 halte C-LINKS
+1343 halte nichts
+1344 halte C-LINKS
+1350 halte nichts
+1354 halte Z
+1395 halte nichts
+1400 bild h1_01400
+1700 bild h1_01700
+2000 bild h1_02000
+2200 bild h1_02200
+2400 bild h1_02400
+2600 bild h1_02600
+2800 bild h1_02800
+3000 bild h1_03000
+3200 bild h1_03200
+3600 bild h1_03600
+4200 bild h1_04200
+5399 erwarte zf_haus == 0
+5399 erwarte zf_urteil == 1
+5399 erwarte zf_neu_sterne == 7
+5399 erwarte zf_tot == 0
+5399 erwarte zf_plan_irr == 0
+5399 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+5399 bild h1_ende
+5400 ende

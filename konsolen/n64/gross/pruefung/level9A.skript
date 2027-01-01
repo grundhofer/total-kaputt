@@ -1,0 +1,55 @@
+# Level 9, Loesung A, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+448 halte RECHTS
+452 halte nichts
+460 halte RECHTS
+464 halte nichts
+472 halte RECHTS
+476 halte nichts
+484 halte RECHTS
+488 halte nichts
+496 halte RECHTS
+500 halte nichts
+572 halte A
+576 halte nichts
+652 halte A
+656 halte nichts
+757 halte B
+761 halte nichts
+771 halte B
+775 halte nichts
+787 stick -100 0
+821 stick 0 0
+825 stick 0 50
+846 stick 0 0
+851 stick 0 -35
+852 stick 0 0
+865 halte A
+873 halte nichts
+891 bild l9A_vorher
+899 halte Z
+934 halte nichts
+1001 bild l9A_100
+1101 bild l9A_200
+1161 bild l9A_260
+1221 bild l9A_320
+1301 bild l9A_400
+1381 bild l9A_480
+1501 bild l9A_600
+2176 erwarte pruef_haus == 8
+2176 erwarte pruef_zustand == 7
+2176 erwarte pruef_urteil == 1
+2176 erwarte pruef_sterne == 7
+2176 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+2176 bild l9A_ergebnis
+2177 ende

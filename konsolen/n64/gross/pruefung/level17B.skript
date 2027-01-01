@@ -1,0 +1,69 @@
+# Level 17, Loesung B, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+448 halte RECHTS
+452 halte nichts
+460 halte RECHTS
+464 halte nichts
+472 halte RECHTS
+476 halte nichts
+484 halte RECHTS
+488 halte nichts
+496 halte RECHTS
+500 halte nichts
+508 halte RECHTS
+512 halte nichts
+520 halte RECHTS
+524 halte nichts
+532 halte RECHTS
+536 halte nichts
+544 halte RECHTS
+548 halte nichts
+556 halte RECHTS
+560 halte nichts
+568 halte RECHTS
+572 halte nichts
+580 halte RECHTS
+584 halte nichts
+592 halte RECHTS
+596 halte nichts
+668 halte A
+672 halte nichts
+748 halte A
+752 halte nichts
+863 stick 50 0
+884 stick 0 0
+889 stick 0 -50
+902 stick 0 0
+915 halte A
+1289 halte nichts
+1515 stick -100 0
+1528 stick 0 0
+1533 stick 0 -35
+1549 stick 0 0
+1553 bild l17B_vorher
+1561 halte A
+1663 bild l17B_100
+1763 bild l17B_200
+1823 bild l17B_260
+1883 bild l17B_320
+1935 halte nichts
+1963 bild l17B_400
+2043 bild l17B_480
+2163 bild l17B_600
+3174 erwarte pruef_haus == 16
+3174 erwarte pruef_zustand == 7
+3174 erwarte pruef_urteil == 1
+3174 erwarte pruef_sterne == 7
+3174 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+3174 bild l17B_ergebnis
+3175 ende

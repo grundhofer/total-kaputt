@@ -1,0 +1,20 @@
+# 40 zufaellige Plaene auf der Konsole durchrechnen, Karte 1. Danach: mac.sh nach build/lauf/reihe1/protokoll.txt
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+302 halte HOCH
+306 halte nichts
+314 halte HOCH
+318 halte nichts
+326 halte HOCH
+330 halte nichts
+338 halte HOCH
+342 halte nichts
+350 halte A
+354 halte nichts
+560 tippe A
+760 setze pruef_sh_reihe 40
+761 bild r
+14000 lies pruef_sh_reihe
+14000 erwarte pruef_sh_reihe == 0
+14001 ende

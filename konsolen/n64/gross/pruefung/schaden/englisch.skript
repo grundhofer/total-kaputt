@@ -1,0 +1,53 @@
+# Englisch, Menue und Kartenwahl, eine Ladung, Rechnung
+1 setze pruef_schreiben 1
+2 setze sprache 1
+50 bild en_titel
+60 halte START
+64 halte nichts
+302 halte HOCH
+306 halte nichts
+314 halte HOCH
+318 halte nichts
+326 halte HOCH
+330 halte nichts
+338 halte HOCH
+342 halte nichts
+345 bild en_menue
+350 halte A
+354 halte nichts
+540 bild en_wahl
+560 halte A
+564 halte nichts
+800 bild en_plan
+866 halte RUNTER
+873 halte nichts
+888 stick 0 35
+893 stick 0 0
+906 halte A
+914 halte nichts
+935 bild en_liegt
+940 halte Z
+966 halte nichts
+1100 bild en
+1300 bild en
+1500 bild en
+1700 bild en
+1900 bild en
+2100 bild en
+2300 bild en
+2500 bild en
+2700 bild en
+2900 bild en
+3100 bild en
+3300 bild en
+3500 bild en
+3700 bild en
+3900 bild en
+4100 bild en
+4460 bild en_rechnung
+4460 erwarte pruef_zustand == 7
+4470 tippe A
+4620 bild en_wieder
+4625 tippe START
+4660 bild en_pause
+4670 ende

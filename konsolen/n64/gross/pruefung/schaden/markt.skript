@@ -1,0 +1,140 @@
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+302 halte HOCH
+306 halte nichts
+314 halte HOCH
+318 halte nichts
+326 halte HOCH
+330 halte nichts
+338 halte HOCH
+342 halte nichts
+350 halte A
+354 halte nichts
+560 halte A
+564 halte nichts
+1018 halte HOCH+C-LINKS
+1074 halte C-LINKS
+1103 halte nichts
+1118 stick 100 0
+1134 stick 0 0
+1138 stick -35 0
+1140 stick 0 0
+1144 stick 0 50
+1153 stick 0 0
+1166 halte A
+1174 halte nichts
+1408 halte RUNTER+C-RECHTS
+1470 halte RUNTER
+1471 halte nichts
+1478 stick -50 0
+1501 stick 0 0
+1506 stick 0 50
+1532 stick 0 0
+1544 halte A
+1552 halte nichts
+1558 bild m1_plan
+1578 halte Z
+1578 halte Z
+1604 halte nichts
+1622 halte nichts
+1638 bild m2
+1758 bild m2
+1878 bild m2
+1998 bild m2
+2118 bild m2
+2238 bild m2
+2358 bild m2
+2478 bild m2
+2598 bild m2
+2718 bild m2
+2838 bild m2
+2958 bild m2
+3078 bild m2
+3198 bild m2
+3318 bild m2
+3438 bild m2
+3558 bild m2
+3678 bild m2
+3798 bild m2
+3918 bild m2
+4038 bild m2
+4158 bild m2
+4278 bild m2
+4398 bild m2
+4518 bild m2
+4638 bild m2
+4758 bild m2
+4878 bild m2
+4998 bild m2
+5118 bild m2
+5238 bild m2
+5358 bild m2
+5478 bild m2
+5878 bild m3_rechnung
+5878 erwarte pruef_zustand == 7
+5878 erwarte pruef_sh_marken == 3
+5878 erwarte pruef_sh_geld == 15118
+5878 lies pruef_zustand pruef_tick pruef_sh_geld pruef_sh_kette pruef_sh_marken pruef_sh_knalle pruef_sh_ende pruef_sh_wichtig pruef_sh_gesehen pruef_sh_sofort pruef_sh_geldbild pruef_sh_abdruck:hex pruef_speicher
+5888 tippe A
+6028 erwarte pruef_nladung == 2
+6028 bild m4_wieder_da
+6038 halte Z
+6064 halte nichts
+6098 bild m5
+6218 bild m5
+6338 bild m5
+6458 bild m5
+6578 bild m5
+6698 bild m5
+6818 bild m5
+6938 bild m5
+7058 bild m5
+7178 bild m5
+7298 bild m5
+7418 bild m5
+7538 bild m5
+7658 bild m5
+7778 bild m5
+7898 bild m5
+8018 bild m5
+8138 bild m5
+8258 bild m5
+8378 bild m5
+8498 bild m5
+8618 bild m5
+8738 bild m5
+8858 bild m5
+8978 bild m5
+9098 bild m5
+9218 bild m5
+9338 bild m5
+9458 bild m5
+9578 bild m5
+9698 bild m5
+9818 bild m5
+9938 bild m5
+10338 bild m6_rechnung
+10338 erwarte pruef_zustand == 7
+10338 erwarte pruef_sh_geld == 15118
+10338 lies pruef_zustand pruef_tick pruef_sh_geld pruef_sh_kette pruef_sh_marken pruef_sh_knalle pruef_sh_ende pruef_sh_wichtig pruef_sh_gesehen pruef_sh_sofort pruef_sh_geldbild pruef_sh_abdruck:hex pruef_speicher
+10348 tippe Z
+10488 erwarte pruef_sh_film == 1
+10488 bild m7_film
+10578 bild m7
+10818 bild m7
+11058 bild m7
+11298 bild m7
+11538 bild m7
+11778 bild m7
+12018 bild m7
+12258 bild m7
+12498 bild m7
+12738 bild m7
+12978 bild m7
+13218 bild m7
+13458 bild m7
+14478 erwarte pruef_sh_marken == 3
+14488 tippe B
+14628 bild m8_karten
+14629 ende

@@ -1,0 +1,242 @@
+# Zu Fuss, Plan hammer2, nur Controllertasten. Erzeugt von zufuss.sh nach, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+330 halte RUNTER
+334 halte nichts
+370 halte A
+374 halte nichts
+440 halte RECHTS
+444 halte nichts
+560 halte A
+564 halte nichts
+768 stick 0 100
+890 stick 0 50
+896 stick 0 0
+898 halte C-RUNTER+C-LINKS
+900 bild hammer2_00900
+922 halte nichts
+924 halte R
+994 halte nichts
+1010 halte B
+1016 halte nichts
+1034 halte A
+1058 halte nichts
+1100 halte C-RECHTS
+1108 halte nichts
+1110 halte A
+1134 halte nichts
+1150 bild hammer2_01150
+1176 halte C-RECHTS
+1176 stick 0 50
+1181 halte nichts
+1192 stick 0 0
+1194 halte C-LINKS
+1206 stick 0 100
+1222 halte nichts
+1224 halte C-RECHTS
+1229 halte nichts
+1240 stick 0 50
+1248 stick 0 0
+1250 halte C-RECHTS
+1306 halte nichts
+1308 halte A
+1332 halte nichts
+1374 halte C-LINKS
+1374 stick 0 100
+1398 halte C-RECHTS
+1400 stick 0 0
+1400 bild hammer2_01400
+1404 stick 0 100
+1405 halte nichts
+1406 halte C-RECHTS
+1414 stick 0 50
+1415 halte nichts
+1416 halte C-RECHTS
+1420 stick 0 0
+1423 halte nichts
+1424 halte C-RECHTS
+1480 halte C-LINKS
+1487 halte nichts
+1488 halte C-LINKS
+1493 halte nichts
+1800 bild hammer2_01800
+1904 halte A
+1928 halte nichts
+1970 halte C-LINKS
+1970 stick 0 100
+1988 stick 0 0
+1994 stick 0 100
+2002 halte C-RECHTS
+2002 stick 0 50
+2006 stick 0 0
+2008 halte nichts
+2010 halte C-HOCH+C-RECHTS
+2020 halte C-RECHTS
+2022 halte C-RUNTER+C-RECHTS
+2029 halte C-RECHTS
+2032 halte C-HOCH+C-RECHTS
+2035 halte C-RECHTS
+2038 halte nichts
+2040 halte A
+2064 halte nichts
+2106 halte C-RECHTS
+2106 stick 0 100
+2119 halte nichts
+2120 halte C-RECHTS
+2126 halte nichts
+2128 halte C-LINKS
+2131 halte nichts
+2150 stick 0 50
+2156 stick 0 0
+2158 halte C-RUNTER+C-LINKS
+2165 halte C-LINKS
+2166 halte C-RUNTER+C-LINKS
+2170 halte C-LINKS
+2208 halte nichts
+2210 halte A
+2234 halte nichts
+2276 halte C-LINKS
+2320 stick 0 100
+2329 halte nichts
+2330 halte C-RECHTS
+2330 stick 0 0
+2350 stick 0 50
+2356 halte C-LINKS
+2358 stick 0 0
+2359 halte nichts
+2360 halte C-RECHTS
+2388 halte nichts
+2390 halte A
+2400 bild hammer2_02400
+2414 halte nichts
+2472 halte C-LINKS
+2472 stick 0 100
+2493 halte nichts
+2494 halte C-RECHTS
+2508 stick 0 50
+2510 halte nichts
+2512 halte C-LINKS
+2514 stick 0 0
+2518 halte C-RECHTS
+2574 halte nichts
+2576 halte C-LINKS
+2581 halte nichts
+2998 halte A
+3000 bild hammer2_03000
+3022 halte nichts
+3064 halte C-RECHTS
+3076 stick 0 100
+3097 halte nichts
+3098 halte C-LINKS
+3098 stick 0 0
+3109 halte nichts
+3110 halte C-LINKS
+3118 stick 0 50
+3123 halte nichts
+3124 halte C-LINKS
+3128 halte nichts
+3128 stick 0 0
+3130 halte C-HOCH+C-RECHTS
+3137 halte C-RECHTS
+3140 halte nichts
+3142 halte A
+3166 halte nichts
+3208 halte C-LINKS
+3216 halte nichts
+3218 halte A
+3242 halte nichts
+3284 halte C-RECHTS
+3332 stick 0 100
+3336 stick 0 50
+3340 halte C-LINKS
+3342 stick 0 0
+3349 halte nichts
+3350 halte C-LINKS
+3372 stick 0 50
+3378 halte nichts
+3380 halte C-RECHTS
+3388 stick 0 0
+3390 halte C-HOCH+C-RECHTS
+3392 halte C-HOCH
+3393 halte C-HOCH+C-LINKS
+3394 halte C-LINKS
+3404 halte nichts
+3406 halte A
+3442 halte nichts
+3490 halte C-RUNTER+C-LINKS
+3497 halte C-LINKS
+3500 halte C-HOCH+C-LINKS
+3503 halte nichts
+3600 bild hammer2_03600
+3972 halte A
+3996 halte nichts
+4000 bild hammer2_04000
+4038 halte C-LINKS
+4066 halte nichts
+4067 halte C-LINKS
+4081 halte nichts
+4083 halte C-LINKS
+4097 halte nichts
+4098 halte C-LINKS
+4120 stick 0 100
+4126 halte nichts
+4127 halte C-LINKS
+4139 halte nichts
+4145 halte C-RECHTS
+4152 halte nichts
+4154 halte C-LINKS
+4157 stick 0 50
+4158 halte nichts
+4160 halte C-LINKS
+4163 stick 0 0
+4182 halte nichts
+4183 halte C-LINKS
+4183 stick 0 100
+4193 halte nichts
+4195 halte C-RECHTS
+4195 stick 0 50
+4204 halte nichts
+4205 stick 0 0
+4209 halte C-LINKS
+4223 halte nichts
+4224 halte C-LINKS
+4244 stick 0 100
+4252 halte nichts
+4254 halte C-LINKS
+4259 stick 0 0
+4261 stick 0 100
+4263 halte nichts
+4264 halte C-LINKS
+4267 stick 0 50
+4270 halte nichts
+4273 stick 0 0
+4276 halte C-HOCH+C-LINKS
+4299 halte C-RUNTER+C-LINKS
+4304 halte C-RUNTER
+4305 halte C-RUNTER+C-LINKS
+4311 halte C-LINKS
+4313 halte C-HOCH+C-LINKS
+4318 halte C-LINKS
+4319 halte C-HOCH+C-LINKS
+4322 halte C-LINKS
+4326 halte nichts
+4327 halte C-RECHTS
+4332 halte nichts
+4335 halte C-RECHTS
+4342 halte nichts
+4400 bild hammer2_04400
+4700 bild hammer2_04700
+4800 bild hammer2_04800
+4850 bild hammer2_04850
+4900 bild hammer2_04900
+4950 bild hammer2_04950
+5000 bild hammer2_05000
+5100 bild hammer2_05100
+5300 bild hammer2_05300
+5600 bild hammer2_05600
+5999 erwarte zf_tot == 1
+5999 erwarte zf_neu_sterne == 0
+5999 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+5999 bild hammer2_ende
+6000 ende

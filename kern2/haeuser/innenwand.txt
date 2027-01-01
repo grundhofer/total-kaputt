@@ -1,0 +1,87 @@
+name: Haus mit nichttragender Innenwand
+text: ein Geschoss; das Holzdach spannt auch ohne die Innenwand (x=7) ueber 6 Bloecke
+raster: 16 12 12
+
+lage 0
+................
+................
+..ZZ..ZZZZZZZZ..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..ZZZZZZZZZZZZ..
+................
+................
+
+lage 1
+................
+................
+..ZZ..ZZZZZZZZ..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..ZZZZZZZZZZZZ..
+................
+................
+
+lage 2
+................
+................
+..ZZ..ZZZZGGZZ..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..ZZGGZZZZGGZZ..
+................
+................
+
+lage 3
+................
+................
+..ZZ..ZZZZGGZZ..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..ZZGGZZZZGGZZ..
+................
+................
+
+lage 4
+................
+................
+..ZBBBBZZBBBBZ..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..Z....Z.....Z..
+..ZBBBBZZBBBBZ..
+................
+................
+
+lage 5
+................
+................
+..HHHHHHHHHHHH..
+..HHHHHHHHHHHH..
+..HHHHHHHHHHHH..
+..HHHHHHHHHHHH..
+..HHHHHHHHHHHH..
+..HHHHHHHHHHHH..
+..HHHHHHHHHHHH..
+..HHHHHHHHHHHH..
+................
+................

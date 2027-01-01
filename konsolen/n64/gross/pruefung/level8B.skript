@@ -1,0 +1,89 @@
+# Level 8, Loesung B, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+448 halte RECHTS
+452 halte nichts
+460 halte RECHTS
+464 halte nichts
+472 halte RECHTS
+476 halte nichts
+484 halte RECHTS
+488 halte nichts
+560 halte A
+564 halte nichts
+640 halte A
+644 halte nichts
+744 halte B
+749 halte nichts
+752 halte C-RECHTS
+814 halte nichts
+828 stick -35 0
+838 stick 0 0
+842 stick 0 -100
+855 stick 0 0
+860 stick 0 -35
+862 stick 0 0
+874 halte A
+900 halte nichts
+2154 halte C-RECHTS
+2176 halte nichts
+2182 stick -35 0
+2197 stick 0 0
+2202 stick 0 35
+2206 stick 0 0
+2218 halte A
+2244 halte nichts
+2270 halte B
+2275 halte nichts
+2278 halte C-LINKS
+2283 halte nichts
+2291 stick -100 0
+2319 stick 0 0
+2324 stick 0 50
+2337 stick 0 0
+2342 stick 0 35
+2343 stick 0 0
+2356 halte A
+2364 halte nichts
+2394 stick 100 0
+2407 stick 0 0
+2412 stick 35 0
+2414 stick 0 0
+2418 stick 0 -50
+2432 stick 0 0
+2444 halte A
+2452 halte nichts
+2502 halte C-LINKS
+2593 halte nichts
+2600 stick 35 0
+2614 stick 0 0
+2618 stick 0 -35
+2628 stick 0 0
+2640 halte A
+2648 halte nichts
+2666 bild l8B_vorher
+2674 halte Z
+2709 halte nichts
+2776 bild l8B_100
+2876 bild l8B_200
+2936 bild l8B_260
+2996 bild l8B_320
+3076 bild l8B_400
+3156 bild l8B_480
+3276 bild l8B_600
+4143 erwarte pruef_haus == 7
+4143 erwarte pruef_zustand == 7
+4143 erwarte pruef_urteil == 1
+4143 erwarte pruef_sterne == 7
+4143 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+4143 bild l8B_ergebnis
+4144 ende

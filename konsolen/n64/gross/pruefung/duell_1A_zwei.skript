@@ -1,0 +1,266 @@
+# Zu zweit, Haus 1, zwei Pads: eine Partie bis zum Sieg. Erzeugt von duell.mjs, nicht von Hand aendern
+1 setze pruef_schreiben 1
+2 stick2 0 0
+60 halte START
+64 halte nichts
+280 halte HOCH
+284 halte nichts
+292 halte HOCH
+296 halte nichts
+304 halte HOCH
+308 halte nichts
+316 halte A
+320 halte nichts
+520 halte A
+524 halte nichts
+576 halte A
+584 halte nichts
+694 halte A
+720 halte nichts
+721 bild 1-1-zielt
+727 erwarte pruef_zz_phase == 1
+784 bild 1-1-wirkt
+819 erwarte pruef_zz_dran == 1
+829 bild 1-2-haelt
+908 stick2 50 0
+909 bild 1-2-ansage
+919 stick2 0 0
+924 stick2 0 35
+929 stick2 0 0
+942 halte2 A
+968 halte2 nichts
+969 bild 1-2-zielt
+975 erwarte pruef_zz_phase == 1
+1032 bild 1-2-wirkt
+1075 erwarte pruef_zz_dran == 0
+1085 bild 1-3-haelt
+1164 stick 100 0
+1165 bild 1-3-ansage
+1180 stick 0 0
+1184 stick 35 0
+1185 stick 0 0
+1190 stick 0 50
+1202 stick 0 0
+1214 halte A
+1240 halte nichts
+1241 bild 1-3-zielt
+1247 erwarte pruef_zz_phase == 1
+1304 bild 1-3-wirkt
+1339 erwarte pruef_zz_dran == 1
+1349 bild 1-4-haelt
+1428 stick2 35 0
+1429 bild 1-4-ansage
+1444 stick2 0 0
+1448 stick2 0 35
+1451 stick2 0 0
+1464 halte2 A
+1490 halte2 nichts
+1491 bild 1-4-zielt
+1497 erwarte pruef_zz_phase == 1
+1554 bild 1-4-wirkt
+1597 erwarte pruef_zz_dran == 0
+1607 bild 1-5-haelt
+1686 stick -100 0
+1687 bild 1-5-ansage
+1712 stick 0 0
+1716 stick 35 0
+1717 stick 0 0
+1722 stick 0 -50
+1735 stick 0 0
+1748 halte A
+1774 halte nichts
+1775 bild 1-5-zielt
+1781 erwarte pruef_zz_phase == 1
+1838 bild 1-5-wirkt
+2563 erwarte pruef_zz_dran == 1
+2573 bild 1-6-haelt
+2652 stick2 100 0
+2653 bild 1-6-ansage
+2675 stick2 0 0
+2680 stick2 35 0
+2682 stick2 0 0
+2686 stick2 0 50
+2700 stick2 0 0
+2712 halte2 A
+2738 halte2 nichts
+2738 bild 1-6-zielt
+2744 erwarte pruef_zz_phase == 1
+2801 bild 1-6-wirkt
+2990 erwarte pruef_zz_sieger == 1
+2990 erwarte pruef_zz_p1 == 0
+2990 erwarte pruef_zz_p2 == 1
+2995 bild 1-faellt-030
+3025 bild 1-faellt-060
+3065 bild 1-faellt-100
+3115 bild 1-faellt-150
+3621 bild 1-ergebnis
+3714 halte A
+3727 halte nichts
+3906 stick2 -100 0
+3938 stick2 0 0
+3942 stick2 -35 0
+3944 stick2 0 0
+3948 stick2 0 -35
+3960 stick2 0 0
+3972 halte2 A
+3998 halte2 nichts
+3999 bild 2-1-zielt
+4005 erwarte pruef_zz_phase == 1
+4062 bild 2-1-wirkt
+4097 erwarte pruef_zz_dran == 0
+4107 bild 2-2-haelt
+4186 stick 50 0
+4187 bild 2-2-ansage
+4197 stick 0 0
+4210 halte A
+4236 halte nichts
+4237 bild 2-2-zielt
+4243 erwarte pruef_zz_phase == 1
+4300 bild 2-2-wirkt
+4343 erwarte pruef_zz_dran == 1
+4353 bild 2-3-haelt
+4432 stick2 100 0
+4433 bild 2-3-ansage
+4452 stick2 0 0
+4456 stick2 -35 0
+4458 stick2 0 0
+4462 stick2 0 35
+4463 stick2 0 0
+4476 halte2 A
+4502 halte2 nichts
+4503 bild 2-3-zielt
+4509 erwarte pruef_zz_phase == 1
+4566 bild 2-3-wirkt
+4601 erwarte pruef_zz_dran == 0
+4611 bild 2-4-haelt
+4690 stick 50 0
+4691 bild 2-4-ansage
+4701 stick 0 0
+4714 halte A
+4740 halte nichts
+4741 bild 2-4-zielt
+4747 erwarte pruef_zz_phase == 1
+4804 bild 2-4-wirkt
+4847 erwarte pruef_zz_dran == 1
+4857 bild 2-5-haelt
+4936 stick2 -100 0
+4937 bild 2-5-ansage
+4963 stick2 0 0
+4968 stick2 35 0
+4969 stick2 0 0
+4974 stick2 0 35
+4977 stick2 0 0
+4990 halte2 A
+5016 halte2 nichts
+5017 bild 2-5-zielt
+5023 erwarte pruef_zz_phase == 1
+5080 bild 2-5-wirkt
+5811 erwarte pruef_zz_dran == 0
+5821 bild 2-6-haelt
+5900 stick 100 0
+5901 bild 2-6-ansage
+5927 stick 0 0
+5932 stick -35 0
+5934 stick 0 0
+5946 halte A
+5972 halte nichts
+5972 bild 2-6-zielt
+5978 erwarte pruef_zz_phase == 1
+6035 bild 2-6-wirkt
+6223 erwarte pruef_zz_sieger == 0
+6223 erwarte pruef_zz_p1 == 1
+6223 erwarte pruef_zz_p2 == 1
+6228 bild 2-faellt-030
+6258 bild 2-faellt-060
+6298 bild 2-faellt-100
+6348 bild 2-faellt-150
+6823 bild 2-ergebnis
+6917 halte A
+6929 halte nichts
+7110 stick -100 0
+7139 stick 0 0
+7144 stick 35 0
+7145 stick 0 0
+7150 stick 0 50
+7161 stick 0 0
+7174 halte A
+7200 halte nichts
+7201 bild 3-1-zielt
+7207 erwarte pruef_zz_phase == 1
+7264 bild 3-1-wirkt
+7299 erwarte pruef_zz_dran == 1
+7309 bild 3-2-haelt
+7388 stick2 35 0
+7389 bild 3-2-ansage
+7402 stick2 0 0
+7406 stick2 0 -35
+7408 stick2 0 0
+7420 halte2 A
+7446 halte2 nichts
+7447 bild 3-2-zielt
+7453 erwarte pruef_zz_phase == 1
+7510 bild 3-2-wirkt
+7553 erwarte pruef_zz_dran == 0
+7563 bild 3-3-haelt
+7642 stick 100 0
+7643 bild 3-3-ansage
+7656 stick 0 0
+7660 stick 0 -35
+7678 stick 0 0
+7690 halte A
+7716 halte nichts
+7717 bild 3-3-zielt
+7723 erwarte pruef_zz_phase == 1
+7780 bild 3-3-wirkt
+7815 erwarte pruef_zz_dran == 1
+7825 bild 3-4-haelt
+7904 stick2 35 0
+7905 bild 3-4-ansage
+7920 stick2 0 0
+7924 stick2 0 -35
+7927 stick2 0 0
+7940 halte2 A
+7966 halte2 nichts
+7967 bild 3-4-zielt
+7973 erwarte pruef_zz_phase == 1
+8030 bild 3-4-wirkt
+8073 erwarte pruef_zz_dran == 0
+8083 bild 3-5-haelt
+8162 stick -100 0
+8163 bild 3-5-ansage
+8179 stick 0 0
+8184 stick 0 50
+8197 stick 0 0
+8210 halte A
+8236 halte nichts
+8237 bild 3-5-zielt
+8243 erwarte pruef_zz_phase == 1
+8300 bild 3-5-wirkt
+9025 erwarte pruef_zz_dran == 1
+9035 bild 3-6-haelt
+9114 stick2 100 0
+9115 bild 3-6-ansage
+9133 stick2 0 0
+9138 stick2 35 0
+9139 stick2 0 0
+9144 stick2 0 -50
+9154 stick2 0 0
+9166 halte2 A
+9192 halte2 nichts
+9192 bild 3-6-zielt
+9198 erwarte pruef_zz_phase == 1
+9255 bild 3-6-wirkt
+9443 erwarte pruef_zz_sieger == 1
+9443 erwarte pruef_zz_p1 == 1
+9443 erwarte pruef_zz_p2 == 2
+9448 bild 3-faellt-030
+9478 bild 3-faellt-060
+9518 bild 3-faellt-100
+9568 bild 3-faellt-150
+10063 bild 3-ergebnis
+10073 erwarte pruef_zustand == 7
+10073 lies pruef_abdruck:hex pruef_zz_p1 pruef_zz_p2 pruef_zz_prozent
+10083 tippe Z
+10143 erwarte pruef_zustand == 3
+10203 bild zurueck
+10213 ende

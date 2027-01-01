@@ -1,0 +1,101 @@
+# Zu Fuss, Plan warn2, nur Controllertasten. Erzeugt von zufuss.sh nach, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+330 halte RUNTER
+334 halte nichts
+370 halte A
+374 halte nichts
+440 halte RECHTS
+444 halte nichts
+560 halte A
+564 halte nichts
+768 stick 0 100
+890 stick 0 50
+896 stick 0 0
+898 halte C-RUNTER+C-LINKS
+922 halte nichts
+924 halte R
+994 halte nichts
+1012 halte A
+1018 halte nichts
+1034 halte C-HOCH+C-RECHTS
+1039 halte C-RECHTS
+1040 halte C-HOCH+C-RECHTS
+1043 halte C-RECHTS
+1074 halte nichts
+1076 halte A
+1082 halte nichts
+1098 halte C-LINKS
+1098 stick 0 100
+1100 bild warn2_01100
+1111 halte nichts
+1112 halte C-LINKS
+1117 halte nichts
+1130 halte C-RECHTS
+1133 halte nichts
+1142 stick 0 50
+1148 stick 0 0
+1150 halte C-RECHTS
+1166 stick 0 100
+1174 stick 0 50
+1175 halte nichts
+1176 halte C-LINKS
+1176 stick 0 0
+1187 halte nichts
+1188 halte C-LINKS
+1200 stick 0 100
+1216 halte nichts
+1218 halte C-RECHTS
+1226 halte C-LINKS
+1229 halte nichts
+1230 halte C-LINKS
+1232 stick 0 50
+1238 stick 0 0
+1242 stick 0 100
+1262 halte C-RECHTS
+1264 stick 0 0
+1269 halte nichts
+1270 halte C-RECHTS
+1270 stick 0 100
+1274 stick 0 50
+1284 stick 0 0
+1286 halte C-HOCH+C-RECHTS
+1305 halte C-RECHTS
+1306 halte C-RUNTER+C-RECHTS
+1314 halte C-RECHTS
+1316 halte C-HOCH+C-RECHTS
+1319 halte C-RECHTS
+1362 halte C-LINKS
+1375 halte nichts
+1376 halte C-RECHTS
+1387 halte nichts
+1388 halte C-LINKS
+1393 halte nichts
+1394 halte C-LINKS
+1398 halte nichts
+1400 halte Z
+1440 halte nichts
+2240 bild warn2_02240
+2300 bild warn2_02300
+2400 bild warn2_02400
+2600 bild warn2_02600
+2798 halte C-HOCH+C-LINKS
+2803 halte C-LINKS
+2804 halte C-HOCH+C-LINKS
+2807 halte C-LINKS
+2868 halte C-RECHTS
+2883 halte nichts
+2884 halte C-LINKS
+2891 halte nichts
+2892 halte C-LINKS
+2896 halte nichts
+2900 bild warn2_02900
+3100 bild warn2_03100
+3300 bild warn2_03300
+3600 bild warn2_03600
+4000 bild warn2_04000
+4199 erwarte zf_tot == 0
+4199 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+4199 bild warn2_ende
+4200 ende

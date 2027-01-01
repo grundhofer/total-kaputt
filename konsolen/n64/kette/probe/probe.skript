@@ -1,0 +1,24 @@
+# Zeit: Bilder der Bildausgabe (60 je Sekunde) ab dem Moment, in dem pruef_bereit gesetzt ist.
+# Bild  Befehl
+0    messen alles
+5    bild anfang
+10   erwarte pruef_zeiger_x == 3
+10   tippe RECHTS
+20   tippe RECHTS
+30   tippe HOCH
+45   erwarte pruef_zeiger_x == 5
+45   erwarte pruef_zeiger_y == 4
+50   tippe A
+62   bild schlag
+70   bild flug
+75   tippe A
+90   stick 100 0
+100  lies pruef_stick_x pruef_winkel:f32
+100  erwarte pruef_stick_x > 60
+120-180/30 bild drehung
+181  stick 0 0
+200  lies pruef_bild pruef_schlaege pruef_winkel:f32
+200  erwarte pruef_schlaege == 2
+200  messen alles
+200  bild schluss
+200  ende

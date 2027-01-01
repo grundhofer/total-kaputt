@@ -1,0 +1,63 @@
+# Level 1, Loesung A, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+560 halte A
+564 halte nichts
+640 halte A
+644 halte nichts
+764 halte A
+790 halte nichts
+820 stick 50 0
+831 stick 0 0
+836 stick 0 35
+841 stick 0 0
+854 halte A
+880 halte nichts
+910 stick 100 0
+926 stick 0 0
+930 stick 35 0
+931 stick 0 0
+936 stick 0 50
+948 stick 0 0
+960 halte A
+986 halte nichts
+1016 stick 35 0
+1032 stick 0 0
+1036 stick 0 35
+1039 stick 0 0
+1052 halte A
+1078 halte nichts
+1108 stick -100 0
+1134 stick 0 0
+1138 stick 35 0
+1139 stick 0 0
+1144 stick 0 -50
+1157 stick 0 0
+1170 halte A
+1196 halte nichts
+1226 stick 100 0
+1249 stick 0 0
+1254 stick 35 0
+1256 stick 0 0
+1260 stick 0 50
+1274 stick 0 0
+1278 bild l1A_vorher
+1286 halte A
+1312 halte nichts
+1388 bild l1A_100
+1488 bild l1A_200
+1548 bild l1A_260
+1608 bild l1A_320
+1688 bild l1A_400
+1768 bild l1A_480
+1888 bild l1A_600
+2999 erwarte pruef_haus == 0
+2999 erwarte pruef_zustand == 7
+2999 erwarte pruef_urteil == 1
+2999 erwarte pruef_sterne == 7
+2999 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+2999 bild l1A_ergebnis
+3000 ende

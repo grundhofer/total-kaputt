@@ -1,0 +1,160 @@
+# Zu Fuss, Plan flucht2, nur Controllertasten. Erzeugt von zufuss.sh nach, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+330 halte RUNTER
+334 halte nichts
+370 halte A
+374 halte nichts
+440 halte RECHTS
+444 halte nichts
+560 halte A
+564 halte nichts
+768 halte C-LINKS
+768 stick 0 100
+789 halte nichts
+790 halte C-RECHTS
+797 halte nichts
+798 halte C-RECHTS
+803 halte nichts
+826 halte C-LINKS
+829 halte nichts
+868 halte C-RECHTS
+870 stick 0 50
+871 halte nichts
+876 stick 0 0
+878 halte C-RUNTER
+900 halte nichts
+902 halte R
+972 halte nichts
+990 halte A
+996 halte nichts
+1012 halte C-RECHTS
+1056 stick 0 100
+1062 stick 0 50
+1064 halte C-LINKS
+1066 stick 0 0
+1073 halte nichts
+1076 halte C-HOCH+C-LINKS
+1083 halte C-LINKS
+1086 halte C-RUNTER+C-LINKS
+1089 halte C-LINKS
+1096 halte nichts
+1098 halte A
+1104 halte nichts
+1120 halte C-RECHTS
+1120 stick 0 100
+1133 halte nichts
+1134 halte C-LINKS
+1144 stick 0 50
+1147 halte nichts
+1150 stick 0 0
+1152 halte C-RECHTS
+1154 halte C-RUNTER+C-RECHTS
+1157 halte C-RECHTS
+1158 halte C-RUNTER+C-RECHTS
+1161 halte C-RECHTS
+1166 halte nichts
+1168 halte A
+1174 halte nichts
+1190 halte C-RECHTS
+1190 stick 0 100
+1215 halte nichts
+1216 halte C-LINKS
+1225 halte nichts
+1226 halte C-LINKS
+1232 stick 0 50
+1238 stick 0 0
+1240 halte C-HOCH+C-LINKS
+1243 halte C-LINKS
+1244 halte nichts
+1246 halte A
+1252 halte nichts
+1268 halte C-LINKS
+1300 bild flucht2_01300
+1324 stick 0 100
+1338 halte nichts
+1340 halte C-RECHTS
+1348 stick 0 50
+1352 halte C-LINKS
+1354 stick 0 0
+1356 halte C-RECHTS
+1384 stick 0 50
+1393 halte nichts
+1394 halte C-LINKS
+1396 stick 0 0
+1418 halte nichts
+1420 halte A
+1426 halte nichts
+1442 halte C-RECHTS
+1480 halte nichts
+1482 halte A
+1488 halte nichts
+1504 halte Z
+1544 halte nichts
+1560 halte C-RECHTS
+1628 stick 0 100
+1644 halte C-LINKS
+1649 halte nichts
+1650 halte C-LINKS
+1652 stick 0 50
+1658 stick 0 0
+1662 stick 0 100
+1669 halte nichts
+1670 halte C-RECHTS
+1670 stick 0 0
+1678 stick 0 100
+1697 halte nichts
+1698 halte C-LINKS
+1700 bild flucht2_01700
+1712 halte C-RECHTS
+1717 halte nichts
+1718 halte C-RECHTS
+1723 halte nichts
+1758 halte C-LINKS
+1761 halte nichts
+1782 stick 0 50
+1784 halte C-RECHTS
+1787 halte nichts
+1788 stick 0 0
+1790 halte C-RECHTS
+1790 stick 0 100
+1806 stick 0 0
+1814 stick 0 100
+1822 stick 0 50
+1823 halte nichts
+1824 halte C-LINKS
+1826 stick 0 0
+1832 halte C-HOCH+C-LINKS
+1833 halte C-HOCH
+1834 halte C-HOCH+C-RECHTS
+1851 halte C-RECHTS
+1852 halte C-RUNTER+C-RECHTS
+1861 halte C-RECHTS
+1864 halte C-HOCH+C-RECHTS
+1868 halte C-RECHTS
+1890 halte C-LINKS
+1903 halte nichts
+1904 halte C-RECHTS
+1915 halte nichts
+1916 halte C-LINKS
+1921 halte nichts
+1922 halte C-LINKS
+1926 halte nichts
+2100 bild flucht2_02100
+2500 bild flucht2_02500
+2700 bild flucht2_02700
+2900 bild flucht2_02900
+3000 bild flucht2_03000
+3200 bild flucht2_03200
+3400 bild flucht2_03400
+3600 bild flucht2_03600
+3900 bild flucht2_03900
+4200 bild flucht2_04200
+4600 bild flucht2_04600
+5199 erwarte zf_urteil == 1
+5199 erwarte zf_neu_sterne == 7
+5199 erwarte zf_tot == 0
+5199 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+5199 bild flucht2_ende
+5200 ende

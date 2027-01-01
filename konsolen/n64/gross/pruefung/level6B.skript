@@ -1,0 +1,69 @@
+# Level 6, Loesung B, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+448 halte RECHTS
+452 halte nichts
+460 halte RECHTS
+464 halte nichts
+560 halte A
+564 halte nichts
+640 halte A
+644 halte nichts
+775 stick 50 0
+806 stick 0 0
+811 stick 0 100
+827 stick 0 0
+831 stick 0 35
+833 stick 0 0
+845 halte A
+853 halte nichts
+883 halte C-RECHTS
+945 halte nichts
+951 stick -35 0
+957 stick 0 0
+961 stick 0 35
+967 stick 0 0
+979 halte A
+987 halte nichts
+1013 halte C-HOCH
+1017 halte nichts
+1027 halte C-HOCH
+1031 halte nichts
+1037 halte C-LINKS
+1094 halte nichts
+1101 stick -100 0
+1127 stick 0 0
+1131 stick -35 0
+1133 stick 0 0
+1137 stick 0 -100
+1161 stick 0 0
+1165 stick 0 35
+1167 stick 0 0
+1179 halte A
+1187 halte nichts
+1205 bild l6B_vorher
+1213 halte Z
+1251 halte nichts
+1315 bild l6B_100
+1415 bild l6B_200
+1475 bild l6B_260
+1535 bild l6B_320
+1615 bild l6B_400
+1695 bild l6B_480
+1815 bild l6B_600
+2296 erwarte pruef_haus == 5
+2296 erwarte pruef_zustand == 7
+2296 erwarte pruef_urteil == 1
+2296 erwarte pruef_sterne == 7
+2296 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+2296 bild l6B_ergebnis
+2297 ende

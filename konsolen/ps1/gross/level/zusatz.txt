@@ -1,0 +1,169 @@
+# Karten und Haeuser dieser Fassung, Format wie kern2/level/LISTEN.md. Herkunft: erweiterung/inhalt/level/haeuser.txt (@13, @18, @21, @22, @23 PS1).
+# 13, 14 = Schadenskarten (Werte: schaden_karten.c), 15 bis 17 = Haeuser zum Hineingehen. Danach: python3 level/bauen.py
+@13 PS1 Marktplatz
+T hammer=0 kanone=0 ladung=3 ziel=70 sparsam=18 startx=13 starty=1 startz=3
+SAND unten
+WZ 10-13 0-10 3-6
+B 10-13 7-10 3-6
+H 10-13 11 3-6
+Z 0 0-2 1-8
+Z 5 0-2 1
+Z 2 0-2 1
+Z 5 0-2 8
+Z 2 0-2 8
+Z 8 0-2 1-8
+G 6-7 0-2 1
+G 3-4 0-2 1
+G 1 0-2 1
+G 6-7 0-2 8
+G 3-4 0-2 8
+G 1 0-2 8
+G 0 0-2 3-6
+H 0-8 3 1-8
+WZ 0-8 4-5 1-8
+G 6-7 4 1
+G 3-4 4 1
+B 0-8 6 1-8
+H 8 0-1 4-5
+Z 17 0-3 2-3
+Z 22 0-3 2-3
+Z 17 0-3 6-7
+Z 22 0-3 6-7
+B 17-22 4 2-7
+H 17-22 5-7 2-7
+Z 19-20 5-6 4-5
+H 18-21 8 3-6
+H 19-20 9 4-5
+H 15 0-1 4-5
+H 11-12 0 0
+G 10-13 0-1 9-11
+. 11-12 0 10
+H 10-13 2 9-11
+H 19-20 0 4
+H 23 0 5
+A: L 13/1/3, L 13/1/6, ZUEND
+B: L 10/1/3, L 10/1/6, ZUEND
+
+@14 PS1 Hafen
+T hammer=0 kanone=0 ladung=3 ziel=70 sparsam=18 startx=12 starty=1 startz=5
+SAND unten
+WZ 9-12 0-10 3-6
+B 9-12 7-10 3-6
+H 5-16 11 4-5
+Z 0 0-2 2-8
+Z 7 0-2 2-8
+Z 4 0-2 2
+G 3 0-2 2
+Z 4 0-2 8
+G 3 0-2 8
+G 5-6 0-2 2
+G 1-2 0-2 2
+G 5-6 0-2 8
+G 1-2 0-2 8
+B 0-7 3 2-8
+WH 0-7 4-5 2-8
+B 0-7 6 2-8
+H 14-15 0-1 1-2
+H 14-15 0-1 4-5
+H 14-15 0-1 8-9
+Z 18 0-2 4
+Z 18 0-2 6
+Z 20 0-2 4
+Z 20 0-2 6
+WZ 18-20 3-7 4-6
+B 18-20 8 4-6
+G 18-20 9 4-6
+H 18-20 10 4-6
+H 16 0 4-5
+H 10-11 0 0
+WH 9-12 0-2 9-11
+G 10-11 1 9
+B 9-12 3 9-11
+A: L 12/1/3, L 12/1/6, ZUEND
+B: L 9/1/3, L 9/1/6, ZUEND
+
+@15 PS1 Kiosk mit Glasfront
+T hammer=8 kanone=0 ladung=2 ziel=38 sparsam=14
+SAND unten
+WH 1-13 0-4 0-11
+G 3-5 1-3 0
+G 9-11 1-3 0
+. 6-7 0-3 0
+G 13 1-3 3-5
+. 1 0-3 8-9
+Z 5-6 0-4 4-5
+Z 8-9 0-4 4-5
+Z 5-6 0-4 7-8
+Z 8-9 0-4 7-8
+H 1-13 5 0-11
+Z 4-10 6-8 3-9
+H 3-11 9 2-10
+N 16-19 0-6 2-9
+A: L 9/1/4, L 9/1/8, ZUEND
+B: L 5/1/4, L 9/1/4, ZUEND
+C: L 5/1/4, L 9/1/8, ZUEND
+V: L 5/1/4, ZUEND
+Y: L 1/1/4, L 13/1/7, ZUEND
+
+@16 PS1 Kontor mit Flur
+T hammer=8 kanone=0 ladung=2 ziel=29 sparsam=14
+SAND unten
+WH 0-15 0-4 0-11
+G 2-3 1-3 0
+G 6-7 1-3 0
+G 10-11 1-3 0
+Z 4-6 0-4 4
+Z 9-11 0-4 4
+Z 4-6 0-4 7
+Z 9-11 0-4 7
+H 7-8 0-3 4
+H 12-14 0-3 7
+. 0 0-3 5-6
+. 15 0-3 5-6
+H 0-15 5 0-11
+Z 3-12 6-8 4
+Z 3-12 6-8 7
+. 7-8 6-8 4
+. 7-8 6-8 7
+WH 0-15 6-8 0-11
+Z 4-11 6-7 5-6
+H 0-15 9 0-11
+N 18-21 0-6 1-9
+A: L 5/1/4, L 10/1/4, ZUEND
+B: L 5/1/7, L 10/1/7, ZUEND
+C: L 5/1/4, L 10/1/7, ZUEND
+X: L 5/1/4, L 5/1/7, ZUEND
+V: L 5/1/4, ZUEND
+Y: L 4/1/0, L 12/1/0, ZUEND
+
+@17 PS1 Aussichtsturm
+T hammer=8 kanone=0 ladung=1 ziel=20 sparsam=10
+SAND vorn
+WB 6-12 0-4 3-9
+WB 7-11 0-4 4-8
+B 9 0-4 3-9
+B 6-12 5 3-9
+B 7-8 6-7 4-5
+Z 7-8 8-9 4-5
+B 10-11 6-7 4-5
+Z 10-11 8-9 4-5
+B 7-8 6-7 7-8
+Z 7-8 8-9 7-8
+B 10-11 6-7 7-8
+Z 10-11 8-9 7-8
+B 6-12 10 1-9
+H 6-12 11 1-9
+Z 7-11 11 2-5
+H 13-14 0 3
+H 13-14 0-1 4
+H 13-14 0-2 5
+H 13-14 0-3 6
+H 13-14 0-4 7
+H 13-14 0-5 8-9
+N 17-20 0-6 2-9
+A: L 8/8/5, ZUEND
+B: L 10/8/5, ZUEND
+C: H 10/8/5, L 8/8/5, ZUEND
+X: L 8/8/7, ZUEND
+Y: L 9/1/3, ZUEND
+

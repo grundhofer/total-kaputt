@@ -1,0 +1,90 @@
+# Zu Fuss, Plan innen1, nur Controllertasten. Erzeugt von zufuss.sh nach, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+330 halte RUNTER
+334 halte nichts
+370 halte A
+374 halte nichts
+560 halte A
+564 halte nichts
+700 bild innen1_00700
+762 halte C-LINKS
+762 stick 0 100
+766 halte nichts
+832 halte C-RECHTS
+835 halte nichts
+872 halte C-LINKS
+875 halte nichts
+876 stick 0 50
+882 stick 0 0
+884 halte C-RUNTER+C-RECHTS
+891 halte C-RUNTER
+892 halte C-RUNTER+C-RECHTS
+895 halte C-RUNTER
+900 messen stehen start
+908 halte nichts
+910 halte R
+980 halte nichts
+998 halte A
+1000 bild innen1_01000
+1004 halte nichts
+1020 halte C-RECHTS
+1026 stick 0 100
+1048 halte C-LINKS
+1053 halte nichts
+1054 halte C-LINKS
+1054 stick 0 50
+1056 stick 0 0
+1063 halte nichts
+1064 halte C-LINKS
+1076 stick 0 100
+1092 halte nichts
+1094 halte C-RECHTS
+1103 halte nichts
+1104 halte C-LINKS
+1113 halte nichts
+1114 halte C-RECHTS
+1123 halte nichts
+1124 halte C-LINKS
+1133 halte nichts
+1134 halte C-RECHTS
+1142 stick 0 50
+1143 halte nichts
+1144 halte C-LINKS
+1150 stick 0 0
+1155 halte nichts
+1156 halte C-RECHTS
+1190 stick 0 50
+1198 halte C-LINKS
+1200 stick 0 0
+1202 halte C-HOCH+C-LINKS
+1206 halte C-HOCH+C-RECHTS
+1225 halte C-RECHTS
+1226 halte C-RUNTER+C-RECHTS
+1235 halte C-RECHTS
+1238 halte C-HOCH+C-RECHTS
+1242 halte C-RECHTS
+1262 halte C-LINKS
+1267 halte nichts
+1268 halte C-LINKS
+1274 halte nichts
+1276 halte Z
+1316 halte nichts
+1900 messen stehen end
+2100 bild innen1_02100
+2480 bild innen1_02480
+2500 messen sturz start
+2540 bild innen1_02540
+2620 bild innen1_02620
+2700 bild innen1_02700
+2780 bild innen1_02780
+2860 bild innen1_02860
+2940 bild innen1_02940
+3020 bild innen1_03020
+3060 messen sturz end
+3299 erwarte zf_urteil == 1
+3299 erwarte zf_tot == 0
+3299 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+3299 bild innen1_ende
+3300 ende

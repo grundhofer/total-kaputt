@@ -1,0 +1,98 @@
+# Zu Fuss, h1 auf Englisch: Sprache per Pruefvariable, sonst dieselben Tasten wie zf_h1
+1 setze pruef_schreiben 1
+5 setze sprache 1
+60 halte START
+64 halte nichts
+330 halte RUNTER
+334 halte nichts
+370 halte A
+374 halte nichts
+400 bild en1_00400
+560 halte A
+564 halte nichts
+600 bild en1_00600
+761 halte C-LINKS
+761 stick 0 100
+765 halte nichts
+800 bild en1_00800
+831 halte C-RECHTS
+834 halte nichts
+871 halte C-LINKS
+874 halte nichts
+875 stick 0 50
+881 stick 0 0
+883 halte C-RUNTER+C-RECHTS
+890 halte C-RUNTER
+891 halte C-RUNTER+C-RECHTS
+894 halte C-RUNTER
+907 halte nichts
+909 halte R
+979 halte nichts
+997 halte A
+1000 bild en1_01000
+1003 halte nichts
+1019 halte C-LINKS
+1083 stick 0 100
+1101 halte C-RECHTS
+1103 stick 0 0
+1113 stick 0 50
+1121 halte C-LINKS
+1127 stick 0 0
+1129 stick 0 100
+1134 halte nichts
+1135 halte C-RECHTS
+1158 halte nichts
+1159 halte C-LINKS
+1174 halte nichts
+1175 halte C-RECHTS
+1182 halte nichts
+1183 halte C-RECHTS
+1187 halte nichts
+1200 bild en1_01200
+1207 halte C-LINKS
+1210 halte nichts
+1227 stick 0 50
+1233 halte C-RECHTS
+1235 stick 0 0
+1236 halte nichts
+1237 halte C-RECHTS
+1237 stick 0 100
+1253 stick 0 0
+1261 stick 0 100
+1269 stick 0 50
+1270 halte nichts
+1271 halte C-LINKS
+1273 stick 0 0
+1279 halte C-HOCH+C-LINKS
+1280 halte C-HOCH
+1281 halte C-HOCH+C-RECHTS
+1301 halte C-RECHTS
+1303 halte C-RUNTER+C-RECHTS
+1308 halte C-RECHTS
+1309 halte C-RUNTER+C-RECHTS
+1312 halte C-RECHTS
+1337 halte C-LINKS
+1342 halte nichts
+1343 halte C-LINKS
+1349 halte nichts
+1353 halte Z
+1400 bild en1_01400
+1401 halte nichts
+1700 bild en1_01700
+2000 bild en1_02000
+2200 bild en1_02200
+2400 bild en1_02400
+2600 bild en1_02600
+2800 bild en1_02800
+3000 bild en1_03000
+3200 bild en1_03200
+3600 bild en1_03600
+4200 bild en1_04200
+5399 erwarte zf_haus == 0
+5399 erwarte zf_urteil == 1
+5399 erwarte zf_neu_sterne == 7
+5399 erwarte zf_tot == 0
+5399 erwarte zf_plan_irr == 0
+5399 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+5399 bild en1_ende
+5400 ende

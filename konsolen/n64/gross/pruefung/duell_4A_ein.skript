@@ -1,0 +1,152 @@
+# Zu zweit, Haus 4, ein Pad: eine Partie bis zum Sieg. Erzeugt von duell.mjs, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+280 halte HOCH
+284 halte nichts
+292 halte HOCH
+296 halte nichts
+304 halte HOCH
+308 halte nichts
+316 halte A
+320 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+520 halte A
+524 halte nichts
+574 halte A
+586 halte nichts
+677 halte B
+681 halte nichts
+691 halte B
+695 halte nichts
+699 halte RUNTER+C-LINKS
+704 halte RUNTER
+718 halte nichts
+733 stick 35 0
+738 stick 0 0
+743 stick 0 35
+754 stick 0 0
+767 halte A
+775 halte nichts
+776 bild 1-1-zielt
+782 erwarte pruef_zz_phase == 1
+839 bild 1-1-wirkt
+880 erwarte pruef_zz_dran == 1
+890 bild 1-2-haelt
+957 halte A
+961 halte nichts
+970 bild 1-2-ansage
+1005 halte C-RECHTS
+1085 halte nichts
+1091 stick 35 0
+1097 stick 0 0
+1101 stick 0 50
+1110 stick 0 0
+1123 halte A
+1131 halte nichts
+1132 bild 1-2-zielt
+1138 erwarte pruef_zz_phase == 1
+1195 bild 1-2-wirkt
+1297 erwarte pruef_zz_sieger == 1
+1297 erwarte pruef_zz_p1 == 0
+1297 erwarte pruef_zz_p2 == 1
+1302 bild 1-faellt-030
+1332 bild 1-faellt-060
+1372 bild 1-faellt-100
+1422 bild 1-faellt-150
+1894 bild 1-ergebnis
+1987 halte A
+1999 halte nichts
+2042 halte A
+2046 halte nichts
+2136 halte B
+2140 halte nichts
+2150 halte B
+2155 halte nichts
+2176 halte C-LINKS
+2290 halte nichts
+2296 stick -35 0
+2301 stick 0 0
+2306 stick 0 -50
+2315 stick 0 0
+2328 halte A
+2336 halte nichts
+2337 bild 2-1-zielt
+2343 erwarte pruef_zz_phase == 1
+2400 bild 2-1-wirkt
+2437 erwarte pruef_zz_dran == 0
+2447 bild 2-2-haelt
+2520 halte A
+2524 halte nichts
+2527 bild 2-2-ansage
+2568 halte C-RECHTS
+2648 halte nichts
+2654 stick 35 0
+2659 stick 0 0
+2664 stick 0 50
+2673 stick 0 0
+2686 halte A
+2694 halte nichts
+2695 bild 2-2-zielt
+2701 erwarte pruef_zz_phase == 1
+2758 bild 2-2-wirkt
+2861 erwarte pruef_zz_sieger == 0
+2861 erwarte pruef_zz_p1 == 1
+2861 erwarte pruef_zz_p2 == 1
+2866 bild 2-faellt-030
+2896 bild 2-faellt-060
+2936 bild 2-faellt-100
+2986 bild 2-faellt-150
+3459 bild 2-ergebnis
+3552 halte A
+3564 halte nichts
+3607 halte A
+3611 halte nichts
+3701 halte B
+3705 halte nichts
+3715 halte B
+3720 halte nichts
+3741 halte C-LINKS
+3855 halte nichts
+3861 stick -35 0
+3865 stick 0 0
+3869 stick 0 -50
+3878 stick 0 0
+3891 halte A
+3899 halte nichts
+3900 bild 3-1-zielt
+3906 erwarte pruef_zz_phase == 1
+3963 bild 3-1-wirkt
+4000 erwarte pruef_zz_dran == 1
+4010 bild 3-2-haelt
+4085 halte A
+4089 halte nichts
+4090 bild 3-2-ansage
+4133 halte C-RECHTS
+4213 halte nichts
+4219 stick 35 0
+4224 stick 0 0
+4229 stick 0 50
+4238 stick 0 0
+4251 halte A
+4259 halte nichts
+4260 bild 3-2-zielt
+4266 erwarte pruef_zz_phase == 1
+4323 bild 3-2-wirkt
+4426 erwarte pruef_zz_sieger == 1
+4426 erwarte pruef_zz_p1 == 1
+4426 erwarte pruef_zz_p2 == 2
+4431 bild 3-faellt-030
+4461 bild 3-faellt-060
+4501 bild 3-faellt-100
+4551 bild 3-faellt-150
+5022 bild 3-ergebnis
+5032 erwarte pruef_zustand == 7
+5032 lies pruef_abdruck:hex pruef_zz_p1 pruef_zz_p2 pruef_zz_prozent
+5042 tippe Z
+5102 erwarte pruef_zustand == 3
+5162 bild zurueck
+5172 ende

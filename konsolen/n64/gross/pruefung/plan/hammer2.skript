@@ -1,0 +1,115 @@
+1 setze pruef_schreiben 1
+2 setze pruef_pilot 1
+3 setze zf_plan+0 10310255
+3 setze zf_plan+4 20080108
+3 setze zf_plan+8 41400016
+3 setze zf_plan+12 40120002
+3 setze zf_plan+16 20080108
+3 setze zf_plan+20 40480001
+3 setze zf_plan+24 50000024
+3 setze zf_plan+28 20090108
+4 setze zf_plan+32 40480001
+4 setze zf_plan+36 50000024
+4 setze zf_plan+40 10305265
+4 setze zf_plan+44 10265275
+4 setze zf_plan+48 20080109
+4 setze zf_plan+52 40480001
+4 setze zf_plan+56 50000024
+4 setze zf_plan+60 10275315
+5 setze zf_plan+64 20090109
+5 setze zf_plan+68 40480001
+5 setze zf_plan+72 50000024
+5 setze zf_plan+76 10305310
+5 setze zf_plan+80 20130108
+5 setze zf_plan+84 40480001
+5 setze zf_plan+88 50000024
+5 setze zf_plan+92 10325265
+6 setze zf_plan+96 20140108
+6 setze zf_plan+100 40480001
+6 setze zf_plan+104 50000024
+6 setze zf_plan+108 10315275
+6 setze zf_plan+112 20130109
+6 setze zf_plan+116 40480001
+6 setze zf_plan+120 50000024
+6 setze zf_plan+124 10325315
+7 setze zf_plan+128 20140109
+7 setze zf_plan+132 40480001
+7 setze zf_plan+136 50000024
+7 setze zf_plan+140 10325290
+7 setze zf_plan+144 20120105
+7 setze zf_plan+148 40480001
+7 setze zf_plan+152 50000024
+7 setze zf_plan+156 20130105
+8 setze zf_plan+160 40480001
+8 setze zf_plan+164 50000024
+8 setze zf_plan+168 10315290
+8 setze zf_plan+172 10310285
+8 setze zf_plan+176 20080105
+8 setze zf_plan+180 40480001
+8 setze zf_plan+184 50000024
+8 setze zf_plan+188 20090105
+9 setze zf_plan+192 40480001
+9 setze zf_plan+196 50000024
+9 setze zf_plan+200 10335315
+9 setze zf_plan+204 10335335
+9 setze zf_plan+208 10310340
+9 setze zf_plan+212 60180095
+9 setze zf_plan+216 50003000
+9 setze zf_plan+220 0
+60 tippe START
+330 tippe RUNTER
+370 tippe A
+440 tippe RECHTS
+560 tippe A
+1000 bild hammer2_01000
+1100 bild hammer2_01100
+1200 bild hammer2_01200
+1300 bild hammer2_01300
+1400 bild hammer2_01400
+1500 bild hammer2_01500
+1600 bild hammer2_01600
+1700 bild hammer2_01700
+1800 bild hammer2_01800
+1900 bild hammer2_01900
+2000 bild hammer2_02000
+2100 bild hammer2_02100
+2200 bild hammer2_02200
+2300 bild hammer2_02300
+2400 bild hammer2_02400
+2500 bild hammer2_02500
+2600 bild hammer2_02600
+2700 bild hammer2_02700
+2800 bild hammer2_02800
+2900 bild hammer2_02900
+3000 bild hammer2_03000
+3100 bild hammer2_03100
+3200 bild hammer2_03200
+3300 bild hammer2_03300
+3400 bild hammer2_03400
+3500 bild hammer2_03500
+3600 bild hammer2_03600
+3700 bild hammer2_03700
+3800 bild hammer2_03800
+3900 bild hammer2_03900
+4000 bild hammer2_04000
+4100 bild hammer2_04100
+4200 bild hammer2_04200
+4300 bild hammer2_04300
+4400 bild hammer2_04400
+4500 bild hammer2_04500
+4600 bild hammer2_04600
+4700 bild hammer2_04700
+4800 bild hammer2_04800
+4900 bild hammer2_04900
+5000 bild hammer2_05000
+5100 bild hammer2_05100
+5200 bild hammer2_05200
+5300 bild hammer2_05300
+5400 bild hammer2_05400
+5500 bild hammer2_05500
+5600 bild hammer2_05600
+5700 bild hammer2_05700
+5800 bild hammer2_05800
+5900 bild hammer2_05900
+5999 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+6000 ende

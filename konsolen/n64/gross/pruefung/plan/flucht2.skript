@@ -1,0 +1,78 @@
+1 setze pruef_schreiben 1
+2 setze pruef_pilot 1
+3 setze zf_plan+0 10260220
+3 setze zf_plan+4 20040105
+3 setze zf_plan+8 41400016
+3 setze zf_plan+12 20040105
+3 setze zf_plan+16 40120001
+3 setze zf_plan+20 10270225
+3 setze zf_plan+24 20090105
+3 setze zf_plan+28 40120001
+4 setze zf_plan+32 10290240
+4 setze zf_plan+36 20120105
+4 setze zf_plan+40 40120001
+4 setze zf_plan+44 10340240
+4 setze zf_plan+48 20170105
+4 setze zf_plan+52 40120001
+4 setze zf_plan+56 10315245
+4 setze zf_plan+60 10310255
+5 setze zf_plan+64 20080108
+5 setze zf_plan+68 40120001
+5 setze zf_plan+72 20130108
+5 setze zf_plan+76 40120001
+5 setze zf_plan+80 40800004
+5 setze zf_plan+84 10295230
+5 setze zf_plan+88 10205140
+5 setze zf_plan+92 10175135
+6 setze zf_plan+96 60325096
+6 setze zf_plan+100 70000000
+6 setze zf_plan+104 0
+60 tippe START
+330 tippe RUNTER
+370 tippe A
+440 tippe RECHTS
+560 tippe A
+1500 bild flucht2_01500
+1590 bild flucht2_01590
+1680 bild flucht2_01680
+1770 bild flucht2_01770
+1860 bild flucht2_01860
+1950 bild flucht2_01950
+2040 bild flucht2_02040
+2130 bild flucht2_02130
+2220 bild flucht2_02220
+2310 bild flucht2_02310
+2400 bild flucht2_02400
+2490 bild flucht2_02490
+2580 bild flucht2_02580
+2670 bild flucht2_02670
+2760 bild flucht2_02760
+2850 bild flucht2_02850
+2940 bild flucht2_02940
+3030 bild flucht2_03030
+3120 bild flucht2_03120
+3210 bild flucht2_03210
+3300 bild flucht2_03300
+3390 bild flucht2_03390
+3480 bild flucht2_03480
+3570 bild flucht2_03570
+3660 bild flucht2_03660
+3750 bild flucht2_03750
+3840 bild flucht2_03840
+3930 bild flucht2_03930
+4020 bild flucht2_04020
+4110 bild flucht2_04110
+4200 bild flucht2_04200
+4290 bild flucht2_04290
+4380 bild flucht2_04380
+4470 bild flucht2_04470
+4560 bild flucht2_04560
+4650 bild flucht2_04650
+4740 bild flucht2_04740
+4830 bild flucht2_04830
+4920 bild flucht2_04920
+5010 bild flucht2_05010
+5100 bild flucht2_05100
+5190 bild flucht2_05190
+5199 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+5200 ende

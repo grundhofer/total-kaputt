@@ -1,0 +1,126 @@
+# Karten des Schadensmodus fuer das N64. Quelle: erweiterung/inhalt/level/haeuser.txt (@13, @14 N64), Stand 31.12.2026.
+# werkzeuge/karten.mjs macht daraus level/schaden_level.c. Raster 24x16x24, x nach rechts, y nach oben, z nach hinten.
+# @Name                 T ladungen=3 winkel neigung abstand blick=x,y,z (Bloecke) start=x,y,z marken=1000,9000,14000 (je 100 Euro) schild=x,y,z (Mitte der Schrift)
+# Stoffe: Z Ziegel, H Holz, B Beton, G Glas, L leer; W davor = nur die vier Aussenwaende. Spaetere Zeilen ueberschreiben fruehere.
+# D Art x y z block ganz nass NAME [Stoff]      Dinge mit Wert, je 100 Euro. Die erste passende Zeile gilt
+# Aussehen: werkzeuge/kleider.txt, @101 und @102
+# Buchstabe: L x/y/z[/Stufe] ...                              Plaene zum Messen
+@Marktplatz
+T ladungen=3 winkel=-430 neigung=150 abstand=38 blick=11.5,5.5,11.5 start=5,1,9 marken=500,9000,15000 schild=11.5,4.5,7
+WZ 2-5 0-13 9-12
+B 2-5 12-13 9-12
+B 2-5 0-4 9-12
+H 2-5 14 9-12
+Z 7 0-2 7-14
+Z 10 0-2 7
+Z 13 0-2 7
+Z 10 0-2 14
+Z 13 0-2 14
+Z 15 0-2 7-14
+G 8-9 0-2 7
+G 11-12 0-2 7
+G 14 0-2 7
+G 8-9 0-2 14
+G 11-12 0-2 14
+G 14 0-2 14
+G 15 0-2 9-12
+H 7-15 3 7-14
+WZ 7-15 4-6 7-14
+G 8-9 5-6 7
+G 11-12 5-6 7
+G 8-9 5-6 14
+G 11-12 5-6 14
+H 7-15 7 7-14
+H 7-15 8 8-13
+H 15 0-1 10-11
+Z 17 0-5 8-9
+Z 22 0-5 8-9
+Z 17 0-5 12-13
+Z 22 0-5 12-13
+B 17-22 6 8-13
+H 17-22 7-9 8-13
+Z 19-20 7-8 10-11
+H 18-21 10 9-12
+H 19-20 11 10-11
+Z 1 0-2 14-20
+Z 4 0-2 14
+Z 6 0-2 14-20
+Z 4 0-2 20
+G 2-3 0-2 14
+G 5 0-2 14
+G 2-3 0-2 20
+H 1-6 3 14-20
+WZ 1-6 4-5 14-20
+H 1-6 6 14-20
+H 16 0-1 8-9
+H 11-12 0 4
+D GAS 15 0-1 10-11 0 400 0 GASTANK
+D ZIEL 2-5 0-14 9-12 1 0 0 TURM
+D BAU 7-15 0-6 7-14 40 0 300 SCHAUFENSTER G
+D BAU 7-15 0-8 7-14 12 2000 0 KAUFHAUS
+D TANK 17-22 6-11 8-13 10 1200 0 WASSERTANK
+D BAU 17-22 0-5 8-13 10 500 0 WASSERTURM
+D ROT 16 0-1 8-9 0 250 0 TANKWAGEN
+D AUTO 11-12 0 4 0 3000 0 SPORTWAGEN
+D BAU 1-6 0-2 14-20 15 0 0 FENSTER G
+D BAU 1-6 0-6 14-20 8 1500 0 WOHNHAUS
+A: L 5/1/9 L 5/1/12
+B: L 5/1/9 L 5/1/12 L 5/8/10
+C: L 5/2/9 L 5/2/12
+D: L 5/1/9 L 5/1/12 L 5/1/10
+X: L 2/1/9 L 2/1/12
+Y: L 3/1/9 L 4/1/12
+E: L 5/1/9
+W: L 5/5/12 L 5/5/9
+Z: L 2/1/9 L 5/1/9
+@Hafen
+T ladungen=3 winkel=-430 neigung=150 abstand=38 blick=11,5.5,11.5 start=5,1,10 marken=350,9000,12500 schild=11,6.5,7
+WZ 2-5 0-13 10-13
+B 2-5 9-13 10-13
+B 2-5 0-4 10-13
+H 0-10 14 11-12
+Z 7 0-2 7-16
+Z 14 0-2 7-16
+Z 10-11 0-2 7
+Z 10-11 0-2 16
+G 8-9 0-2 7
+G 12-13 0-2 7
+G 8-9 0-2 16
+G 12-13 0-2 16
+H 14 0-1 11-12
+B 7-14 3 7-16
+WH 7-14 4-6 7-16
+B 7-14 7 7-16
+H 16-17 0-1 6-7
+H 16-17 0-1 9-10
+H 16-17 0-1 13-14
+H 16-17 0-1 16-17
+Z 18 0-2 10
+Z 18 0-2 13
+Z 21 0-2 10
+Z 21 0-2 13
+WZ 18-21 3-9 10-13
+B 18-21 10 10-13
+WG 18-21 11 10-13
+H 18-21 12 10-13
+H 15 0 11-12
+H 11-12 0 4
+D ROT 16-17 0-1 6-7 0 400 0 TANK
+D ROT 16-17 0-1 9-10 0 400 0 TANK
+D ROT 16-17 0-1 13-14 0 400 0 TANK
+D ROT 16-17 0-1 16-17 0 400 0 TANK
+D GAS 14 0-1 11-12 0 300 0 ROHRLEITUNG
+D ROT 15 0 11-12 0 250 0 STAPLER
+D BAU 7-14 0-7 7-16 8 2000 0 LAGERHAUS
+D ZIEL 2-5 0-13 10-13 1 0 0 KRAN
+D BAU 0-10 14 11-12 1 0 0 AUSLEGER
+D BAU 18-21 0-12 10-13 10 3000 0 LEUCHTTURM
+D AUTO 11-12 0 4 0 3000 0 SPORTWAGEN
+A: L 5/1/10 L 5/1/13
+B: L 5/1/10 L 5/1/13 L 5/8/11
+C: L 5/2/10 L 5/2/13
+X: L 2/1/10 L 2/1/13
+Y: L 3/1/10 L 4/1/13
+E: L 5/1/10
+W: L 5/1/13 L 5/0/10
+V: L 5/1/11/2 L 4/0/13

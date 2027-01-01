@@ -1,0 +1,220 @@
+# Zu Fuss, Plan h3, nur Controllertasten. Erzeugt von zufuss.sh nach, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+330 halte RUNTER
+334 halte nichts
+370 halte A
+374 halte nichts
+400 bild h3_00400
+440 halte RECHTS
+444 halte nichts
+450 halte RECHTS
+454 halte nichts
+560 halte A
+564 halte nichts
+600 bild h3_00600
+766 halte C-RECHTS
+775 stick 0 100
+780 halte nichts
+781 halte C-RECHTS
+799 halte C-LINKS
+800 bild h3_00800
+804 halte nichts
+805 halte C-LINKS
+811 halte nichts
+831 halte C-RECHTS
+834 halte nichts
+925 halte C-LINKS
+928 halte nichts
+957 halte C-RECHTS
+957 stick 0 50
+960 halte nichts
+961 halte C-RECHTS
+963 stick 0 0
+964 halte nichts
+965 halte C-LINKS
+975 stick 0 100
+993 halte C-RECHTS
+998 halte nichts
+999 halte C-RECHTS
+1000 bild h3_01000
+1004 halte nichts
+1047 halte C-LINKS
+1050 halte nichts
+1061 stick 0 50
+1067 stick 0 0
+1069 halte C-LINKS
+1091 stick 0 100
+1097 halte nichts
+1099 halte C-RECHTS
+1099 stick 0 50
+1107 stick 0 0
+1109 stick 0 100
+1112 halte nichts
+1113 halte C-LINKS
+1115 stick 0 0
+1117 stick 0 100
+1141 halte C-RECHTS
+1148 halte nichts
+1149 halte C-RECHTS
+1156 halte nichts
+1157 halte C-RECHTS
+1160 halte nichts
+1163 halte C-LINKS
+1165 stick 0 50
+1166 halte nichts
+1173 stick 0 0
+1175 halte C-LINKS
+1175 stick 0 100
+1185 stick 0 0
+1193 stick 0 100
+1200 bild h3_01200
+1201 stick 0 50
+1202 halte nichts
+1203 halte C-RECHTS
+1205 stick 0 0
+1211 halte C-LINKS
+1231 stick 0 100
+1248 halte nichts
+1249 halte C-RECHTS
+1258 halte nichts
+1259 halte C-RECHTS
+1264 halte nichts
+1271 halte C-LINKS
+1274 halte nichts
+1293 stick 0 50
+1297 halte C-RECHTS
+1299 stick 0 0
+1300 halte nichts
+1301 halte C-LINKS
+1333 stick 0 50
+1341 stick 0 0
+1343 halte C-RUNTER+C-RECHTS
+1367 halte C-RECHTS
+1369 halte C-HOCH+C-RECHTS
+1376 halte C-RECHTS
+1379 halte C-RUNTER+C-RECHTS
+1382 halte C-RECHTS
+1400 bild h3_01400
+1401 halte nichts
+1403 halte R
+1473 halte nichts
+1491 halte A
+1497 halte nichts
+1513 halte C-RECHTS
+1559 halte nichts
+1561 halte A
+1567 halte nichts
+1583 halte C-RECHTS
+1583 stick 0 100
+1606 halte nichts
+1607 halte C-LINKS
+1622 halte nichts
+1623 halte C-RECHTS
+1635 halte C-LINKS
+1645 halte nichts
+1647 halte C-RECHTS
+1649 stick 0 50
+1652 halte nichts
+1653 halte C-RECHTS
+1655 stick 0 0
+1658 halte nichts
+1659 halte C-LINKS
+1685 stick 0 100
+1700 bild h3_01700
+1701 halte C-RECHTS
+1705 stick 0 50
+1713 halte nichts
+1713 stick 0 0
+1715 halte C-LINKS
+1715 stick 0 100
+1729 halte C-RECHTS
+1739 halte nichts
+1741 halte C-LINKS
+1746 halte nichts
+1793 halte C-LINKS
+1795 stick 0 50
+1796 halte nichts
+1801 stick 0 0
+1803 halte C-LINKS
+1831 stick 0 100
+1848 halte nichts
+1849 halte C-RECHTS
+1856 halte nichts
+1857 halte C-RECHTS
+1863 halte nichts
+1865 halte C-LINKS
+1868 halte nichts
+1879 stick 0 50
+1885 stick 0 0
+1887 halte C-LINKS
+1887 stick 0 100
+1892 halte nichts
+2000 bild h3_02000
+2013 halte C-LINKS
+2016 halte nichts
+2029 stick 0 50
+2035 stick 0 0
+2037 halte C-LINKS
+2047 stick 0 100
+2065 halte C-RECHTS
+2078 halte nichts
+2079 halte C-LINKS
+2084 halte nichts
+2085 halte C-LINKS
+2090 halte nichts
+2095 stick 0 50
+2101 stick 0 0
+2103 halte C-RECHTS
+2129 stick 0 100
+2136 halte nichts
+2137 halte C-LINKS
+2143 stick 0 0
+2151 stick 0 50
+2155 stick 0 0
+2156 halte nichts
+2157 halte C-RECHTS
+2195 stick 0 100
+2200 bild h3_02200
+2203 halte C-LINKS
+2207 stick 0 0
+2219 stick 0 100
+2220 halte nichts
+2221 halte C-RECHTS
+2227 stick 0 0
+2232 halte nichts
+2233 halte C-RECHTS
+2233 stick 0 100
+2242 halte nichts
+2243 halte C-RECHTS
+2243 stick 0 50
+2246 halte nichts
+2249 halte C-LINKS
+2251 stick 0 0
+2253 halte C-HOCH+C-RECHTS
+2273 halte C-RUNTER+C-RECHTS
+2276 halte C-RECHTS
+2277 halte C-RUNTER+C-RECHTS
+2282 halte C-RECHTS
+2313 halte C-LINKS
+2318 halte nichts
+2319 halte C-LINKS
+2325 halte nichts
+2329 halte Z
+2378 halte nichts
+2400 bild h3_02400
+2600 bild h3_02600
+2800 bild h3_02800
+3000 bild h3_03000
+3200 bild h3_03200
+3600 bild h3_03600
+4200 bild h3_04200
+5399 erwarte zf_haus == 2
+5399 erwarte zf_urteil == 1
+5399 erwarte zf_neu_sterne == 7
+5399 erwarte zf_tot == 0
+5399 erwarte zf_plan_irr == 0
+5399 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+5399 bild h3_ende
+5400 ende

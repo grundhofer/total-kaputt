@@ -1,0 +1,16 @@
+node_modules/
+build/
+.DS_Store
+ketten/
+__pycache__/
+# Kopie aus ketten/snes/, legt spielen.sh selbst an
+fertig/*/emulator/mesen/
+# Kompilate des N64-Prüfprogramms, aus emulator/bauen.sh
+konsolen/n64/*/emulator/n64pruef
+konsolen/n64/*/emulator/fenster
+fertig/*/emulator/fenster
+# Spielstände und Protokolle beim Spielen
+fertig/*/emulator/*.log
+fertig/*/spielstand.eeprom
+fertig/ps1-gross/emulator/memcard*.mcd
+fertig/ps1-gross/emulator/pcsx.json

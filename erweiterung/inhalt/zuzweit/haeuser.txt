@@ -1,0 +1,118 @@
+# Zu zweit: drei Haeuser aus kern2/level/LISTEN.md (Abschrift vom 31.12.2026), nur zum Nachspielen:
+
+@1 PS1 Auf vier Beinen
+T hammer=24 kanone=6 ladung=0 ziel=70 sparsam=14
+SAND vorn
+Z 5-6 0-3 2-4
+Z 9-10 0-3 2-4
+Z 5-6 0-3 7-9
+Z 9-10 0-3 7-9
+B 4-11 4 2-9
+WH 4-11 5-8 2-9
+H 4-11 9 2-9
+N 14-20 0-6 2-9
+A: H 5-6/0/2, H 9-10/0/2, H 5/0/3, H 10/0/3, H 6/0/3
+B: K 5/0/2 z+, K 10/0/2 z+, H 6/0/2, H 9/0/2, H 6/0/3
+X: H 9-10/1/2-4, H 9-10/1/7-9
+
+@1 N64 Auf vier Beinen
+T hammer=24 kanone=6 ladung=0 ziel=70 sparsam=14
+SAND vorn
+Z 4-5 0-4 2-4
+Z 10-11 0-4 2-4
+Z 4-5 0-4 7-9
+Z 10-11 0-4 7-9
+B 3-12 5 2-9
+WH 3-12 6-9 2-9
+H 3-12 10 2-9
+H 3-12 11 3-8
+H 3-12 12 5-6
+N 15-21 0-7 2-10
+A: H 4-5/1/2, H 10-11/1/2, H 4/1/3, H 11/1/3
+B: K 4/1/2 z+, K 11/1/2 z+, H 5/1/2, H 10/1/2
+X: H 10-11/1/2-4, H 11/1/7-9, H 10/1/7-9
+
+@2 PS1 Laden
+T hammer=28 kanone=0 ladung=2 ziel=70 sparsam=18 startx=7 starty=1 startz=2
+SAND vorn
+Z 2-3 0-3 2-11
+WZ 2-11 0-3 2-11
+. 5-6 0-3 2
+. 8-9 0-3 2
+G 5-6 0-2 2
+G 8-9 0-2 2
+B 2-11 4 2-11
+WH 2-11 5-9 2-11
+G 4-5 6 2
+G 8-9 6 2
+G 11 6 6-7
+H 2-11 10 2-11
+N 15-21 0-7 2-11
+A: H 7/1/2, H 10-11/1/2, L 11/1/5, L 3/1/4, ZUEND
+B: H 7/1/2, L 2/1/4, L 11/1/4, ZUEND
+P: H 2-3/1/2, H 10-11/1/2, H 7/1/2
+X: H 7/1/2, H 10-11/1/2, H 6-7/1/11, L 11/1/4, L 11/1/9, ZUEND
+
+@2 N64 Laden
+T hammer=28 kanone=0 ladung=2 ziel=70 sparsam=18 startx=7 starty=1 startz=2
+SAND vorn
+Z 2-3 0-3 2-11
+WZ 2-11 0-3 2-11
+. 5-6 0-3 2
+. 8-9 0-3 2
+G 5-6 0-2 2
+G 8-9 0-2 2
+B 2-11 4 2-11
+WH 2-11 5-9 2-11
+G 4-5 6 2
+G 8-9 6 2
+G 11 6 6-7
+H 2-11 10 2-11
+H 2-11 11 5-8
+N 15-21 0-8 2-13
+A: H 7/1/2, H 10-11/1/2, L 11/1/5, L 3/1/4, ZUEND
+B: H 7/1/2, L 2/1/4, L 11/1/4, ZUEND
+P: H 2-3/1/2, H 10-11/1/2, H 7/1/2
+X: H 7/1/2, H 10-11/1/2, H 7/1/11, H 11/1/7, L 11/1/4, L 11/1/10, ZUEND
+
+@4 PS1 Luecke
+T hammer=12 kanone=0 ladung=4 ziel=90 sparsam=24 startx=6 starty=1 startz=3
+SAND unten
+KAM neigung=230
+Z 5-7 0-3 3-4
+Z 10-12 0-3 3-4
+Z 5-7 0-3 7-8
+Z 10-12 0-3 7-8
+H 5-12 4 3-8
+WH 5-12 5-9 3-8
+H 5-12 10 3-8
+N 15-18 0-7 3-11
+N 5-12 0-7 11-11
+N 0-2 0-7 3-8
+N 5-12 0-2 0-0
+A: L 6/1/3, L 11/1/3, L 6/1/7, L 11/1/7, ZUEND
+B: H 5-7/1/3, L 11/0/3, L 6/0/7, L 11/0/7, ZUEND
+X: L 6/1/3, L 11/1/3, ZUEND
+Y: L 6/1/3, L 11/1/7, ZUEND
+Z: L 6/1/3, L 11/1/3, L 6/1/7 3, L 11/1/7 3, ZUEND
+
+@4 N64 Luecke
+T hammer=12 kanone=0 ladung=4 ziel=90 sparsam=24 startx=8 starty=1 startz=6
+SAND unten
+KAM neigung=230
+Z 7-9 0-3 6-7
+Z 12-14 0-3 6-7
+Z 7-9 0-3 10-11
+Z 12-14 0-3 10-11
+B 7-14 4 6-11
+WH 7-14 5-9 6-11
+H 7-14 10 6-11
+N 17-20 0-7 6-14
+N 7-14 0-7 14-14
+N 2-4 0-7 6-11
+N 7-14 0-2 3-3
+A: L 8/1/6, L 13/1/6, L 8/1/10, L 13/1/10, ZUEND
+B: L 9/2/6, L 12/0/6, L 9/0/10, L 12/2/10, ZUEND
+X: L 8/1/6, L 13/1/6, ZUEND
+Y: L 8/1/6, L 13/1/10, ZUEND
+Z: L 8/1/6, L 13/1/6, L 8/1/10 3, L 13/1/10 3, ZUEND

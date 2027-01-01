@@ -1,0 +1,95 @@
+1 setze pruef_schreiben 1
+2 setze pruef_pilot 1
+3 setze zf_plan+0 10260220
+3 setze zf_plan+4 20040105
+3 setze zf_plan+8 41400016
+3 setze zf_plan+12 20040105
+3 setze zf_plan+16 40120001
+3 setze zf_plan+20 10270225
+3 setze zf_plan+24 20090105
+3 setze zf_plan+28 40120001
+4 setze zf_plan+32 10290240
+4 setze zf_plan+36 20120105
+4 setze zf_plan+40 40120001
+4 setze zf_plan+44 10340240
+4 setze zf_plan+48 20170105
+4 setze zf_plan+52 40120001
+4 setze zf_plan+56 10315245
+4 setze zf_plan+60 10310255
+5 setze zf_plan+64 20080108
+5 setze zf_plan+68 40120001
+5 setze zf_plan+72 20130108
+5 setze zf_plan+76 40120001
+5 setze zf_plan+80 10325305
+5 setze zf_plan+84 10335315
+5 setze zf_plan+88 10335350
+5 setze zf_plan+92 10310375
+6 setze zf_plan+96 60215095
+6 setze zf_plan+100 40800004
+6 setze zf_plan+104 50003000
+6 setze zf_plan+108 0
+60 tippe START
+330 tippe RUNTER
+370 tippe A
+440 tippe RECHTS
+560 tippe A
+1500 messen stehen start
+2700 messen stehen end
+2700 bild innen2_02700
+2750 bild innen2_02750
+2780 messen sturz start
+2800 bild innen2_02800
+2850 bild innen2_02850
+2900 bild innen2_02900
+2950 bild innen2_02950
+3000 bild innen2_03000
+3050 bild innen2_03050
+3100 bild innen2_03100
+3150 bild innen2_03150
+3200 bild innen2_03200
+3250 bild innen2_03250
+3300 bild innen2_03300
+3350 bild innen2_03350
+3400 bild innen2_03400
+3450 bild innen2_03450
+3500 bild innen2_03500
+3550 bild innen2_03550
+3600 bild innen2_03600
+3650 bild innen2_03650
+3700 bild innen2_03700
+3750 bild innen2_03750
+3800 bild innen2_03800
+3850 bild innen2_03850
+3900 bild innen2_03900
+3950 bild innen2_03950
+4000 bild innen2_04000
+4050 bild innen2_04050
+4100 bild innen2_04100
+4150 bild innen2_04150
+4200 bild innen2_04200
+4250 bild innen2_04250
+4300 bild innen2_04300
+4350 bild innen2_04350
+4400 bild innen2_04400
+4450 bild innen2_04450
+4500 bild innen2_04500
+4550 bild innen2_04550
+4600 bild innen2_04600
+4650 bild innen2_04650
+4700 bild innen2_04700
+4750 bild innen2_04750
+4800 bild innen2_04800
+4850 bild innen2_04850
+4900 messen sturz end
+4900 bild innen2_04900
+4950 bild innen2_04950
+5000 bild innen2_05000
+5050 bild innen2_05050
+5100 bild innen2_05100
+5150 bild innen2_05150
+5200 bild innen2_05200
+5250 bild innen2_05250
+5300 bild innen2_05300
+5350 bild innen2_05350
+5399 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+5400 ende

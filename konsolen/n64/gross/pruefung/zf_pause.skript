@@ -1,0 +1,46 @@
+# Zu Fuss: Pause, Neustart mit langem START, Hauswahl, zurueck ins Menue. Von Hand geschrieben, Anfang aus zf_h1
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+330 halte RUNTER
+334 halte nichts
+370 halte A
+374 halte nichts
+560 halte A
+564 halte nichts
+761 halte C-LINKS
+761 stick 0 100
+765 halte nichts
+831 halte C-RECHTS
+834 halte nichts
+871 halte C-LINKS
+874 halte nichts
+875 stick 0 50
+881 stick 0 0
+883 halte C-RUNTER+C-RECHTS
+890 halte C-RUNTER
+891 halte C-RUNTER+C-RECHTS
+894 halte C-RUNTER
+905 halte nichts
+905 stick 0 0
+920 tippe START
+960 bild pause1
+962 erwarte zf_zustand == 3
+965 setze sprache 1
+980 bild pause2
+984 setze sprache 0
+990 tippe START
+1010 erwarte zf_zustand == 2
+1020 halte START
+1070 halte nichts
+1090 erwarte zf_zustand == 2
+1091 tippe START
+1110 tippe RUNTER
+1120 tippe RUNTER
+1130 tippe A
+1160 erwarte zf_zustand == -1
+1170 bild pause_wahl
+1180 tippe B
+1230 erwarte zf_zustand == -1
+1240 bild pause_menue
+1241 ende

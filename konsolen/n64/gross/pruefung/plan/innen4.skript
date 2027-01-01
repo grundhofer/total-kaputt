@@ -1,0 +1,76 @@
+1 setze pruef_schreiben 1
+2 setze pruef_pilot 1
+3 setze zf_plan+0 10205315
+3 setze zf_plan+4 10280330
+3 setze zf_plan+8 20100110
+3 setze zf_plan+12 41400016
+3 setze zf_plan+16 20100110
+3 setze zf_plan+20 40120001
+3 setze zf_plan+24 10280325
+3 setze zf_plan+28 20090114
+4 setze zf_plan+32 40120001
+4 setze zf_plan+36 10275295
+4 setze zf_plan+40 10240270
+4 setze zf_plan+44 60300095
+4 setze zf_plan+48 40800004
+4 setze zf_plan+52 50003000
+4 setze zf_plan+56 0
+60 tippe START
+330 tippe RUNTER
+370 tippe A
+440 tippe RECHTS
+450 tippe RECHTS
+460 tippe RECHTS
+560 tippe A
+2000 bild innen4_02000
+2040 bild innen4_02040
+2080 bild innen4_02080
+2120 bild innen4_02120
+2160 bild innen4_02160
+2200 bild innen4_02200
+2240 bild innen4_02240
+2280 bild innen4_02280
+2300 messen sturz start
+2320 bild innen4_02320
+2360 bild innen4_02360
+2400 bild innen4_02400
+2440 bild innen4_02440
+2480 bild innen4_02480
+2520 bild innen4_02520
+2560 bild innen4_02560
+2600 bild innen4_02600
+2640 bild innen4_02640
+2680 bild innen4_02680
+2720 bild innen4_02720
+2760 bild innen4_02760
+2800 bild innen4_02800
+2840 bild innen4_02840
+2880 bild innen4_02880
+2920 bild innen4_02920
+2960 bild innen4_02960
+3000 bild innen4_03000
+3040 bild innen4_03040
+3080 bild innen4_03080
+3120 bild innen4_03120
+3160 bild innen4_03160
+3200 bild innen4_03200
+3240 bild innen4_03240
+3280 bild innen4_03280
+3320 bild innen4_03320
+3360 bild innen4_03360
+3400 bild innen4_03400
+3440 bild innen4_03440
+3480 bild innen4_03480
+3520 bild innen4_03520
+3560 bild innen4_03560
+3600 bild innen4_03600
+3640 bild innen4_03640
+3680 bild innen4_03680
+3720 bild innen4_03720
+3760 bild innen4_03760
+3800 bild innen4_03800
+3840 bild innen4_03840
+3860 messen sturz end
+3880 bild innen4_03880
+3899 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+3900 ende

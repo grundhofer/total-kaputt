@@ -1,0 +1,47 @@
+--- a/main.c	2026-12-31 00:39:00
++++ b/main.c	2026-12-31 00:39:00
+@@ -12,6 +12,7 @@
+ 
+ // ---------------------------------------------------------------- saida
+ 
++volatile uint32_t pruef_bereit = 0, pruef_fertig = 0, pruef_teil = 0;
+ static int sd_ok;
+ int run_no = 1;
+ static FILE *sd_f;
+@@ -379,16 +380,16 @@
+     status("FIM (execucao %d). pode desligar.", run_no);
+     for (;;) {}
+ #endif
+-    status("RDP...");
++    pruef_bereit = 0x4C4F5321;
++#if __has_include("teil_rdp.h")
+     suite_rdp();
+-    status("RDP: lista, TLUT, repeticoes...");
+-    suite_rdp_extra();
+-    status("memoria e disputa...");
+-    suite_mem();
+-    status("CPU...");
+-    suite_cpu();
+-    status("RSP...");
+-    suite_rsp();
++#else
++    suite_rsp(); pruef_teil = 1;
++    suite_cpu(); pruef_teil = 2;
++    suite_mem(); pruef_teil = 3;
++#endif
++    pruef_fertig = 1;
++    for (;;) {}
+     status("sincronismo CPU x RSP...");
+     suite_sync();
+     status("VI, AI, PI, SI...");
+--- a/s_mem.c	2026-12-31 00:39:00
++++ b/s_mem.c	2026-12-31 00:39:00
+@@ -10,7 +10,7 @@
+ #define W 320
+ #define H 240
+ 
+-static uint8_t cpu_buf[16384] __attribute__((aligned(16)));  // banco 0
++static uint8_t cpu_buf[65536] __attribute__((aligned(16)));  // banco 0
+ #define SAME_BANK_BUF 0x2C0000                                  // banco 2, longe da cor e do Z
+ 
+ void nop_block(void);

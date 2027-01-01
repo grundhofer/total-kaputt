@@ -1,0 +1,11 @@
+// node proben.mjs --level 6 [--konsole ..] [--n 1200] [--ladungen 1,2] [--stufen 1]: zufaellige Ladungen (ohne Hammer) auf sichtbare Bloecke, jede Gruppe ein Lauf wie im Spiel.
+// Anteil mit drei Sternen, geschafft, Nachbar getroffen, Band gerissen; dazu nach Lage der Ladungen (Lage unten/oben, Seite links/rechts/vorn/hinten).
+import fs from 'node:fs'; import {lies, ENTWURF, PROFIL} from './plan.mjs'; import {baue, spiele, alsZahlen} from './spiele.mjs'; import {sterne, draussen} from './wertung.mjs'; import {ziele, wuerfel} from './billig.mjs';
+const o = {}; for (let i = 2; i < process.argv.length; i += 2) o[process.argv[i].slice(2)] = process.argv[i + 1];
+for (const p of (o.konsole ?? 'PS1,N64').split(',')) { const b = baue(p); for (const l of lies(fs.readFileSync(ENTWURF, 'utf8')).filter(l => l.p === p && o.level.split(',').includes(String(l.nr)))) for (const m of (o.ladungen ?? '1,2').split(',').map(Number)) { if (m > l.T.ladung) continue;
+  const W = wuerfel(+(o.saat ?? 5)), Z = ziele(l), S = [], n = m === 1 ? Z.length * 4 : +(o.n ?? 1200); for (let i = 0; i < n; i++) { const c = []; for (let j = 0; j < m; j++) c.push({art: 'L', p: (m === 1 ? Z[i % Z.length] : Z[W(Z.length)]).c, r: 3, n: +(o.stufen ?? 1) > 1 ? 1 + W(+o.stufen) : 1}); S.push(c); }
+  const E = await spiele(b.exe, p, S.map((s, i) => ({level: l.nr, weg: alsZahlen(l, [...s, {art: 'Z'}]), budget: Math.round(PROFIL[p].budget[0] * (.7 + .15 * (i % 5))), streu: 60, saat: i + 1})), 4), hy = l.kasten[1][1], hx = l.kasten[0], hz = l.kasten[2];
+  const st = E.map(e => sterne(l, e)), nm = c => (c[1] > hy / 2 ? 'o' : 'u') + (c[0] === hx[0] ? 'l' : c[0] === hx[1] ? 'r' : c[2] === hz[0] ? 'v' : c[2] === hz[1] ? 'h' : 'm'), G = {};
+  E.forEach((e, i) => { const k = S[i].map(x => nm(x.p)).sort().join('+'); (G[k] ??= [0, 0, 0])[1]++; if (st[i] === 3) G[k][0]++; if (e.nb) G[k][2]++; });
+  console.log(`${l.nr} ${p} ${m} Ladung(en): drei Sterne ${st.filter(x => x === 3).length}/${n}, geschafft ${st.filter(x => x).length}, Ziel ${E.filter(e => e.gef >= l.T.ziel).length}, Nachbar ${E.filter(e => e.nb).length}, Band ${E.filter(e => draussen(l, e) > 40).length} | ` + Object.entries(G).sort((a, b) => b[1][0] / b[1][1] - a[1][0] / a[1][1]).slice(0, +(o.zeig ?? 14)).map(([k, v]) => `${k} ${v[0]}/${v[1]}${v[2] ? ' nb' + v[2] : ''}`).join(', ')); }
+  b.weg(); }

@@ -1,0 +1,86 @@
+1 setze pruef_schreiben 1
+2 setze pruef_pilot 1
+3 setze zf_plan+0 10205315
+3 setze zf_plan+4 10280330
+3 setze zf_plan+8 20100110
+3 setze zf_plan+12 41400016
+3 setze zf_plan+16 20100110
+3 setze zf_plan+20 40120001
+3 setze zf_plan+24 10280325
+3 setze zf_plan+28 20090114
+4 setze zf_plan+32 40120001
+4 setze zf_plan+36 10210320
+4 setze zf_plan+40 10200310
+4 setze zf_plan+44 10200245
+4 setze zf_plan+48 10275170
+4 setze zf_plan+52 10275150
+4 setze zf_plan+56 10260145
+4 setze zf_plan+60 10240140
+5 setze zf_plan+64 60342096
+5 setze zf_plan+68 80000000
+5 setze zf_plan+72 40800004
+5 setze zf_plan+76 110000000
+5 setze zf_plan+80 50000200
+5 setze zf_plan+84 40120512
+5 setze zf_plan+88 50000030
+5 setze zf_plan+92 10275150
+6 setze zf_plan+96 10275170
+6 setze zf_plan+100 10200245
+6 setze zf_plan+104 10205315
+6 setze zf_plan+108 10250330
+6 setze zf_plan+112 60270094
+6 setze zf_plan+116 50000100
+6 setze zf_plan+120 60300072
+6 setze zf_plan+124 50000100
+7 setze zf_plan+128 0
+60 tippe START
+330 tippe RUNTER
+370 tippe A
+440 tippe RECHTS
+450 tippe RECHTS
+460 tippe RECHTS
+560 tippe A
+2900 bild besuch4_02900
+2960 bild besuch4_02960
+3020 bild besuch4_03020
+3080 bild besuch4_03080
+3140 bild besuch4_03140
+3200 bild besuch4_03200
+3260 bild besuch4_03260
+3320 bild besuch4_03320
+3380 bild besuch4_03380
+3440 bild besuch4_03440
+3500 bild besuch4_03500
+3560 bild besuch4_03560
+3620 bild besuch4_03620
+3680 bild besuch4_03680
+3740 bild besuch4_03740
+3800 bild besuch4_03800
+3860 bild besuch4_03860
+3920 bild besuch4_03920
+3980 bild besuch4_03980
+4040 bild besuch4_04040
+4100 bild besuch4_04100
+4160 bild besuch4_04160
+4220 bild besuch4_04220
+4280 bild besuch4_04280
+4340 bild besuch4_04340
+4400 bild besuch4_04400
+4460 bild besuch4_04460
+4520 bild besuch4_04520
+4580 bild besuch4_04580
+4640 bild besuch4_04640
+4700 bild besuch4_04700
+4760 bild besuch4_04760
+4820 bild besuch4_04820
+4880 bild besuch4_04880
+4940 bild besuch4_04940
+5000 bild besuch4_05000
+5060 bild besuch4_05060
+5120 bild besuch4_05120
+5180 bild besuch4_05180
+5240 bild besuch4_05240
+5300 bild besuch4_05300
+5360 bild besuch4_05360
+5399 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+5400 ende

@@ -1,0 +1,65 @@
+1 setze pruef_schreiben 1
+2 setze pruef_pilot 1
+3 setze zf_plan+0 10310255
+3 setze zf_plan+4 20080108
+3 setze zf_plan+8 41400016
+3 setze zf_plan+12 20080108
+3 setze zf_plan+16 40120001
+3 setze zf_plan+20 20130108
+3 setze zf_plan+24 40120001
+3 setze zf_plan+28 10325305
+4 setze zf_plan+32 10335315
+4 setze zf_plan+36 10335350
+4 setze zf_plan+40 10310375
+4 setze zf_plan+44 60215095
+4 setze zf_plan+48 40800004
+4 setze zf_plan+52 50001300
+4 setze zf_plan+56 60000090
+4 setze zf_plan+60 50003000
+5 setze zf_plan+64 0
+60 tippe START
+330 tippe RUNTER
+370 tippe A
+440 tippe RECHTS
+560 tippe A
+1900 bild warn2_01900
+1960 bild warn2_01960
+2020 bild warn2_02020
+2080 bild warn2_02080
+2140 bild warn2_02140
+2200 bild warn2_02200
+2260 bild warn2_02260
+2320 bild warn2_02320
+2380 bild warn2_02380
+2440 bild warn2_02440
+2500 bild warn2_02500
+2560 bild warn2_02560
+2620 bild warn2_02620
+2680 bild warn2_02680
+2740 bild warn2_02740
+2800 bild warn2_02800
+2860 bild warn2_02860
+2920 bild warn2_02920
+2980 bild warn2_02980
+3040 bild warn2_03040
+3100 bild warn2_03100
+3160 bild warn2_03160
+3220 bild warn2_03220
+3280 bild warn2_03280
+3340 bild warn2_03340
+3400 bild warn2_03400
+3460 bild warn2_03460
+3520 bild warn2_03520
+3580 bild warn2_03580
+3640 bild warn2_03640
+3700 bild warn2_03700
+3760 bild warn2_03760
+3820 bild warn2_03820
+3880 bild warn2_03880
+3940 bild warn2_03940
+4000 bild warn2_04000
+4060 bild warn2_04060
+4120 bild warn2_04120
+4180 bild warn2_04180
+4199 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+4200 ende

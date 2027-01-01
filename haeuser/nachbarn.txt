@@ -1,0 +1,143 @@
+name: Zwei Nachbarhaeuser
+text: Zielhaus x 0-6, Nachbar x 9-15, Luecke 2 Bloecke, keine Verbindung
+raster: 16 12 12
+
+lage 0
+................
+................
+ZZ..ZZZ..ZZ..ZZZ
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+ZZZZZZZ..ZZZZZZZ
+................
+................
+
+lage 1
+................
+................
+ZZ..ZZZ..ZZ..ZZZ
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+ZZGGGZZ..ZZGGGZZ
+................
+................
+
+lage 2
+................
+................
+ZZ..ZZZ..ZZ..ZZZ
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+ZZGGGZZ..ZZGGGZZ
+................
+................
+
+lage 3
+................
+................
+ZBBBBZZ..ZBBBBZZ
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+ZBBBBBZ..ZBBBBBZ
+................
+................
+
+lage 4
+................
+................
+ZZZZZZZ..ZZZZZZZ
+ZHHHHHZ..ZHHHHHZ
+ZHHHHHZ..ZHHHHHZ
+ZHHHHHZ..ZHHHHHZ
+ZHHHHHZ..ZHHHHHZ
+ZHHHHHZ..ZHHHHHZ
+ZHHHHHZ..ZHHHHHZ
+ZZZZZZZ..ZZZZZZZ
+................
+................
+
+lage 5
+................
+................
+ZZZZZZZ..ZZZZZZZ
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+ZZZZZZZ..ZZZZZZZ
+................
+................
+
+lage 6
+................
+................
+ZZGGGZZ..ZZGGGZZ
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+ZZGGGZZ..ZZGGGZZ
+................
+................
+
+lage 7
+................
+................
+ZZGGGZZ..ZZGGGZZ
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+ZZGGGZZ..ZZGGGZZ
+................
+................
+
+lage 8
+................
+................
+ZBBBBBZ..ZBBBBBZ
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+Z.....Z..Z.....Z
+ZBBBBBZ..ZBBBBBZ
+................
+................
+
+lage 9
+................
+................
+HHHHHHH..HHHHHHH
+HHHHHHH..HHHHHHH
+HHHHHHH..HHHHHHH
+HHHHHHH..HHHHHHH
+HHHHHHH..HHHHHHH
+HHHHHHH..HHHHHHH
+HHHHHHH..HHHHHHH
+HHHHHHH..HHHHHHH
+................
+................

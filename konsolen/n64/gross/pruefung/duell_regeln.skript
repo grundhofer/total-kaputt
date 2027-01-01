@@ -1,0 +1,56 @@
+# Zu zweit, zwei Pads: was nicht erlaubt ist, Bedenkzeit, Pause, Pad abziehen. Braucht emulator/n64pruef (halte2, tippe2, stick2, pad2)
+1 setze pruef_schreiben 1
+2 stick2 0 0
+60 tippe START
+280 tippe HOCH
+292 tippe HOCH
+304 tippe HOCH
+316 tippe A
+480 tippe A
+660 erwarte pruef_zz_pads == 1
+660 erwarte pruef_zz_karte == 2
+670 tippe2 A
+# Spieler 1 ist dran. Pad 2 bewirkt nichts
+720 erwarte pruef_zz_dran == 0
+720 erwarte pruef_zz_karte == 0
+730 halte2 A
+756 halte2 nichts
+780 erwarte pruef_zz_phase == 0
+780 erwarte pruef_zz_zug == 0
+# zu hoch fuer den Hammer
+790 stick 0 100
+822 stick 0 0
+830 tippe A 6
+850 bild zu_hoch
+850 erwarte pruef_zz_phase == 0
+# Nachbarhaus
+880 stick 100 0
+920 stick 0 0
+930 tippe A 6
+950 bild nachbar
+950 erwarte pruef_zz_phase == 0
+950 erwarte pruef_nachbar == 0
+# Pause haelt die Zeit an
+960 tippe START
+990 bild pause
+1290 tippe START
+1320 erwarte pruef_zustand == 5
+1320 erwarte pruef_zz_phase == 0
+# Bedenkzeit laeuft ab: der Hammer schlaegt von selbst
+2500 bild knapp
+2500 erwarte pruef_zz_phase == 0
+3060 erwarte pruef_zz_zug >= 1
+3060 bild zwang
+3300 bild zwang_danach
+# Pad 2 abgezogen: ein Pad reicht
+3400 pad2 aus
+3430 erwarte pruef_zz_pads == 0
+3440 bild ein_pad
+3450 tippe START
+3480 tippe RUNTER
+3500 tippe A
+3600 erwarte pruef_zz_runde == 1
+3600 erwarte pruef_zz_zug == 0
+3600 erwarte pruef_zz_p1 == 0
+3600 bild neu
+3610 ende

@@ -1,0 +1,257 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 0c5247e..8e31e0e 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -27,6 +27,10 @@ add_subdirectory(ares)
+ add_subdirectory(mia)
+ add_subdirectory(desktop-ui)
+ 
++if(ZUSATZ)
++  add_subdirectory(${ZUSATZ} n64pruef)
++endif()
++
+ option(ARES_BUILD_OPTIONAL_TARGETS "Include supplemental tools and tests" OFF)
+ 
+ if(ARES_BUILD_OPTIONAL_TARGETS)
+diff --git a/ares/n64/cpu/cpu.cpp b/ares/n64/cpu/cpu.cpp
+index ec4a52d..a52318e 100644
+--- a/ares/n64/cpu/cpu.cpp
++++ b/ares/n64/cpu/cpu.cpp
+@@ -69,6 +69,7 @@ auto CPU::synchronize() -> void {
+   auto clocks = Thread::clock;
+   Thread::clock = 0;
+   jitClockTarget = 0;
++  schreibFrei = max<s64>(0, schreibFrei - clocks);
+ 
+    vi.clock -= clocks;
+    ai.clock -= clocks;
+@@ -96,6 +97,7 @@ auto CPU::synchronize() -> void {
+     case Queue::DD_BM_Request:  return dd.bmRequest();
+     case Queue::DD_Motor_Mode:  return dd.motorChange();
+     case Queue::GDB_Poll:      return cpu.gdbPoll();
++    case Queue::DP_SyncFull:   return rdp.syncFull();
+     }
+   });
+ 
+diff --git a/ares/n64/cpu/cpu.hpp b/ares/n64/cpu/cpu.hpp
+index ada6b68..bb8d995 100644
+--- a/ares/n64/cpu/cpu.hpp
++++ b/ares/n64/cpu/cpu.hpp
+@@ -199,7 +199,7 @@ struct CPU : Thread {
+       }
+ 
+       auto fill(u32 paddr, CPU& cpu) -> void {
+-        cpu.step(48 * 2);
++        cpu.step(45 * 2);  //Bruchlast: an der Konsole gemessen (ares: 48)
+         const u32 tag = paddr & ~0x0000'0fffu;
+         tagKey = tag;
+         setValid(true);
+@@ -1223,6 +1223,7 @@ struct CPU : Thread {
+     std::vector<u8> sectionDirty;
+   } recompiler{*this};
+   s64 jitClockTarget = 0;
++  s64 schreibFrei = 0;  //Bruchlast: Schreibpuffer leer ab (bezogen auf Thread::clock)
+ 
+   struct Disassembler {
+     CPU& self;
+diff --git a/ares/n64/cpu/dcache.cpp b/ares/n64/cpu/dcache.cpp
+index 5496d75..1c27705 100644
+--- a/ares/n64/cpu/dcache.cpp
++++ b/ares/n64/cpu/dcache.cpp
+@@ -4,7 +4,7 @@ auto CPU::DataCache::Line::hit(u32 paddr) const -> bool {
+ }
+ 
+ auto CPU::DataCache::Line::fill(u32 paddr) -> void {
+-  cpu.step(40 * 2);
++  cpu.step(35 * 2);  //Bruchlast: an der Konsole gemessen (ares: 40)
+   const u32 tag = paddr & ~0x0000'0fffu;
+   dirty  = 0;
+   tagKey = tag;
+@@ -13,7 +13,7 @@ auto CPU::DataCache::Line::fill(u32 paddr) -> void {
+ }
+ 
+ auto CPU::DataCache::Line::writeBack() -> void {
+-  cpu.step(40 * 2);
++  cpu.step(14 * 2);  //Bruchlast: an der Konsole gemessen (ares: 40)
+   const u32 tag = tagKey & ~0x0000'0fffu;
+   dirty = 0;
+   cpu.busWriteBurst<DCache>(tag | index, words);
+diff --git a/ares/n64/cpu/interpreter-ipu.cpp b/ares/n64/cpu/interpreter-ipu.cpp
+index d260563..ac4e9d4 100644
+--- a/ares/n64/cpu/interpreter-ipu.cpp
++++ b/ares/n64/cpu/interpreter-ipu.cpp
+@@ -118,6 +118,7 @@ auto CPU::BREAK() -> void {
+ }
+ 
+ auto CPU::CACHE(u8 operation, cr64& rs, s16 imm) -> void {
++  step(4 * 2);  //Bruchlast: an der Konsole 5 statt 1 Takt je CACHE-Befehl
+   auto access = devirtualize<Read, Word>(rs.u64 + imm);
+   if (!access) return;
+   if(!access.cache) {
+diff --git a/ares/n64/cpu/interpreter-scc.cpp b/ares/n64/cpu/interpreter-scc.cpp
+index fdda2d2..c889e56 100644
+--- a/ares/n64/cpu/interpreter-scc.cpp
++++ b/ares/n64/cpu/interpreter-scc.cpp
+@@ -36,7 +36,7 @@ auto CPU::getControlRegister(n5 index) -> u64 {
+     data = scc.badVirtualAddress;
+     break;
+   case  9:  //count
+-    data.bit(0,31) = scc.count >> 1;
++    data.bit(0,31) = (scc.count + (Thread::clock >> 1)) >> 1;  //Bruchlast: auch die noch nicht abgeglichenen Takte
+     break;
+   case 10:  //entryhi
+     data.bit( 0, 7) = scc.tlb.addressSpaceID;
+diff --git a/ares/n64/cpu/memory.cpp b/ares/n64/cpu/memory.cpp
+index f362ef6..f4a46b2 100644
+--- a/ares/n64/cpu/memory.cpp
++++ b/ares/n64/cpu/memory.cpp
+@@ -128,6 +128,12 @@ auto CPU::devirtualizeDebug(u64 vaddr) -> u64 {
+ 
+ template<u32 Size>
+ inline auto CPU::busWrite(u32 address, u64 data) -> void {
++  if(address < 0x03f0'0000) {
++    //Bruchlast: Schreibpuffer mit 4 Plaetzen, 17 Takte je Eintrag (an der Konsole gemessen)
++    schreibFrei = max(schreibFrei, Thread::clock) + 17 * 2;
++    s64 warten = schreibFrei - Thread::clock - 4 * 17 * 2;
++    if(warten > 0) step(warten);
++  }
+   bus.write<Size>(address, data, *this, RBusDevice::VR4300_UNCACHED);
+ }
+ 
+@@ -138,6 +144,11 @@ inline auto CPU::busWriteBurst(u32 address, u32 *data) -> bool {
+ 
+ template<u32 Size>
+ inline auto CPU::busRead(u32 address) -> u64 {
++  if(address < 0x03f0'0000) {
++    //Bruchlast: ares rechnet fuer RDRAM ohne Cache nichts; an der Konsole etwa 32 Takte
++    if(schreibFrei > Thread::clock) step(schreibFrei - Thread::clock);
++    step(32 * 2);
++  }
+   return bus.read<Size>(address, *this, RBusDevice::VR4300_UNCACHED);
+ }
+ 
+diff --git a/ares/n64/n64.hpp b/ares/n64/n64.hpp
+index 5ed3774..5075a38 100644
+--- a/ares/n64/n64.hpp
++++ b/ares/n64/n64.hpp
+@@ -90,6 +90,7 @@ namespace ares::Nintendo64 {
+       DD_BM_Request,
+       DD_Motor_Mode,
+       GDB_Poll,
++      DP_SyncFull,  //Bruchlast: verzoegertes Ende des RDP
+     };
+   };
+   extern Queue queue;
+diff --git a/ares/n64/rdp/io.cpp b/ares/n64/rdp/io.cpp
+index e06c9e1..0a5f0d0 100644
+--- a/ares/n64/rdp/io.cpp
++++ b/ares/n64/rdp/io.cpp
+@@ -51,7 +51,7 @@ auto RDP::readWord(u32 address, Thread& thread) -> u32 {
+ 
+   if(address == 6) {
+     //DPC_PIPE_BUSY
+-    data.bit(0,23) = command.pipeBusy;
++    data.bit(0,23) = rdpPipeTakte ? rdpPipeTakte : (u32)command.pipeBusy;
+     if(&thread == &cpu) cpu.forceSynchronize();
+   }
+ 
+@@ -99,7 +99,7 @@ auto RDP::writeWord(u32 address, u32 data_, Thread& thread) -> void {
+     if(data.bit(4)) command.flush = 0;
+     if(data.bit(5)) command.flush = 1;
+     if(data.bit(6) && !command.crashed) command.tmemBusy = 0;
+-    if(data.bit(7) && !command.crashed) command.pipeBusy = 0;
++    if(data.bit(7) && !command.crashed) command.pipeBusy = 0, rdpPipeTakte = 0;
+     if(data.bit(8) && !command.crashed) command.bufferBusy = 0;
+     if(data.bit(9)) command.clock = (Thread::clock - thread.clock) / 3;
+   }
+diff --git a/ares/n64/rsp/dma.cpp b/ares/n64/rsp/dma.cpp
+index d49cbd6..7040bcb 100644
+--- a/ares/n64/rsp/dma.cpp
++++ b/ares/n64/rsp/dma.cpp
+@@ -17,7 +17,7 @@ auto RSP::dmaTransferStart(Thread& thread) -> void {
+     dma.current = dma.pending;
+     dma.busy    = dma.full;
+     dma.full    = {0,0};
+-    dmaQueue((dma.current.length+8) / 8 * 3, thread);
++    dmaQueue((dma.current.length+8) / 8 * 4 + 20, thread);
+   }
+ }
+ 
+@@ -64,7 +64,7 @@ auto RSP::dmaTransferStep() -> void {
+   if(dma.current.count) {
+     dma.current.count -= 1;
+     dma.current.dramAddress += dma.current.skip;
+-    dmaQueue((dma.current.length+8) / 8 * 3, *this);
++    dmaQueue((dma.current.length+8) / 8 * 4 + 20, *this);
+   } else {
+     dma.busy = {0,0};
+     dma.current.length = 0xFF8;
+diff --git a/ares/n64/rsp/rsp.cpp b/ares/n64/rsp/rsp.cpp
+index d110fe2..0d416e0 100644
+--- a/ares/n64/rsp/rsp.cpp
++++ b/ares/n64/rsp/rsp.cpp
+@@ -3,6 +3,7 @@
+ namespace ares::Nintendo64 {
+ 
+ RSP rsp;
++s64 rspLaufzeit = 0;
+ #include "decoder.cpp"
+ #include "dma.cpp"
+ #include "io.cpp"
+@@ -38,6 +39,7 @@ auto RSP::main() -> void {
+       step(128);
+     } else {
+       instruction();
++      rspLaufzeit += Thread::clock - clock;  //Bruchlast
+     }
+ 
+     dmaStep(Thread::clock - clock);
+diff --git a/ares/n64/vulkan/vulkan.cpp b/ares/n64/vulkan/vulkan.cpp
+index 04c570d..2c29226 100644
+--- a/ares/n64/vulkan/vulkan.cpp
++++ b/ares/n64/vulkan/vulkan.cpp
+@@ -3,6 +3,9 @@
+ namespace ares::Nintendo64 {
+ 
+ Vulkan vulkan;
++void (*rdpBefehl)(u32 code, const u32* worte, u32 anzahl64) = nullptr;
++bool (*rdpSyncFull)() = nullptr;
++u32 rdpPipeTakte = 0;
+ 
+ struct LoggingInterface : Util::LoggingInterface {
+   auto log(const char* tag, const char* fmt, va_list va) -> bool {
+@@ -121,13 +124,14 @@ auto Vulkan::render() -> bool {
+       return true;
+     }
+ 
++    if(rdpBefehl) rdpBefehl(code, buffer + queueOffset * 2, length);
+     if(code >= 8) {
+       implementation->processor->enqueue_command(length * 2, buffer + queueOffset * 2);
+     }
+ 
+     if(::RDP::Op(code) == ::RDP::Op::SyncFull) {
+       implementation->processor->wait_for_timeline(implementation->processor->signal_timeline());
+-      rdp.syncFull();
++      if(!rdpSyncFull || !rdpSyncFull()) rdp.syncFull();
+     }
+ 
+     queueOffset += length;
+diff --git a/ares/n64/vulkan/vulkan.hpp b/ares/n64/vulkan/vulkan.hpp
+index 54be45a..f501f50 100644
+--- a/ares/n64/vulkan/vulkan.hpp
++++ b/ares/n64/vulkan/vulkan.hpp
+@@ -28,4 +28,14 @@ struct Vulkan {
+ 
+ extern Vulkan vulkan;
+ 
++//Bruchlast: Haken fuer Zaehler und Zeitmodell des RDP.
++//rdpBefehl sieht jeden Befehl (32-Bit-Worte); rdpSyncFull liefert true,
++//wenn der Haken das Ende selbst zeitversetzt meldet.
++extern void (*rdpBefehl)(u32 code, const u32* worte, u32 anzahl64);
++extern bool (*rdpSyncFull)();
++extern u32 rdpPipeTakte;  //DPC_PIPEBUSY nach dem Zeitmodell
++
++//Bruchlast: Zeit, in der der RSP nicht angehalten war, in halben CPU-Takten.
++extern s64 rspLaufzeit;
++
+ }

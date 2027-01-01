@@ -1,0 +1,113 @@
+# Zu Fuss, Plan innen4, nur Controllertasten. Erzeugt von zufuss.sh nach, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+330 halte RUNTER
+334 halte nichts
+370 halte A
+374 halte nichts
+440 halte RECHTS
+444 halte nichts
+450 halte RECHTS
+454 halte nichts
+460 halte RECHTS
+464 halte nichts
+560 halte A
+564 halte nichts
+768 halte C-LINKS
+768 stick 0 100
+787 halte nichts
+788 halte C-RECHTS
+795 halte nichts
+796 halte C-RECHTS
+800 halte nichts
+820 halte C-LINKS
+823 halte nichts
+864 halte C-RECHTS
+867 halte nichts
+868 stick 0 50
+876 stick 0 0
+878 halte C-RECHTS
+888 stick 0 100
+906 halte C-LINKS
+917 halte nichts
+918 halte C-RECHTS
+923 halte nichts
+924 halte C-RECHTS
+928 halte nichts
+932 halte C-LINKS
+935 halte nichts
+952 stick 0 50
+958 halte C-RECHTS
+960 stick 0 0
+961 halte nichts
+962 halte C-RUNTER+C-RECHTS
+987 halte C-RECHTS
+988 halte nichts
+990 halte R
+1060 halte nichts
+1078 halte A
+1084 halte nichts
+1100 halte C-RECHTS
+1100 bild innen4_01100
+1132 stick 0 50
+1142 halte nichts
+1142 stick 0 0
+1144 halte C-RUNTER+C-RECHTS
+1149 halte C-RECHTS
+1224 halte nichts
+1226 halte A
+1232 halte nichts
+1248 halte C-RECHTS
+1300 stick 0 100
+1318 halte C-LINKS
+1326 stick 0 50
+1332 stick 0 0
+1334 halte C-RECHTS
+1354 stick 0 100
+1371 halte nichts
+1372 halte C-LINKS
+1381 halte nichts
+1382 halte C-LINKS
+1390 stick 0 50
+1396 stick 0 0
+1397 halte nichts
+1398 halte C-HOCH+C-LINKS
+1423 halte C-LINKS
+1426 halte C-RUNTER+C-LINKS
+1433 halte C-LINKS
+1436 halte C-HOCH+C-LINKS
+1439 halte C-LINKS
+1472 halte C-RECHTS
+1485 halte nichts
+1486 halte C-LINKS
+1497 halte nichts
+1498 halte C-RECHTS
+1500 bild innen4_01500
+1503 halte nichts
+1504 halte C-RECHTS
+1508 halte nichts
+1510 halte Z
+1550 halte nichts
+2200 bild innen4_02200
+2280 bild innen4_02280
+2300 messen sturz start
+2320 bild innen4_02320
+2400 bild innen4_02400
+2560 bild innen4_02560
+2640 bild innen4_02640
+2760 bild innen4_02760
+2840 bild innen4_02840
+2960 bild innen4_02960
+3080 bild innen4_03080
+3200 bild innen4_03200
+3320 bild innen4_03320
+3440 bild innen4_03440
+3560 bild innen4_03560
+3680 bild innen4_03680
+3800 bild innen4_03800
+3860 messen sturz end
+3899 erwarte zf_tot == 0
+3899 lies zf_zustand zf_haus zf_tot zf_urteil zf_neu_sterne zf_x zf_y zf_z zf_schritt zf_plan_irr zf_ladungen zf_last pruef_liegt pruef_tick pruef_kosten pruef_abdruck:hex pruef_speicher
+3899 bild innen4_ende
+3900 ende

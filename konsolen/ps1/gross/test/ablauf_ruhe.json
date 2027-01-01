@@ -1,0 +1,5 @@
+{"dauer": 900,
+ "eingaben": [[420, "R1", 200], [640, "SELECT", 4]],
+ "bilder": [30, 120, 300, 480, 600, 880],
+ "variablen": {"bild_nr":"u32","mess_cpu":"u32","mess_gpu":"u32","mess_mal":"u32","mess_spiel":"u32","mess_kern":"u32","max_cpu":"u32","max_gpu":"u32","verpasst":"u32","haengt":"u32","gefallen":"u32","n_flaechen":"u32","n_sicht":"u32","laden_ticks":"u32","laden_takte":"u32","n_stuecke":"u32","statik_ticks":"u32","heil_boden":"u32","heil_masse":"u32","max_frei":"u32","n_koerper":"u32"},
+ "lesen": [30, 120, 300, 600, 900]}

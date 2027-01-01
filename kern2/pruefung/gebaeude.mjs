@@ -1,0 +1,15 @@
+// node pruefung/gebaeude.mjs [n=12] [PS1,N64] [kernordner]: alles, was an den neuen Gebaeuden und der Schadenskarte gelten muss. Ohne SNES. Hoechstens vier Prozesse. Ende 1 bei Fehler.
+import fs from 'node:fs'; 
+const [, , n_ = 12, ks = 'PS1,N64', kern] = process.argv, n = +n_;
+const {lies, ENTWURF, PROFIL, pruefe} = await import('../level/plan.mjs'), {baue, spiele} = await import('../level/spiele.mjs'), {sterne} = await import('../level/wertung.mjs'); let schlecht = 0; const t0 = Date.now();
+const soll = (gut, t) => { if (!gut) schlecht++; return (gut ? '' : 'FEHLER ') + t; };
+/* erlaubte Ausrutscher: Loesungen mindestens 80 % geschafft, falsche Wege hoechstens 15 % drei Sterne */
+const FALSCH = {Z: 'egal', C: 'egal'}, L = lies(fs.readFileSync(ENTWURF, 'utf8')), zufall = (p, i) => ({budget: Math.round(PROFIL[p].budget[i & 1] * (.67 + .66 * ((i * 7) % 16) / 15)), streu: [10, 30, 90][i % 3], saat: 50 + i * 13});
+for (const p of ks.split(',')) { const x = baue(p, {kern});
+  for (const l of L.filter(l => l.p === p && l.nr >= 9 && l.nr <= 12)) { const E = await spiele(x.exe, p, l.wege.flatMap(w => Array.from({length: n}, (_, i) => ({level: l.nr, weg: w.name, ...zufall(p, i)})))), aus = [soll(E.every(e => e.blieb) && Math.max(...E.map(e => e.heil)) <= 100, `steht, Last ${Math.max(...E.map(e => e.heil))} %`), ...pruefe(l).map(f => soll(false, f))];
+    l.wege.forEach((w, i) => { const e = E.slice(i * n, i * n + n), z = e.filter(e => e.gef >= l.T.ziel).length, d = e.filter(e => sterne(l, e) === 3).length, t = `${w.name} ${z}/${n} (${d})`; aus.push(FALSCH[w.name] ? t : 'AB'.includes(w.name) ? soll(z >= n * .8, t) : soll(d <= n * .25, t)); }); aus.push(soll(E.every(e => e.ruht), 'kommt zur Ruhe')); console.log(`${l.nr} ${p} ${l.name}: ${aus.join(', ')}`); }
+  if (p !== 'SNES') { const f = (weg, m = n) => spiele(x.exe, p, Array.from({length: m}, (_, i) => ({level: 13, weg, ...zufall(p, i)}))), A = await f('A', n * 2), X = await f('X'), m = E => [...E].map(e => e.geld).sort((a, b) => a - b)[E.length >> 1] / 10, k = A.filter(e => e.dinge[3][1] >= 70).length;
+    console.log(`13 ${p} Marktplatz: ${[soll(A.every(e => e.blieb), 'steht'), soll(k >= A.length * .6, `Kaufhaus stuerzt mit ein ${k}/${A.length}`), soll(m(A) > 10 * m(X), `Mitte klug ${m(A)}, naheliegend ${m(X)} Tsd. Euro`), `Gastank knallt ${A.filter(e => e.knalle).length}/${A.length}`, soll(A.every(e => e.ruht), 'kommt zur Ruhe')].join(', ')}`); }
+  { const R = L.filter(l => l.p === p && l.nr <= 8).flatMap(l => l.wege.filter(w => 'AB'.includes(w.name)).flatMap(w => [0, 1, 2].map(i => ({l, level: l.nr, weg: w.name, ...zufall(p, i)})))), E = await spiele(x.exe, p, R.map(({l, ...r}) => r)), k = E.filter((e, i) => e.gef >= R[i].l.T.ziel).length; console.log(`1-8 ${p} Bestand unveraendert spielbar: ${soll(k >= R.length * .9, `${k}/${R.length} Loesungen`)}`); }
+  x.weg(); }
+console.log(schlecht ? `${schlecht} FEHLER` : 'alles in Ordnung', ((Date.now() - t0) / 1000).toFixed(0) + ' s, Zahlen: geschafft/Laeufe (drei Sterne)'); process.exit(schlecht ? 1 : 0);

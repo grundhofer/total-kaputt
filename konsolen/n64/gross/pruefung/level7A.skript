@@ -1,0 +1,49 @@
+# Level 7, Loesung A, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+448 halte RECHTS
+452 halte nichts
+460 halte RECHTS
+464 halte nichts
+472 halte RECHTS
+476 halte nichts
+560 halte A
+564 halte nichts
+640 halte A
+644 halte nichts
+743 halte B
+747 halte nichts
+759 stick -100 0
+783 stick 0 0
+787 stick 0 -100
+812 stick 0 0
+817 stick 0 -35
+819 stick 0 0
+831 halte A
+839 halte nichts
+857 bild l7A_vorher
+865 halte Z
+900 halte nichts
+967 bild l7A_100
+1067 bild l7A_200
+1127 bild l7A_260
+1187 bild l7A_320
+1267 bild l7A_400
+1347 bild l7A_480
+1467 bild l7A_600
+2374 erwarte pruef_haus == 6
+2374 erwarte pruef_zustand == 7
+2374 erwarte pruef_urteil == 1
+2374 erwarte pruef_sterne == 7
+2374 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+2374 bild l7A_ergebnis
+2375 ende

@@ -1,0 +1,97 @@
+# Level 15, Loesung B, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+448 halte RECHTS
+452 halte nichts
+460 halte RECHTS
+464 halte nichts
+472 halte RECHTS
+476 halte nichts
+484 halte RECHTS
+488 halte nichts
+496 halte RECHTS
+500 halte nichts
+508 halte RECHTS
+512 halte nichts
+520 halte RECHTS
+524 halte nichts
+532 halte RECHTS
+536 halte nichts
+544 halte RECHTS
+548 halte nichts
+556 halte RECHTS
+560 halte nichts
+568 halte RECHTS
+572 halte nichts
+644 halte A
+648 halte nichts
+724 halte A
+728 halte nichts
+825 halte B
+829 halte nichts
+849 halte A
+857 halte nichts
+893 halte C-LINKS
+978 halte nichts
+985 stick -100 0
+1010 stick 0 0
+1015 stick -35 0
+1017 stick 0 0
+1021 stick 0 35
+1026 stick 0 0
+1039 halte A
+1047 halte nichts
+1073 halte B
+1079 halte nichts
+1085 stick 100 0
+1103 stick 0 0
+1111 stick 35 0
+1112 stick 0 0
+1120 stick 0 50
+1145 stick 0 0
+1158 halte A
+1278 halte nichts
+1312 stick -100 0
+1329 stick 0 0
+1334 stick 35 0
+1337 stick 0 0
+1342 stick 0 -35
+1346 stick 0 0
+1360 halte A
+1477 halte nichts
+1509 halte C-RECHTS
+1560 halte nichts
+1567 stick 100 0
+1583 stick 0 0
+1587 stick -35 0
+1589 stick 0 0
+1593 stick 0 -100
+1625 stick 0 0
+1629 stick 0 -35
+1630 stick 0 0
+1635 bild l15B_vorher
+1643 halte A
+1745 bild l15B_100
+1845 bild l15B_200
+1905 bild l15B_260
+1965 bild l15B_320
+2045 bild l15B_400
+2125 bild l15B_480
+2245 bild l15B_600
+2303 halte nichts
+3324 erwarte pruef_haus == 14
+3324 erwarte pruef_zustand == 7
+3324 erwarte pruef_urteil == 1
+3324 erwarte pruef_sterne == 7
+3324 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+3324 bild l15B_ergebnis
+3325 ende

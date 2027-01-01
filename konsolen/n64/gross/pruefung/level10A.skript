@@ -1,0 +1,63 @@
+# Level 10, Loesung A, nur Controllertasten. Erzeugt von erzeuge.sh, nicht von Hand aendern
+1 setze pruef_schreiben 1
+60 halte START
+64 halte nichts
+320 halte A
+324 halte nichts
+412 halte RECHTS
+416 halte nichts
+424 halte RECHTS
+428 halte nichts
+436 halte RECHTS
+440 halte nichts
+448 halte RECHTS
+452 halte nichts
+460 halte RECHTS
+464 halte nichts
+472 halte RECHTS
+476 halte nichts
+484 halte RECHTS
+488 halte nichts
+496 halte RECHTS
+500 halte nichts
+508 halte RECHTS
+512 halte nichts
+584 halte A
+588 halte nichts
+664 halte A
+668 halte nichts
+769 halte B
+773 halte nichts
+783 halte B
+787 halte nichts
+799 stick -50 0
+821 stick 0 0
+825 stick 0 -100
+848 stick 0 0
+853 stick 0 35
+856 stick 0 0
+869 halte A
+877 halte nichts
+907 stick -50 0
+930 stick 0 0
+935 stick 0 50
+946 stick 0 0
+959 halte A
+967 halte nichts
+985 bild l10A_vorher
+993 halte Z
+1031 halte nichts
+1095 bild l10A_100
+1195 bild l10A_200
+1255 bild l10A_260
+1315 bild l10A_320
+1395 bild l10A_400
+1475 bild l10A_480
+1595 bild l10A_600
+2528 erwarte pruef_haus == 9
+2528 erwarte pruef_zustand == 7
+2528 erwarte pruef_urteil == 1
+2528 erwarte pruef_sterne == 7
+2528 lies pruef_zustand pruef_liegt pruef_nachbar pruef_kosten pruef_sterne pruef_urteil pruef_tick pruef_abdruck:hex pruef_speicher pruef_stille pruef_band
+2528 bild l10A_ergebnis
+2529 ende

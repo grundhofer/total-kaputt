@@ -1,0 +1,22 @@
+{
+  "dauer": 300,
+  "eingaben": [[60, "RECHTS", 60], [130, "KREUZ", 3], [140, "KREUZ", 3], [150, "KREUZ", 3], [160, "KREUZ", 3], [170, "KREUZ", 3], [220, "HOCH", 40]],
+  "bilder": [30, 125, 160, 185, 290],
+  "vram": [290],
+  "variablen": {"bild_nr": "u32", "winkel": "s32", "abstand": "s32", "taste": "u32", "bloecke": "u32", "einschlaege": "u32",
+                "vierecke": "u32", "mess_pad": "u32", "mess_cpu": "u32", "mess_gpu": "u32", "mess_bild": "u32"},
+  "lesen": [30, 59, 90, 125, 160, 215, 290],
+  "funktionen": ["szene_bauen"],
+  "pruefen": [
+    {"wert": "winkel == 300 and einschlaege == 0", "bei": 59},
+    {"wert": "taste == 0x20", "bei": 90},
+    {"wert": "winkel > alt.winkel + 300", "bei": 125, "ab": 59},
+    {"wert": "einschlaege == 5 and bloecke == alt.bloecke - 5", "bei": 215, "ab": 125},
+    {"wert": "laut == 0", "bei": 125},
+    {"wert": "laut > 1000", "bei": 160},
+    {"wert": "laut < alt.laut / 4", "bei": 290, "ab": 160},
+    {"wert": "abstand < alt.abstand - 100", "bei": 290, "ab": 215},
+    {"wert": "bild_nr > 90 and vierecke > 100"},
+    {"wert": "f.szene_bauen.min > 10000 and f.szene_bauen.max < 1200000"}
+  ]
+}

@@ -1,0 +1,98 @@
+schluessel	ort	hoechstens	DE	EN
+titel.name	Titel	12	BRUCHLAST	BRUCHLAST
+titel.start	Titel	24	{START} DRÜCKEN	PRESS {START}
+titel.leer	Titel	30	ALLE HÄUSER SIND LEER	ALL BUILDINGS ARE EMPTY
+menue.spielen	Menü	20	SPIELEN	PLAY
+menue.frei	Menü	20	FREI SPRENGEN	FREE DEMOLITION
+menue.optionen	Menü	20	OPTIONEN	OPTIONS
+opt.sprache	Optionen	14	SPRACHE	LANGUAGE
+opt.sprache.wert	Optionen	12	DEUTSCH	ENGLISH
+opt.musik	Optionen	14	MUSIK	MUSIC
+opt.ton	Optionen	14	GERÄUSCHE	SOUND
+opt.blitze	Optionen	14	BLITZE	FLASHES
+opt.wackeln	Optionen	14	WACKELN	SCREEN SHAKE
+opt.ruettler	Optionen	14	RÜTTELN	RUMBLE
+opt.regie	Optionen	14	REGIEKAMERA	DIRECTOR CAM
+wort.an	Optionen	4	AN	ON
+wort.aus	Optionen	4	AUS	OFF
+wort.zurueck	Menü	12	ZURÜCK	BACK
+wahl.kopf	Levelwahl	26	WELCHES HAUS?	WHICH BUILDING?
+wahl.leer	Levelwahl	22	LEER UND GERÄUMT	EMPTY AND CLEARED
+wahl.ziel	Levelwahl	18	ZIEL {N} %	GOAL {N} %
+wahl.sparsam	Levelwahl	18	SPARSAM BIS {N}	THRIFTY UP TO {N}
+l1.name	Levelwahl	22	AUF VIER BEINEN	ON FOUR LEGS
+l1.satz	Levelwahl	30	NIMM IHM ZWEI BEINE.	TAKE TWO LEGS AWAY.
+l1.tipp	nach 2 Fehlversuchen	30	SCHLAG BEIDE BEINE VORN WEG.	KNOCK OUT BOTH FRONT LEGS.
+l2.name	Levelwahl	22	DER LADEN	THE SHOP
+l2.satz	Levelwahl	30	DIE SEITENWÄNDE TRAGEN MIT.	THE SIDE WALLS CARRY TOO.
+l2.tipp	nach 2 Fehlversuchen	30	SEITEN VORN UND MITTELPFEILER.	FRONT SIDES AND MIDDLE PIER.
+l3.name	Levelwahl	22	DER SCHORNSTEIN	THE CHIMNEY
+l3.satz	Levelwahl	30	LEG IHN NACH LINKS.	LAY IT DOWN TO THE LEFT.
+l3.tipp	nach 2 Fehlversuchen	30	KERBE LINKS. RECHTS BLEIBT.	NOTCH LEFT. LEAVE THE RIGHT.
+l4.name	Levelwahl	22	DIE LÜCKE	THE GAP
+l4.satz	Levelwahl	30	HIER DARF NICHTS KIPPEN.	NOTHING MAY TIP OVER HERE.
+l4.tipp	nach 2 Fehlversuchen	30	ALLE PFEILER ZUGLEICH.	ALL PIERS AT ONCE.
+l5.name	Levelwahl	22	DICKE PFEILER	THICK PIERS
+l5.satz	Levelwahl	30	ZWEI LADUNGEN SIND ZU WENIG.	TWO CHARGES ARE NOT ENOUGH.
+l5.tipp	nach 2 Fehlversuchen	30	ERST DER HAMMER, DANN ZÜNDEN.	HAMMER FIRST, THEN BLAST.
+l6.name	Levelwahl	22	FALTEN	FOLD IT
+l6.satz	Levelwahl	30	EINE ZÜNDUNG, ZWEI STUFEN.	ONE BLAST, TWO STAGES.
+l6.tipp	nach 2 Fehlversuchen	30	OBEN LINKS 1, UNTEN RECHTS 3.	TOP LEFT 1, BOTTOM RIGHT 3.
+l7.name	Levelwahl	22	DER SPEICHER	THE WAREHOUSE
+l7.satz	Levelwahl	30	HOLZ BRENNT. BETON NICHT.	WOOD BURNS. CONCRETE DOES NOT.
+l7.tipp	nach 2 Fehlversuchen	30	LADUNG ANS HOLZ. DANN WARTEN.	CHARGE ON THE WOOD. THEN WAIT.
+l8.name	Levelwahl	22	DAS HOTEL	THE HOTEL
+l8.satz	Levelwahl	30	JETZT ALLES ZUSAMMEN.	NOW USE EVERYTHING.
+l8.tipp	nach 2 Fehlversuchen	30	MITTE SCHWÄCHEN, VORN ZÜNDEN.	WEAKEN THE MIDDLE, BLAST FRONT
+hud.gefallen	Spielbild	14	GEFALLEN {N} %	FALLEN {N} %
+hud.ziel	Spielbild	10	ZIEL {N} %	GOAL {N} %
+hud.kosten	Spielbild	12	KOSTEN {N}	COST {N}
+hud.stufe	Spielbild	8	STUFE {N}	STAGE {N}
+hud.hammer	Spielbild	8	HAMMER	HAMMER
+hud.kanone	Spielbild	8	KANONE	CANNON
+hud.ladung	Spielbild	8	LADUNG	CHARGE
+hud.klein	Spielbild	8	KLEIN	SMALL
+hud.unbegrenzt	Spielbild	8	ENDLOS	NO LIMIT
+hilf.tun	Level 1, 2	24	{TUN} SCHLAGEN	{TUN} HIT
+hilf.halten	Level 1	24	{TUN} HALTEN: STÄRKER	HOLD {TUN}: HARDER
+hilf.kanone	Level 1	24	{TUN} HALTEN: ZIELEN	HOLD {TUN}: AIM
+hilf.last	Level 1	24	{LAST} LAST ZEIGEN	{LAST} SHOW LOAD
+hilf.drehen	Level 1	24	{DREHEN} DREHEN	{DREHEN} TURN
+hilf.legen	Level 2	24	{TUN} LADUNG LEGEN	{TUN} PLACE CHARGE
+hilf.nehmen	Level 2	24	{TUN} WIEDER NEHMEN	{TUN} TAKE IT BACK
+hilf.zuenden	Level 2	24	{ZUEND} HALTEN: ZÜNDEN	HOLD {ZUEND}: DETONATE
+hilf.werkzeug	Level 1	24	{WERKZEUG} WERKZEUG	{WERKZEUG} TOOL
+hilf.stufe	Level 6	24	{STUFE} ZÜNDSTUFE	{STUFE} BLAST STAGE
+hilf.zurueck	Level 1	24	{ZURUECK} ZUG ZURÜCK	{ZURUECK} UNDO
+last.kopf	Lastansicht	10	LAST	LOAD
+last.gruen	Lastansicht	10	WENIG	LOW
+last.gelb	Lastansicht	10	VIEL	HIGH
+last.rot	Lastansicht	10	BRICHT	BREAKING
+mel.aufgebraucht	Spielbild	24	NICHTS MEHR ÜBRIG	NOTHING LEFT
+mel.zuweit	Spielbild	24	ZU WEIT WEG	TOO FAR AWAY
+mel.schonmal	Spielbild	24	NUR EINE ZÜNDUNG	ONE BLAST ONLY
+mel.keinzurueck	Spielbild	24	ZU SPÄT ZUM ZURÜCKNEHMEN	TOO LATE TO UNDO
+mel.nachbar	Spielbild	24	NACHBAR GETROFFEN!	NEIGHBOR HIT!
+mel.knarrt	Spielbild	24	ES KNARRT ...	IT IS CREAKING ...
+mel.brennt	Spielbild	24	HOLZ BRENNT	WOOD IS BURNING
+mel.neustart	Spielbild	24	{START} HALTEN: NOCHMAL	HOLD {START}: RETRY
+erg.geschafft	Ergebnis	24	HAUS GEFALLEN	BUILDING DOWN
+erg.steht	Ergebnis	24	ES STEHT NOCH	STILL STANDING
+erg.nachbar	Ergebnis	24	NACHBAR ZERSTÖRT	NEIGHBOR WRECKED
+erg.gefallen	Ergebnis	18	{STERN} GEFALLEN	{STERN} FALLEN
+erg.sparsam	Ergebnis	18	{STERN} SPARSAM	{STERN} THRIFTY
+erg.heil	Ergebnis	18	{STERN} NACHBAR HEIL	{STERN} NEIGHBOR OK
+erg.punkte	Ergebnis	18	PUNKTE {N}	SCORE {N}
+erg.bestwert	Ergebnis	18	BESTWERT {N}	BEST {N}
+erg.nochmal	Ergebnis	18	{TUN} NOCHMAL	{TUN} RETRY
+erg.weiter	Ergebnis	18	{ZUEND} WEITER	{ZUEND} NEXT
+erg.ansehen	Ergebnis	18	{DREHEN} ANSEHEN	{DREHEN} LOOK
+erg.alle	nach Level 8	28	{N} VON 24 STERNEN	{N} OF 24 STARS
+pause.kopf	Pause	20	PAUSE	PAUSE
+pause.weiter	Pause	20	WEITER	RESUME
+pause.nochmal	Pause	20	NOCHMAL	RETRY
+pause.tipp	Pause	20	TIPP	HINT
+pause.wahl	Pause	20	HAUS WÄHLEN	CHOOSE BUILDING
+frei.kopf	Freies Spiel	26	FREI SPRENGEN	FREE DEMOLITION
+frei.neu	Freies Spiel	20	NEU AUFBAUEN	REBUILD
+frei.anderes	Freies Spiel	20	ANDERES HAUS	OTHER BUILDING

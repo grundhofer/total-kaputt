@@ -1,0 +1,97 @@
+# Nur Controllertasten: Optionen (Englisch), freies Spiel mit allen Werkzeugen, mehreren Zuendungen, neu aufbauen, anderes Haus
+1 setze pruef_schreiben 1
+60 tippe START
+332 tippe HOCH
+344 tippe A
+380 erwarte pruef_zustand == 2
+380 erwarte pruef_sprache == 0
+384 tippe A
+400 erwarte pruef_sprache == 1
+400 bild optionen_englisch
+404 tippe B
+430 erwarte pruef_zustand == 1
+440 tippe HOCH
+470 bild menue_englisch
+480 tippe A
+520 erwarte pruef_zustand == 3
+560 bild frei_wahl
+580 tippe A
+800 erwarte pruef_zustand == 5
+800 erwarte pruef_frei == 1
+# starker Schlag
+810 halte A
+836 halte nichts
+870 bild frei_schlag
+# Kanone
+880 tippe B
+890 halte A
+906 bild frei_flugbahn
+908 halte nichts
+960 bild frei_treffer
+2300 lies pruef_liegt pruef_kosten pruef_stuecke pruef_zustand
+2300 bild frei_danach
+# kein Ergebnis, kein Verlieren: weiter im Spiel
+2300 erwarte pruef_zustand == 5
+2300 erwarte pruef_urteil == 0
+# neu aufbauen ueber die Pause
+2310 tippe START
+2340 bild frei_pause
+2350 tippe RUNTER
+2370 tippe A
+2430 erwarte pruef_zustand == 5
+2430 erwarte pruef_liegt == 0
+2430 bild frei_neu
+# anderes Haus: Haus 8
+2440 tippe START
+2470 tippe RUNTER
+2482 tippe RUNTER
+2494 tippe A
+2550 erwarte pruef_zustand == 3
+2500 tippe LINKS
+2515 tippe LINKS
+2530 tippe LINKS
+2545 tippe LINKS
+2560 tippe LINKS
+2575 tippe LINKS
+2590 tippe LINKS
+2605 tippe LINKS
+2620 tippe LINKS
+2635 tippe LINKS
+2700 bild frei_haus8
+2710 tippe A
+2960 erwarte pruef_zustand == 5
+2960 erwarte pruef_haus == 7
+2960 erwarte pruef_frei == 1
+2960 bild frei_haus8_start
+# mehrere Zuendungen nacheinander: im freien Spiel gibt es keine Grenze
+2970 tippe B
+2985 tippe B
+3000 tippe A 4
+3030 erwarte pruef_nladung == 1
+3030 bild frei_haus8_ladung
+3040 halte Z
+3070 halte nichts
+3140 bild frei_haus8_knall
+3170 stick 50 0
+3240 stick 0 0
+3260 tippe A 4
+3290 erwarte pruef_nladung == 1
+3300 halte Z
+3330 halte nichts
+3400 stick -35 0
+3470 stick 0 0
+3490 tippe A 4
+3530 halte Z
+3560 halte nichts
+3620 stick 0 50
+3650 stick 0 0
+3670 tippe A 4
+3710 halte Z
+3740 halte nichts
+3780 lies pruef_liegt pruef_kosten pruef_nladung
+3780 erwarte pruef_kosten >= 18
+3780 bild frei_haus8_mehrmals
+4600 lies pruef_liegt pruef_kosten pruef_zustand
+4600 erwarte pruef_zustand == 5
+4600 bild frei_haus8_ende
+4610 ende

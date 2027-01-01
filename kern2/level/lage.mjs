@@ -1,0 +1,13 @@
+// node lage.mjs [--konsole PS1,N64] [--level 1,2,8] [--weg A,B,X] [--n 20] [--def ...] [--lupe] : Kurzuebersicht beim Abstimmen.
+// Je Weg: gefallen, Nachbar getroffen und wie viele Bloecke, groesste Neigung eines grossen Stuecks, Verschiebung x/z, Zeit letzter Eingriff -> erstes Stueck -> Ruhe (s)
+import fs from 'node:fs'; import {lies, ENTWURF, PROFIL} from './plan.mjs'; import {baue, spiele} from './spiele.mjs'; import {laeufe} from './pruefe.mjs';
+const o = {}; for (let i = 2; i < process.argv.length; i++) { const k = process.argv[i].replace(/^--/, ''); o[k] = process.argv[i + 1] && !process.argv[i + 1].startsWith('--') ? process.argv[++i] : true; }
+const alle = lies(fs.readFileSync(ENTWURF, 'utf8')).sort((a, b) => a.nr - b.nr), q = (a, p) => { a = [...a].sort((x, y) => x - y); return a[Math.min(a.length - 1, Math.floor(a.length * p))]; }, sp = a => `${q(a, 0)}/${q(a, .5)}/${q(a, 1)}`;
+for (const p of (o.konsole ?? 'PS1,N64').split(',')) {
+  const b = baue(p, {kern: o.kern, koerper: o.koerper, def: o.def?.split(',').map(d => '-D' + d)}), R = [], W = [];
+  for (const l of alle.filter(l => l.p === p && (!o.level || o.level.split(',').includes(String(l.nr))))) for (const w of l.wege) { if (o.weg && !o.weg.split(',').includes(w.name)) continue; const r = laeufe(p, l.nr, w.name, true).map(x => o.lupe ? {...x, lupe: 1} : x); W.push([l, w, R.length, r.length]); R.push(...r); }
+  const E = await spiele(b.exe, p, R, 4); b.weg();
+  if (o.einzeln) for (const [l, w, v, n] of W) for (let i = v; i < v + n; i += +(o.schritt ?? 1)) { const e = E[i], r = R[i]; console.log(`${p} ${l.nr}${w.name} b${r.budget} s${r.streu} a${r.saat} NB ${e.nb}@${e.nb_t} neigt ${e.neigt} x ${e.wegx} z ${e.wegz} gef ${e.gef} gross ${e.gross}@${e.gross_t - e.letzt} Ruhe ${e.bewegt - e.gross_t} | ${e.wohin.slice(0, 90)}`); }
+  for (const [l, w, v, n] of W) { const e = E.slice(v, v + n), nb = e.map(x => x.nb), s = t => (t / 30).toFixed(1), tot = e.filter(x => x.erst >= 0);
+    console.log(`${p} ${l.nr}${w.name}`.padEnd(8), `gef ${sp(e.map(x => x.gef))}`.padEnd(17), `NB ${nb.filter(Boolean).length}/${n} (${sp(nb)})`.padEnd(22), `neigt ${sp(e.map(x => x.neigt))}`.padEnd(17), `x ${sp(e.map(x => x.wegx))}`.padEnd(20), `z ${sp(e.map(x => x.wegz))}`.padEnd(20), `gross% ${sp(e.map(x => Math.round(x.gross * 100 / l.zellen.size)))}`.padEnd(17), tot.length ? `erst ${s(q(tot.map(x => x.erst - x.letzt), .5))} max ${s(q(tot.map(x => x.erst - x.letzt), 1))}`.padEnd(19) + `Ruhe ${s(q(e.map(x => x.bewegt - x.letzt), .5))} max ${s(q(e.map(x => x.bewegt - x.letzt), 1))}` : 'nichts loest sich', `drin ${sp(e.map(x => x.drin))} rest% ${sp(e.map(x => Math.round(x.rest * 100 / l.zellen.size)))}`, e.every(x => x.ruht) ? '' : 'NICHT FERTIG'); }
+}

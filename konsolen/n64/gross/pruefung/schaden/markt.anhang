@@ -1,0 +1,103 @@
+# Marktplatz: zwei Ladungen ueber dem Betonsockel zum Kaufhaus hin, drei Marken; dann dieselben Ladungen noch einmal, auf den Euro gleich; danach Wiederholung und Kartenwahl
++-20 bild m1_plan
++0 halte Z
++26 halte nichts
++60 bild m2
++180 bild m2
++300 bild m2
++420 bild m2
++540 bild m2
++660 bild m2
++780 bild m2
++900 bild m2
++1020 bild m2
++1140 bild m2
++1260 bild m2
++1380 bild m2
++1500 bild m2
++1620 bild m2
++1740 bild m2
++1860 bild m2
++1980 bild m2
++2100 bild m2
++2220 bild m2
++2340 bild m2
++2460 bild m2
++2580 bild m2
++2700 bild m2
++2820 bild m2
++2940 bild m2
++3060 bild m2
++3180 bild m2
++3300 bild m2
++3420 bild m2
++3540 bild m2
++3660 bild m2
++3780 bild m2
++3900 bild m2
++4300 bild m3_rechnung
++4300 erwarte pruef_zustand == 7
++4300 erwarte pruef_sh_marken == 3
++4300 erwarte pruef_sh_geld == 15118
++4300 LIES
++4310 tippe A
++4450 erwarte pruef_nladung == 2
++4450 bild m4_wieder_da
++4460 halte Z
++4486 halte nichts
++4520 bild m5
++4640 bild m5
++4760 bild m5
++4880 bild m5
++5000 bild m5
++5120 bild m5
++5240 bild m5
++5360 bild m5
++5480 bild m5
++5600 bild m5
++5720 bild m5
++5840 bild m5
++5960 bild m5
++6080 bild m5
++6200 bild m5
++6320 bild m5
++6440 bild m5
++6560 bild m5
++6680 bild m5
++6800 bild m5
++6920 bild m5
++7040 bild m5
++7160 bild m5
++7280 bild m5
++7400 bild m5
++7520 bild m5
++7640 bild m5
++7760 bild m5
++7880 bild m5
++8000 bild m5
++8120 bild m5
++8240 bild m5
++8360 bild m5
++8760 bild m6_rechnung
++8760 erwarte pruef_zustand == 7
++8760 erwarte pruef_sh_geld == 15118
++8760 LIES
++8770 tippe Z
++8910 erwarte pruef_sh_film == 1
++8910 bild m7_film
++9000 bild m7
++9240 bild m7
++9480 bild m7
++9720 bild m7
++9960 bild m7
++10200 bild m7
++10440 bild m7
++10680 bild m7
++10920 bild m7
++11160 bild m7
++11400 bild m7
++11640 bild m7
++11880 bild m7
++12900 erwarte pruef_sh_marken == 3
++12910 tippe B
++13050 bild m8_karten
